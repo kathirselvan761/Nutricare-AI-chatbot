@@ -1,0 +1,84 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "who_physical_activity",
+    "discovery": {
+        "source_id": "who_physical_activity",
+        "organization_id": "who",
+        "document_title": "Physical activity",
+        "document_type": "html",
+        "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "publication_date": "2026-11-04",
+        "last_updated_date": "2026-11-04",
+        "document_version": "official-web-edition",
+        "language": "en",
+        "medical_domains": [
+            "physical_activity",
+            "ncd_prevention"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "Global",
+        "license_reference": "CC BY-NC-SA 3.0 IGO",
+        "license_status": "CREATIVE_COMMONS_VERIFIED",
+        "usage_permission_status": "VERIFIED_ALLOWED",
+        "discovery_date": "2026-12-17",
+        "relevance_notes": "WHO physical activity recommendations supporting cardiometabolic and weight management.",
+        "known_limitations": [
+            "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+        ]
+    },
+    "license_evidence": {
+        "source_id": "who_physical_activity",
+        "license_status": "CREATIVE_COMMONS_VERIFIED",
+        "license_reference": "CC BY-NC-SA 3.0 IGO",
+        "license_evidence_url": "https://www.who.int/about/policies/publishing/copyright",
+        "verified_date": "2026-12-17",
+        "attribution_text": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+        "commercial_use_allowed": false,
+        "redistribution_allowed": true,
+        "restrictions": [
+            "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+        ],
+        "notes": "Verified directly against https://www.who.int/about/policies/publishing/copyright."
+    },
+    "usage_permission": {
+        "source_id": "who_physical_activity",
+        "public_reading_permitted": true,
+        "local_download_permitted": true,
+        "local_storage_permitted": true,
+        "text_extraction_permitted": true,
+        "indexing_embedding_permitted": true,
+        "rag_processing_permitted": true,
+        "quotation_permitted": true,
+        "redistribution_permitted": true,
+        "commercial_use_permitted": false,
+        "download_permission_status": "VERIFIED_ALLOWED",
+        "rag_permission_status": "VERIFIED_ALLOWED",
+        "attribution_required": true,
+        "attribution_text": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+        "missing_permissions": [],
+        "restrictions": [
+            "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+        ]
+    },
+    "download_result": {
+        "source_id": "who_physical_activity",
+        "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "final_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "status": "DOWNLOADED",
+        "http_status": 200,
+        "content_type": "text/html",
+        "resolved_ip": "192.133.11.1",
+        "local_file_path": "raw/who_physical_activity.html",
+        "file_size_bytes": 218456,
+        "decompressed_size_bytes": 218456,
+        "file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+        "redirect_count": 0,
+        "downloaded_at_utc": "2026-12-17T01:00:57.092640+00:00",
+        "error_reason": null
+    },
+    "verified_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

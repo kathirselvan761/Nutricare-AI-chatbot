@@ -1,0 +1,401 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "who_hypertension",
+    "provenance": {
+        "source_id": "who_hypertension",
+        "organization_id": "who",
+        "document_title": "Hypertension",
+        "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+        "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+        "document_version": "official-web-edition",
+        "publication_date": "2025-09-25",
+        "last_updated_date": "2025-09-25",
+        "language": "en",
+        "medical_domains": [
+            "hypertension",
+            "cardiovascular_disease"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "Global",
+        "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+        "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc"
+    },
+    "permissions": {
+        "license_status": "CREATIVE_COMMONS_VERIFIED",
+        "license_reference": "CC BY-NC-SA 3.0 IGO",
+        "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+        "usage_restrictions": [
+            "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+        ],
+        "refresh_requirements": null,
+        "freshness_status": "FRESH",
+        "cleaning_permitted": true,
+        "chunking_permitted": true,
+        "candidate_review_storage_permitted": true,
+        "rag_processing_permitted": true,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false,
+        "clinical_use_allowed": false
+    },
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "chunking_version": "nutricare-section-chunker/1.0.0",
+    "token_estimator_version": "nutricare-offline-token-estimator/1.0.0",
+    "exact_embedding_tokenizer_verified": false,
+    "cleaned_candidate_review_path": "processed/cleaned_candidate_review/who_hypertension.json",
+    "chunks_candidate_review_path": "chunks/candidate_review/who_hypertension.json",
+    "section_count": 10,
+    "chunk_count": 16,
+    "quality_result": {
+        "source_id": "who_hypertension",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "nonempty_chunks_generated",
+                true
+            ],
+            [
+                "unique_deterministic_chunk_ids",
+                true
+            ],
+            [
+                "chunk_sha256_integrity",
+                true
+            ],
+            [
+                "source_provenance_consistent",
+                true
+            ],
+            [
+                "original_block_references_valid",
+                true
+            ],
+            [
+                "source_content_coverage_complete",
+                true
+            ],
+            [
+                "numerical_values_preserved",
+                true
+            ],
+            [
+                "medical_negations_preserved",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "tables_and_lists_preserved",
+                true
+            ],
+            [
+                "overlap_constraints_valid",
+                true
+            ],
+            [
+                "license_and_attribution_inherited",
+                true
+            ],
+            [
+                "clinical_and_ingestion_safety",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "total_chunks": 16,
+        "unique_chunks": 16,
+        "duplicate_chunks": 0,
+        "oversized_chunks": 0,
+        "original_block_count": 52,
+        "covered_block_count": 52,
+        "excluded_block_ids": [],
+        "source_coverage_ratio": 1.0,
+        "is_technically_valid": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "chunk_index_map": [
+        {
+            "chunk_id": "who_hypertension_chk_0000_bdee71be",
+            "chunk_index": 0,
+            "section_id": "who_hypertension_sec_0000_2ed086ad",
+            "heading_path": [
+                "Hypertension"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0000",
+                "who_hypertension_blk_0001"
+            ],
+            "estimated_token_count": 11,
+            "chunk_sha256": "97c59879be8ccc7ce54166507acc77b8cbe8d662a5927cab981de924ea4ef513",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0001_3ce38787",
+            "chunk_index": 1,
+            "section_id": "who_hypertension_sec_0001_1e7328c3",
+            "heading_path": [
+                "Hypertension",
+                "Key facts"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0002",
+                "who_hypertension_blk_0003"
+            ],
+            "estimated_token_count": 211,
+            "chunk_sha256": "10af36fcb1c4b85aa2d2c2b6a09c27e5ddcb2003ec8394f52cde87bd0322fd7e",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0002_06eb778c",
+            "chunk_index": 2,
+            "section_id": "who_hypertension_sec_0002_415b3936",
+            "heading_path": [
+                "Hypertension",
+                "Overview"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0004",
+                "who_hypertension_blk_0005",
+                "who_hypertension_blk_0006",
+                "who_hypertension_blk_0007",
+                "who_hypertension_blk_0008",
+                "who_hypertension_blk_0009"
+            ],
+            "estimated_token_count": 165,
+            "chunk_sha256": "92d3f628eccba78d027a3fcd37798c6067f05ad3b6288e255470b86ffd5f0ec3",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0003_219421e6",
+            "chunk_index": 3,
+            "section_id": "who_hypertension_sec_0002_415b3936",
+            "heading_path": [
+                "Hypertension",
+                "Overview"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0010"
+            ],
+            "estimated_token_count": 140,
+            "chunk_sha256": "72ee0444ccba08a697cca0dde370166d4ffd8e7cbf06f8dc52e1efdc7125d322",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0004_4841c2be",
+            "chunk_index": 4,
+            "section_id": "who_hypertension_sec_0003_343edc32",
+            "heading_path": [
+                "Hypertension",
+                "Risk factors"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0011",
+                "who_hypertension_blk_0012"
+            ],
+            "estimated_token_count": 151,
+            "chunk_sha256": "d49617acc19a8a39c788fed8a9e78c1886d779d0deb45f11b95e7c1b384d46c6",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0005_c0c30fbb",
+            "chunk_index": 5,
+            "section_id": "who_hypertension_sec_0004_9a7bddd5",
+            "heading_path": [
+                "Hypertension",
+                "Symptoms"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0013",
+                "who_hypertension_blk_0014",
+                "who_hypertension_blk_0015",
+                "who_hypertension_blk_0016",
+                "who_hypertension_blk_0017",
+                "who_hypertension_blk_0018"
+            ],
+            "estimated_token_count": 201,
+            "chunk_sha256": "e9bf1d8965aad518ab749aa5639eb1d8e831c041748f0c22f87ea516e76981df",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0006_a90a0975",
+            "chunk_index": 6,
+            "section_id": "who_hypertension_sec_0004_9a7bddd5",
+            "heading_path": [
+                "Hypertension",
+                "Symptoms"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0019"
+            ],
+            "estimated_token_count": 114,
+            "chunk_sha256": "186b0ee7f5d4fe15684de98c154c241704dfeb1b5a870611109b261a8af5461b",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0007_56071d2b",
+            "chunk_index": 7,
+            "section_id": "who_hypertension_sec_0005_9cf734e8",
+            "heading_path": [
+                "Hypertension",
+                "Treatment"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0020",
+                "who_hypertension_blk_0021",
+                "who_hypertension_blk_0022",
+                "who_hypertension_blk_0023",
+                "who_hypertension_blk_0024",
+                "who_hypertension_blk_0025",
+                "who_hypertension_blk_0026"
+            ],
+            "estimated_token_count": 164,
+            "chunk_sha256": "5c8b47c323243de78d9babf1fcce2bb6e9798f14aeac11ba1e79b541457a4de2",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0008_47ea310e",
+            "chunk_index": 8,
+            "section_id": "who_hypertension_sec_0005_9cf734e8",
+            "heading_path": [
+                "Hypertension",
+                "Treatment"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0027",
+                "who_hypertension_blk_0028"
+            ],
+            "estimated_token_count": 151,
+            "chunk_sha256": "5a86daf6945378e440e04398d2027b9c1ec80786fc2c100b44089d1e256324cc",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0009_9e2d3445",
+            "chunk_index": 9,
+            "section_id": "who_hypertension_sec_0006_89c84cf7",
+            "heading_path": [
+                "Hypertension",
+                "Prevention"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0029",
+                "who_hypertension_blk_0030",
+                "who_hypertension_blk_0031",
+                "who_hypertension_blk_0032",
+                "who_hypertension_blk_0033"
+            ],
+            "estimated_token_count": 208,
+            "chunk_sha256": "a4ed685118a12441ad125766acccb295b69747bdd85cc0e27fb77aceb2691021",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0010_9fef3fb2",
+            "chunk_index": 10,
+            "section_id": "who_hypertension_sec_0006_89c84cf7",
+            "heading_path": [
+                "Hypertension",
+                "Prevention"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0034",
+                "who_hypertension_blk_0035",
+                "who_hypertension_blk_0036",
+                "who_hypertension_blk_0037",
+                "who_hypertension_blk_0038"
+            ],
+            "estimated_token_count": 147,
+            "chunk_sha256": "6bd4301cd28ae56850d55e237e53ae6688e70dd98100fc66201b9a9f1ac806e8",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0011_e9c3aac1",
+            "chunk_index": 11,
+            "section_id": "who_hypertension_sec_0007_d42f3a7a",
+            "heading_path": [
+                "Hypertension",
+                "Complications of uncontrolled hypertension"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0039",
+                "who_hypertension_blk_0040",
+                "who_hypertension_blk_0041",
+                "who_hypertension_blk_0042",
+                "who_hypertension_blk_0043"
+            ],
+            "estimated_token_count": 204,
+            "chunk_sha256": "0cbf389ca0fb40856338b9eb4011fde86bd798111df887c394fbf5591d2916cb",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0012_bb5372bf",
+            "chunk_index": 12,
+            "section_id": "who_hypertension_sec_0008_c0823c1b",
+            "heading_path": [
+                "Hypertension",
+                "Prevalence of hypertension"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0044",
+                "who_hypertension_blk_0045",
+                "who_hypertension_blk_0046"
+            ],
+            "estimated_token_count": 143,
+            "chunk_sha256": "09f90ec13570366fd871ee85223938e686a255825c1c6bc69dda2428ee736d0c",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0013_08fd976a",
+            "chunk_index": 13,
+            "section_id": "who_hypertension_sec_0009_111e1101",
+            "heading_path": [
+                "Hypertension",
+                "WHO response"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0047",
+                "who_hypertension_blk_0048",
+                "who_hypertension_blk_0049"
+            ],
+            "estimated_token_count": 143,
+            "chunk_sha256": "aa273da68c8c8794e9c223d334704bcc7a9ad4d938528977c65aacb5cbdc8380",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0014_e8d0ed74",
+            "chunk_index": 14,
+            "section_id": "who_hypertension_sec_0009_111e1101",
+            "heading_path": [
+                "Hypertension",
+                "WHO response"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0050"
+            ],
+            "estimated_token_count": 175,
+            "chunk_sha256": "41e949f6b9ec36307ec9963b228c571f598c43e2ba9e88caac6fdba20600d738",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0015_70c4f266",
+            "chunk_index": 15,
+            "section_id": "who_hypertension_sec_0009_111e1101",
+            "heading_path": [
+                "Hypertension",
+                "WHO response"
+            ],
+            "original_block_ids": [
+                "who_hypertension_blk_0051"
+            ],
+            "estimated_token_count": 204,
+            "chunk_sha256": "a1a1949b46642b7910c68803f4ace8851161475f38ed1c492489ca33b129557b",
+            "quality_status": "PASS"
+        }
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

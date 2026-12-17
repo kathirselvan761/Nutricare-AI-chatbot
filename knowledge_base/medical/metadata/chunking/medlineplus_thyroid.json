@@ -1,0 +1,158 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_thyroid",
+    "provenance": {
+        "source_id": "medlineplus_thyroid",
+        "organization_id": "medlineplus",
+        "document_title": "Thyroid Diseases",
+        "source_url": "https://medlineplus.gov/thyroiddiseases.html",
+        "official_document_url": "https://medlineplus.gov/thyroiddiseases.html",
+        "document_version": "official-web-edition",
+        "publication_date": "1999-04-02",
+        "last_updated_date": "2024-04-22",
+        "language": "en",
+        "medical_domains": [
+            "thyroid_disorders"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United States",
+        "raw_file_sha256": "de1e5fc3f066f366ac5661a43257e84297a67a83165d8a7f7a9363c9855d20fd",
+        "extracted_document_sha256": "d17fa960925c874a228de8aa6783c9e0790903df239658a022b74fec99e8b2aa"
+    },
+    "permissions": {
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+        "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+        "usage_restrictions": [
+            "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+        ],
+        "refresh_requirements": null,
+        "freshness_status": "FRESH",
+        "cleaning_permitted": true,
+        "chunking_permitted": true,
+        "candidate_review_storage_permitted": true,
+        "rag_processing_permitted": true,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false,
+        "clinical_use_allowed": false
+    },
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "chunking_version": "nutricare-section-chunker/1.0.0",
+    "token_estimator_version": "nutricare-offline-token-estimator/1.0.0",
+    "exact_embedding_tokenizer_verified": false,
+    "cleaned_candidate_review_path": "processed/cleaned_candidate_review/medlineplus_thyroid.json",
+    "chunks_candidate_review_path": "chunks/candidate_review/medlineplus_thyroid.json",
+    "section_count": 1,
+    "chunk_count": 2,
+    "quality_result": {
+        "source_id": "medlineplus_thyroid",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "nonempty_chunks_generated",
+                true
+            ],
+            [
+                "unique_deterministic_chunk_ids",
+                true
+            ],
+            [
+                "chunk_sha256_integrity",
+                true
+            ],
+            [
+                "source_provenance_consistent",
+                true
+            ],
+            [
+                "original_block_references_valid",
+                true
+            ],
+            [
+                "source_content_coverage_complete",
+                true
+            ],
+            [
+                "numerical_values_preserved",
+                true
+            ],
+            [
+                "medical_negations_preserved",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "tables_and_lists_preserved",
+                true
+            ],
+            [
+                "overlap_constraints_valid",
+                true
+            ],
+            [
+                "license_and_attribution_inherited",
+                true
+            ],
+            [
+                "clinical_and_ingestion_safety",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "total_chunks": 2,
+        "unique_chunks": 2,
+        "duplicate_chunks": 0,
+        "oversized_chunks": 0,
+        "original_block_count": 7,
+        "covered_block_count": 7,
+        "excluded_block_ids": [],
+        "source_coverage_ratio": 1.0,
+        "is_technically_valid": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "chunk_index_map": [
+        {
+            "chunk_id": "medlineplus_thyroid_chk_0000_37d10622",
+            "chunk_index": 0,
+            "section_id": "medlineplus_thyroid_sec_0000_63e718c3",
+            "heading_path": [
+                "Thyroid Diseases"
+            ],
+            "original_block_ids": [
+                "medlineplus_thyroid_blk_0000",
+                "medlineplus_thyroid_blk_0001",
+                "medlineplus_thyroid_blk_0002",
+                "medlineplus_thyroid_blk_0003"
+            ],
+            "estimated_token_count": 217,
+            "chunk_sha256": "a45639115928a32cc2293edbfd4dcc4f82ccac52f08019d608bee2c087333e82",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_thyroid_chk_0001_cfab20d0",
+            "chunk_index": 1,
+            "section_id": "medlineplus_thyroid_sec_0000_63e718c3",
+            "heading_path": [
+                "Thyroid Diseases"
+            ],
+            "original_block_ids": [
+                "medlineplus_thyroid_blk_0004",
+                "medlineplus_thyroid_blk_0005",
+                "medlineplus_thyroid_blk_0006"
+            ],
+            "estimated_token_count": 109,
+            "chunk_sha256": "a328eb004756e307c00ef64abf854e4a7b9ff229a5719d6f3f67e2c13385e8c7",
+            "quality_status": "PASS"
+        }
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

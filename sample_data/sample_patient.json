@@ -1,0 +1,25 @@
+
+{
+    "age": 45,
+    "gender": "male",
+    "height_cm": 170,
+    "weight_kg": 82,
+    "diagnosed_conditions": [
+        "type_2_diabetes",
+        "hypertension"
+    ],
+    "food_preference": "vegetarian",
+    "food_allergies": [
+        "peanuts"
+    ],
+    "dietary_restrictions": [
+        "clinician_advised_low_sodium"
+    ],
+    "activity_level": "lightly_active",
+    "current_treatment": [
+        "doctor_prescribed_treatment"
+    ],
+    "health_goal": "manage_condition",
+    "season": "summer",
+    "language": "english"
+}

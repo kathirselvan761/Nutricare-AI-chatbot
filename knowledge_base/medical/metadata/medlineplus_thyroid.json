@@ -1,0 +1,83 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_thyroid",
+    "discovery": {
+        "source_id": "medlineplus_thyroid",
+        "organization_id": "medlineplus",
+        "document_title": "Thyroid Diseases",
+        "document_type": "html",
+        "source_url": "https://medlineplus.gov/thyroiddiseases.html",
+        "official_document_url": "https://medlineplus.gov/thyroiddiseases.html",
+        "publication_date": "1999-04-02",
+        "last_updated_date": "2024-04-22",
+        "document_version": "official-web-edition",
+        "language": "en",
+        "medical_domains": [
+            "thyroid_disorders"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United States",
+        "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "usage_permission_status": "VERIFIED_ALLOWED",
+        "discovery_date": "2026-12-17",
+        "relevance_notes": "MedlinePlus summary covering hypothyroidism, hyperthyroidism, and nutrition/medication context.",
+        "known_limitations": [
+            "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+        ]
+    },
+    "license_evidence": {
+        "source_id": "medlineplus_thyroid",
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+        "license_evidence_url": "https://medlineplus.gov/about/using/usingcontent/",
+        "verified_date": "2026-12-17",
+        "attribution_text": "Courtesy of MedlinePlus from the National Library of Medicine.",
+        "commercial_use_allowed": true,
+        "redistribution_allowed": true,
+        "restrictions": [
+            "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+        ],
+        "notes": "Verified directly against https://medlineplus.gov/about/using/usingcontent/."
+    },
+    "usage_permission": {
+        "source_id": "medlineplus_thyroid",
+        "public_reading_permitted": true,
+        "local_download_permitted": true,
+        "local_storage_permitted": true,
+        "text_extraction_permitted": true,
+        "indexing_embedding_permitted": true,
+        "rag_processing_permitted": true,
+        "quotation_permitted": true,
+        "redistribution_permitted": true,
+        "commercial_use_permitted": true,
+        "download_permission_status": "VERIFIED_ALLOWED",
+        "rag_permission_status": "VERIFIED_ALLOWED",
+        "attribution_required": true,
+        "attribution_text": "Courtesy of MedlinePlus from the National Library of Medicine.",
+        "missing_permissions": [],
+        "restrictions": [
+            "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+        ]
+    },
+    "download_result": {
+        "source_id": "medlineplus_thyroid",
+        "source_url": "https://medlineplus.gov/thyroiddiseases.html",
+        "final_url": "https://medlineplus.gov/thyroiddiseases.html",
+        "status": "DOWNLOADED",
+        "http_status": 200,
+        "content_type": "text/html",
+        "resolved_ip": "2600:9000:23d0:6000:1:6b7c:7400:93a1",
+        "local_file_path": "raw/medlineplus_thyroid.html",
+        "file_size_bytes": 134574,
+        "decompressed_size_bytes": 134574,
+        "file_sha256": "de1e5fc3f066f366ac5661a43257e84297a67a83165d8a7f7a9363c9855d20fd",
+        "redirect_count": 0,
+        "downloaded_at_utc": "2026-12-17T01:01:09.790351+00:00",
+        "error_reason": null
+    },
+    "verified_file_sha256": "de1e5fc3f066f366ac5661a43257e84297a67a83165d8a7f7a9363c9855d20fd",
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

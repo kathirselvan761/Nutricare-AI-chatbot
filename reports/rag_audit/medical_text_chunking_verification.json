@@ -1,0 +1,153 @@
+{
+  "project": "NutriCare AI Chatbot",
+  "step": "12.7",
+  "timestamp_utc": "2026-12-17T02:31:42.039206+00:00",
+  "overall_status": "PASS",
+  "total_checks": 12,
+  "passed_checks": 12,
+  "failed_checks": 0,
+  "checks": [
+    {
+      "section": "OFFLINE",
+      "name": "Correct Python environment",
+      "status": "PASS",
+      "passed": true,
+      "detail": "Python 3.12.0 in .venv312"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Chunking configuration, limits & isolation",
+      "status": "PASS",
+      "passed": true,
+      "detail": "target=180-220, max=256, overlap=30"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Chunking schemas & immutability",
+      "status": "PASS",
+      "passed": true,
+      "detail": "Frozen strict Pydantic chunk schemas verified"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Medical text cleaner & preservation validator",
+      "status": "PASS",
+      "passed": true,
+      "detail": "cleaned_blocks=5, preservation=True"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Section builder & offline token estimator",
+      "status": "PASS",
+      "passed": true,
+      "detail": "sections=1, est_tokens=46 (is_exact_model_tokenizer=False)"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Deterministic chunk IDs & provenance/license inheritance",
+      "status": "PASS",
+      "passed": true,
+      "detail": "Deterministic chunk IDs verified (1 chunk(s))"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Numbers, negations, warnings, tables & Tamil preservation",
+      "status": "PASS",
+      "passed": true,
+      "detail": "Numbers, negations, Tamil, warnings, tables, lists preserved"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Source freshness, coverage & path containment",
+      "status": "PASS",
+      "passed": true,
+      "detail": "stale_blocked=True, coverage=1.0, traversal_blocked=True"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Existing ML safety restrictions",
+      "status": "PASS",
+      "passed": true,
+      "detail": "ML research disabled locally, clinical_use_allowed=False"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Existing production, ML, raw & extraction file preservation",
+      "status": "PASS",
+      "passed": true,
+      "detail": "157/157 baseline production, ML, raw, extraction & registry files unchanged"
+    },
+    {
+      "section": "LIVE_ARTIFACTS",
+      "name": "Chunk manifest, SHA256, coverage & provenance",
+      "status": "PASS",
+      "passed": true,
+      "detail": "chunked=16/20 docs, total_chunks=191, coverage=1.0, review_req_excluded=4"
+    },
+    {
+      "section": "LIVE_ARTIFACTS",
+      "name": "Candidate-review isolation & zero unauthorized ingestion",
+      "status": "PASS",
+      "passed": true,
+      "detail": "pending=16, eligible_docs=0, eligible_chunks=0, no production chunks or FAISS/BM25 indexes"
+    }
+  ],
+  "chunking_summary": {
+    "documents_inspected": 20,
+    "documents_permitted": 16,
+    "documents_cleaned": 16,
+    "documents_chunked": 16,
+    "documents_blocked": 4,
+    "documents_requiring_review": 4,
+    "documents_failed": 0,
+    "total_original_content_blocks": 488,
+    "total_cleaned_content_blocks": 488,
+    "total_sections": 113,
+    "total_chunks": 191,
+    "unique_chunks": 191,
+    "duplicate_chunks_detected": 0,
+    "oversized_chunks": 0,
+    "min_estimated_token_count": 9,
+    "avg_estimated_token_count": 149.03,
+    "max_estimated_token_count": 256,
+    "overall_source_coverage_ratio": 1.0,
+    "total_excluded_blocks_in_chunked_docs": 0,
+    "represented_medical_domains": [
+      "general_nutrition",
+      "diabetes",
+      "hypertension",
+      "obesity",
+      "cardiovascular_disease",
+      "dyslipidemia",
+      "thyroid_disorders",
+      "pcos",
+      "anemia",
+      "digestive_disorders",
+      "food_allergies",
+      "food_intolerances",
+      "hydration",
+      "physical_activity",
+      "general_medication_education",
+      "ncd_prevention"
+    ],
+    "pending_clinical_reviews": 16,
+    "approved_clinical_reviews": 0,
+    "production_eligible_documents": 0,
+    "production_eligible_chunks": 0,
+    "clinical_use_allowed": false,
+    "patient_facing_allowed": false
+  },
+  "safety": {
+    "external_network_requests": 0,
+    "gemini_api_requests": 0,
+    "live_ml_prediction_requests": 0,
+    "embedding_models_downloaded": 0,
+    "embeddings_generated": 0,
+    "faiss_indexes_created": 0,
+    "bm25_indexes_created": 0,
+    "real_patient_data_used": false,
+    "clinical_use_allowed": false,
+    "patient_facing_rag_allowed": false,
+    "existing_ml_models_modified": false
+  }
+}

@@ -1,0 +1,145 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_digestive",
+    "provenance": {
+        "source_id": "medlineplus_digestive",
+        "organization_id": "medlineplus",
+        "document_title": "Digestive Diseases",
+        "source_url": "https://medlineplus.gov/digestivediseases.html",
+        "official_document_url": "https://medlineplus.gov/digestivediseases.html",
+        "document_version": "official-web-edition",
+        "publication_date": "1999-09-09",
+        "last_updated_date": "2025-11-24",
+        "language": "en",
+        "medical_domains": [
+            "digestive_disorders"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United States",
+        "raw_file_sha256": "db3fb69342f2a3b37d6785613d3ad98f5787df1f422c49e2d2ab0bece75ae6f7",
+        "extracted_document_sha256": "dbfc515ea578ed7e43e6acec0e82302537e20cda8e21ccad9cc3d4629a1194ab"
+    },
+    "permissions": {
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+        "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+        "usage_restrictions": [
+            "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+        ],
+        "refresh_requirements": null,
+        "freshness_status": "FRESH",
+        "cleaning_permitted": true,
+        "chunking_permitted": true,
+        "candidate_review_storage_permitted": true,
+        "rag_processing_permitted": true,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false,
+        "clinical_use_allowed": false
+    },
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "chunking_version": "nutricare-section-chunker/1.0.0",
+    "token_estimator_version": "nutricare-offline-token-estimator/1.0.0",
+    "exact_embedding_tokenizer_verified": false,
+    "cleaned_candidate_review_path": "processed/cleaned_candidate_review/medlineplus_digestive.json",
+    "chunks_candidate_review_path": "chunks/candidate_review/medlineplus_digestive.json",
+    "section_count": 1,
+    "chunk_count": 1,
+    "quality_result": {
+        "source_id": "medlineplus_digestive",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "nonempty_chunks_generated",
+                true
+            ],
+            [
+                "unique_deterministic_chunk_ids",
+                true
+            ],
+            [
+                "chunk_sha256_integrity",
+                true
+            ],
+            [
+                "source_provenance_consistent",
+                true
+            ],
+            [
+                "original_block_references_valid",
+                true
+            ],
+            [
+                "source_content_coverage_complete",
+                true
+            ],
+            [
+                "numerical_values_preserved",
+                true
+            ],
+            [
+                "medical_negations_preserved",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "tables_and_lists_preserved",
+                true
+            ],
+            [
+                "overlap_constraints_valid",
+                true
+            ],
+            [
+                "license_and_attribution_inherited",
+                true
+            ],
+            [
+                "clinical_and_ingestion_safety",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "total_chunks": 1,
+        "unique_chunks": 1,
+        "duplicate_chunks": 0,
+        "oversized_chunks": 0,
+        "original_block_count": 7,
+        "covered_block_count": 7,
+        "excluded_block_ids": [],
+        "source_coverage_ratio": 1.0,
+        "is_technically_valid": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "chunk_index_map": [
+        {
+            "chunk_id": "medlineplus_digestive_chk_0000_da76e197",
+            "chunk_index": 0,
+            "section_id": "medlineplus_digestive_sec_0000_4e405673",
+            "heading_path": [
+                "Digestive Diseases"
+            ],
+            "original_block_ids": [
+                "medlineplus_digestive_blk_0000",
+                "medlineplus_digestive_blk_0001",
+                "medlineplus_digestive_blk_0002",
+                "medlineplus_digestive_blk_0003",
+                "medlineplus_digestive_blk_0004",
+                "medlineplus_digestive_blk_0005",
+                "medlineplus_digestive_blk_0006"
+            ],
+            "estimated_token_count": 212,
+            "chunk_sha256": "4c56ba744a571fc53aa7f7719ee5f8f442759ed7ae46fea2f6b4d0367f775fea",
+            "quality_status": "PASS"
+        }
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

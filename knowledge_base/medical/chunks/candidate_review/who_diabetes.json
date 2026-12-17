@@ -1,0 +1,992 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "who_diabetes",
+    "chunk_count": 16,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "who_diabetes_chk_0000_0f820315",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0000_e6e3cc29",
+            "heading_path": [
+                "Diabetes"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "who_diabetes_blk_0000",
+                "who_diabetes_blk_0001"
+            ],
+            "original_source_locations": [
+                "html:#content h1",
+                "html:.sf-item-header-wrapper .timestamp"
+            ],
+            "chunk_text": "[Diabetes]\n11 November 2026",
+            "character_count": 27,
+            "word_count": 4,
+            "estimated_token_count": 9,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [
+                "11 November 2026"
+            ],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "a1c2baf27f64829181cdd296ffdf358a90df0d28cb0ff1982994dd5af4f1e8a9",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0001_0004d901",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0001_9bfa120f",
+            "heading_path": [
+                "Diabetes",
+                "Key facts"
+            ],
+            "chunk_index": 1,
+            "original_block_ids": [
+                "who_diabetes_blk_0002",
+                "who_diabetes_blk_0003"
+            ],
+            "original_source_locations": [
+                "html:h2[3]",
+                "html:ul[4]"
+            ],
+            "chunk_text": "[Diabetes > Key facts]\n- The number of people living with diabetes rose from 200 million in 1990 to 830 million in 2022. Prevalence has been rising more rapidly in low- and middle-income countries than in high-income countries.\n- More than half of people living with diabetes did not take medication for their diabetes in 2022. Diabetes treatment coverage was lowest in low- and middle-income countries.\n- Diabetes causes blindness, kidney failure, heart attacks, stroke and lower limb amputation.\n- In 2023, diabetes and kidney disease due to diabetes caused around 2.4 million deaths. In addition, around 10% of cardiovascular deaths were caused by high blood glucose.\n- A healthy diet, regular physical activity, maintaining a normal body weight and avoiding tobacco use are ways to prevent or delay the onset of type 2 diabetes.\n- Diabetes can be treated with diet, physical activity and medication, and its consequences avoided through regular screening for complications and timely treatment.",
+            "character_count": 998,
+            "word_count": 158,
+            "estimated_token_count": 256,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "0265932b537d3e98fb9a5e748cff3d658b3e8471842a3c495b9594f4b38fdbb9",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0002_d8d0fd78",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0002_7b214b64",
+            "heading_path": [
+                "Diabetes",
+                "Overview"
+            ],
+            "chunk_index": 2,
+            "original_block_ids": [
+                "who_diabetes_blk_0004",
+                "who_diabetes_blk_0005"
+            ],
+            "original_source_locations": [
+                "html:h2[5]",
+                "html:p[2]"
+            ],
+            "chunk_text": "[Diabetes > Overview]\nDiabetes is a chronic disease that occurs either when the pancreas does not produce enough insulin or when the body cannot effectively use the insulin it produces. Insulin is a hormone that regulates blood glucose. Hyperglycaemia, also called raised blood glucose or raised blood sugar, is a common effect of uncontrolled diabetes and over time leads to serious damage to many of the body's systems, especially the nerves and blood vessels. In 2022 , 14% of adults aged 18 years and older were living with diabetes, an increase from 7% in 1990. More than half (59%) of adults aged 30 years and over living with diabetes were not taking medication for their diabetes in 2022. Diabetes treatment coverage was lowest in low- and middle-income countries.",
+            "character_count": 772,
+            "word_count": 128,
+            "estimated_token_count": 194,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "d34891aee5495e549f4d6ae1680fb802f7805d87595dd9475829abcc0edc8660",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0003_bb470004",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0002_7b214b64",
+            "heading_path": [
+                "Diabetes",
+                "Overview"
+            ],
+            "chunk_index": 3,
+            "original_block_ids": [
+                "who_diabetes_blk_0004",
+                "who_diabetes_blk_0005"
+            ],
+            "original_source_locations": [
+                "html:h2[5]",
+                "html:p[2]"
+            ],
+            "chunk_text": "[Diabetes > Overview]\nDiabetes treatment coverage was lowest in low- and middle-income countries. In 2023, diabetes was the direct cause of 2.0 million deaths and 44% of all deaths due to diabetes occurred before the age of 70 years. Another 390 000 kidney disease deaths were caused by diabetes, and high blood glucose causes around 10% of cardiovascular deaths (1) . Since 2000, mortality rates from diabetes have been increasing. By contrast, the probability of dying from any one of the four main noncommunicable diseases (cardiovascular diseases, cancer, chronic respiratory diseases or diabetes) between the ages of 30 and 70 decreased by 21% globally between 2000 and 2023.",
+            "character_count": 680,
+            "word_count": 108,
+            "estimated_token_count": 179,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "who_diabetes_chk_0002_d8d0fd78",
+                "overlap_estimated_tokens": 20,
+                "overlap_preview": "Diabetes treatment coverage was lowest in low- and middle-income countries."
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "beacdfcad4c3f5f0fa3336db381bb2bee14bba42b14a0b4209f71a506f7b3423",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0004_6965cee4",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0003_85c72231",
+            "heading_path": [
+                "Diabetes",
+                "Symptoms"
+            ],
+            "chunk_index": 4,
+            "original_block_ids": [
+                "who_diabetes_blk_0006",
+                "who_diabetes_blk_0007",
+                "who_diabetes_blk_0008",
+                "who_diabetes_blk_0009"
+            ],
+            "original_source_locations": [
+                "html:h2[6]",
+                "html:p[2]",
+                "html:ul[7]"
+            ],
+            "chunk_text": "[Diabetes > Symptoms]\nSymptoms of diabetes may occur suddenly. In type 2 diabetes, the symptoms can be mild and may take many years to be noticed. Symptoms of diabetes include:\n- feeling very thirsty\n- needing to urinate more often than usual\n- blurred vision\n- feeling tired\n- losing weight unintentionally.\n\nOver time, diabetes can damage blood vessels in the heart, eyes, kidneys and nerves. People with diabetes have a higher risk of health problems including heart attack, stroke and kidney failure. Diabetes can cause permanent vision loss by damaging blood vessels in the eyes. Many people with diabetes develop problems with their feet from nerve damage and poor blood flow. This can cause foot ulcers and may lead to amputation.",
+            "character_count": 737,
+            "word_count": 122,
+            "estimated_token_count": 176,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "fbcd158835637afd543c9c20a6d1838a8db132c095c781c3f000806965d430c3",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0005_755dc38d",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0004_88c89706",
+            "heading_path": [
+                "Diabetes",
+                "Type 1 diabetes"
+            ],
+            "chunk_index": 5,
+            "original_block_ids": [
+                "who_diabetes_blk_0010",
+                "who_diabetes_blk_0011"
+            ],
+            "original_source_locations": [
+                "html:h2[8]",
+                "html:p[2]"
+            ],
+            "chunk_text": "[Diabetes > Type 1 diabetes]\nType 1 diabetes (previously known as insulin-dependent, juvenile or childhood-onset) is characterized by deficient insulin production and requires daily administration of insulin. In 2025 there were around 9.5 million people with type 1 diabetes, with more than 500 000 new cases diagnosed; the majority of them live in high-income countries (2) . Neither its cause nor the means to prevent it are known.",
+            "character_count": 433,
+            "word_count": 68,
+            "estimated_token_count": 119,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "77ae44168b69521892788c9ce993c21ac2b730329e8c6a832ad026a8a8012a2a",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0006_dd0ba899",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0005_00999824",
+            "heading_path": [
+                "Diabetes",
+                "Type 2 diabetes"
+            ],
+            "chunk_index": 6,
+            "original_block_ids": [
+                "who_diabetes_blk_0012",
+                "who_diabetes_blk_0013"
+            ],
+            "original_source_locations": [
+                "html:h2[9]",
+                "html:p[2]"
+            ],
+            "chunk_text": "[Diabetes > Type 2 diabetes]\nType 2 diabetes affects how your body uses sugar (glucose) for energy. It stops the body from using insulin properly, which can lead to high levels of blood sugar if not treated. Over time, type 2 diabetes can cause serious damage to the body, especially nerves and blood vessels. Type 2 diabetes is often preventable. Factors that contribute to developing type 2 diabetes include being overweight, not getting enough exercise, and genetics. Early diagnosis is important to prevent the worst effects of type 2 diabetes. The best way to detect diabetes early is to get regular check-ups and blood tests with a health-care provider. Symptoms of type 2 diabetes can be mild. They may take several years to be noticed. Symptoms may be similar to those of type 1 diabetes but are often less marked.",
+            "character_count": 822,
+            "word_count": 140,
+            "estimated_token_count": 208,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "60f51220e4290e13a8d3ec03eb4e4451cc33bf725989dbe245cae35a440bdde4",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0007_4248184a",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0005_00999824",
+            "heading_path": [
+                "Diabetes",
+                "Type 2 diabetes"
+            ],
+            "chunk_index": 7,
+            "original_block_ids": [
+                "who_diabetes_blk_0012",
+                "who_diabetes_blk_0013"
+            ],
+            "original_source_locations": [
+                "html:h2[9]",
+                "html:p[2]"
+            ],
+            "chunk_text": "[Diabetes > Type 2 diabetes]\nSymptoms may be similar to those of type 1 diabetes but are often less marked. As a result, the disease may be diagnosed several years after onset, after complications have already arisen. More than 95% of people with diabetes have type 2 diabetes. Type 2 diabetes was formerly called non-insulin dependent, or adult onset. Until recently, this type of diabetes was seen only in adults but it is now also occurring increasingly frequently in children.",
+            "character_count": 480,
+            "word_count": 80,
+            "estimated_token_count": 123,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "who_diabetes_chk_0006_dd0ba899",
+                "overlap_estimated_tokens": 19,
+                "overlap_preview": "Symptoms may be similar to those of type 1 diabetes but are often less marked."
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "b33eff020fc6f486a79a099b5af780c122015827ea74a7a563bad3fb255b3c83",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0008_c73e0ff6",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0006_fdb1b3de",
+            "heading_path": [
+                "Diabetes",
+                "Gestational diabetes"
+            ],
+            "chunk_index": 8,
+            "original_block_ids": [
+                "who_diabetes_blk_0014",
+                "who_diabetes_blk_0015"
+            ],
+            "original_source_locations": [
+                "html:h2[10]",
+                "html:p[2]"
+            ],
+            "chunk_text": "[Diabetes > Gestational diabetes]\nGestational diabetes is hyperglycaemia with blood glucose values above normal but below those diagnostic of diabetes. Gestational diabetes occurs during pregnancy. Women with gestational diabetes are at an increased risk of complications during pregnancy and at delivery. These women and possibly their children are also at increased risk of type 2 diabetes in the future. Gestational diabetes is diagnosed through prenatal screening, rather than through reported symptoms.",
+            "character_count": 507,
+            "word_count": 71,
+            "estimated_token_count": 126,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "ab161d7c17b6711da71839a017402ddf7b619d910dbdb6ffc3b0ed3246fe39d0",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0009_add52603",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0007_c4dc2265",
+            "heading_path": [
+                "Diabetes",
+                "Impaired glucose tolerance and impaired fasting glycaemia"
+            ],
+            "chunk_index": 9,
+            "original_block_ids": [
+                "who_diabetes_blk_0016",
+                "who_diabetes_blk_0017"
+            ],
+            "original_source_locations": [
+                "html:h2[11]",
+                "html:p[2]"
+            ],
+            "chunk_text": "[Diabetes > Impaired glucose tolerance and impaired fasting glycaemia]\nImpaired glucose tolerance (IGT) and impaired fasting glycaemia (IFG) are intermediate conditions in the transition between normality and diabetes. People with IGT or IFG are at high risk of progressing to type 2 diabetes, although this is not inevitable.",
+            "character_count": 326,
+            "word_count": 48,
+            "estimated_token_count": 90,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "42e04993ecd531a32a866022c23a6bf3e71fcb3eaecddfec0c9baa89a390788d",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0010_14ccf09d",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0008_6bcb2e36",
+            "heading_path": [
+                "Diabetes",
+                "Prevention"
+            ],
+            "chunk_index": 10,
+            "original_block_ids": [
+                "who_diabetes_blk_0018",
+                "who_diabetes_blk_0019",
+                "who_diabetes_blk_0020"
+            ],
+            "original_source_locations": [
+                "html:h2[12]",
+                "html:p[2]",
+                "html:ul[13]"
+            ],
+            "chunk_text": "[Diabetes > Prevention]\nLifestyle changes are the best way to prevent or delay the onset of type 2 diabetes. To help prevent type 2 diabetes and its complications, people should:\n- reach and keep a health body weight\n- stay physically active with at least 150 minutes of moderate exercise each week\n- eat a healthy diet and avoid sugar and saturated fat\n- not smoke tobacco.",
+            "character_count": 374,
+            "word_count": 67,
+            "estimated_token_count": 95,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "c287e5da204e25340f1acbb5730c3957f4dbae9df68de227017ed8e62b0a5bd2",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0011_db9d0db2",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0009_8b0627ea",
+            "heading_path": [
+                "Diabetes",
+                "Diagnosis and treatment"
+            ],
+            "chunk_index": 11,
+            "original_block_ids": [
+                "who_diabetes_blk_0021",
+                "who_diabetes_blk_0022",
+                "who_diabetes_blk_0023"
+            ],
+            "original_source_locations": [
+                "html:h2[14]",
+                "html:p[2]",
+                "html:ul[15]"
+            ],
+            "chunk_text": "[Diabetes > Diagnosis and treatment]\nEarly diagnosis can be accomplished through relatively inexpensive testing of blood glucose. People with type 1 diabetes need insulin injections for survival. One of the most important ways to treat diabetes is to keep a healthy lifestyle. Some people with type 2 diabetes will need to take medicines to help manage their blood sugar levels. These can include insulin injections or other medicines. Some examples include:\n- metformin\n- sulfonylureas\n- sodium-glucose co-transporters type 2 (SGLT-2) inhibitors.",
+            "character_count": 547,
+            "word_count": 82,
+            "estimated_token_count": 147,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "d3a4ac5be07a26801f6903152505aa61390bf85c21402e8dc3ba0bf7c7862fd2",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0012_fb55ad74",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0009_8b0627ea",
+            "heading_path": [
+                "Diabetes",
+                "Diagnosis and treatment"
+            ],
+            "chunk_index": 12,
+            "original_block_ids": [
+                "who_diabetes_blk_0024",
+                "who_diabetes_blk_0025"
+            ],
+            "original_source_locations": [
+                "html:p[2]",
+                "html:ul[16]"
+            ],
+            "chunk_text": "[Diabetes > Diagnosis and treatment]\nAlong with medicines to lower blood sugar, people with diabetes often need medications to lower their blood pressure and statins to reduce the risk of complications. Additional medical care may be needed to treat the effects of diabetes:\n- foot care to treat ulcers\n- screening and treatment for kidney disease\n- eye exams to screen for retinopathy (which causes blindness).",
+            "character_count": 411,
+            "word_count": 66,
+            "estimated_token_count": 103,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "83a9bfd38de10ac45278d4274013e98fe97c7a47fc3e4c1a967bc222bafbb6d7",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0013_cec6b876",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0010_d2cc5b53",
+            "heading_path": [
+                "Diabetes",
+                "WHO response"
+            ],
+            "chunk_index": 13,
+            "original_block_ids": [
+                "who_diabetes_blk_0026",
+                "who_diabetes_blk_0027",
+                "who_diabetes_blk_0028"
+            ],
+            "original_source_locations": [
+                "html:h2[17]",
+                "html:p[2]",
+                "html:ul[18]"
+            ],
+            "chunk_text": "[Diabetes > WHO response]\nWHO aims to stimulate and support the adoption of effective measures for the surveillance, prevention and control of diabetes and its complications, particularly in low- and middle-income countries. To this end, WHO:\n- provides scientific guidelines for the prevention of major noncommunicable diseases including diabetes;\n- develops norms and standards for diabetes diagnosis and care;\n- builds awareness on the global epidemic of diabetes, marking World Diabetes Day (14 November); and\n- conducts surveillance of diabetes and its risk factors.",
+            "character_count": 571,
+            "word_count": 84,
+            "estimated_token_count": 155,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "f7aaab32f2beadfdc29109ebb4e8949a8fc9fb6be659b5559cc99174e39d5747",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0014_44acacad",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0010_d2cc5b53",
+            "heading_path": [
+                "Diabetes",
+                "WHO response"
+            ],
+            "chunk_index": 14,
+            "original_block_ids": [
+                "who_diabetes_blk_0029"
+            ],
+            "original_source_locations": [
+                "html:p[2]"
+            ],
+            "chunk_text": "[Diabetes > WHO response]\nIn April 2021 WHO launched the Global Diabetes Compact, a global initiative aiming for sustained improvements in diabetes prevention and care, with a particular focus on supporting low- and middle-income countries. In May 2021, the World Health Assembly agreed a Resolution on strengthening prevention and control of diabetes. In May 2022 the World Health Assembly endorsed five global diabetes coverage targets to be achieved by 2030. To learn more about the Global Diabetes Compact, to access diabetes-related technical publications to get involved in upcoming initiatives, visit the Global Diabetes Compact webpage . References 1) Institute for Health Metrics and Evaluation (IHME). GBD Results.",
+            "character_count": 724,
+            "word_count": 107,
+            "estimated_token_count": 190,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "efdcaf39c80affb269aad8cb302428bef397bc0402a59020d530a36c1d47b858",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_diabetes_chk_0015_dda3d952",
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_diabetes_sec_0010_d2cc5b53",
+            "heading_path": [
+                "Diabetes",
+                "WHO response"
+            ],
+            "chunk_index": 15,
+            "original_block_ids": [
+                "who_diabetes_blk_0029"
+            ],
+            "original_source_locations": [
+                "html:p[2]"
+            ],
+            "chunk_text": "[Diabetes > WHO response]\nGBD Results. Seattle, WA: IHME, University of Washington, 2025. https://vizhub.healthdata.org/gbd-results/ 2) Ogle GD, Wang F, Haynes A, Gregory GA, King TW, Deng K, Dabelea D, James S, Jenkins AJ, Li X, Ma RCW, Maahs DM, Oram RA, Pihoker C, Svensson J, Zhou Z, Magliano DJ, Maniam J. Global type 1 diabetes prevalence, incidence, and mortality estimates 2025: Results from the International diabetes Federation Atlas, 11th Edition, and the T1D Index Version 3.0 Diabetes Research and Clinical Practice, 2025; 225 10.1016/j.diabres.2025.112277",
+            "character_count": 569,
+            "word_count": 84,
+            "estimated_token_count": 188,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "who_diabetes_chk_0014_44acacad",
+                "overlap_estimated_tokens": 4,
+                "overlap_preview": "GBD Results."
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "extracted_document_sha256": "7791d17dd8bf849b72a648bfd5b2e76ae67739cdaf0375756bc708d4feb06c44",
+            "chunk_sha256": "52043823a646113b50c9c21982b978b01dcbf504e7b99196bc196aa54c1b58b7",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

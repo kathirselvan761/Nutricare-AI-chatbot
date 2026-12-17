@@ -1,0 +1,352 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_lactose_intolerance",
+    "organization_id": "medlineplus",
+    "document_title": "Lactose Intolerance",
+    "raw_file_sha256": "f633da5cf58d1ac8c7f4664d0d49363a7e31bb8f415e382737eed2e4dc01b6f5",
+    "extracted_document_sha256": "38464871ae0b67545f456c894db2a19358c18513fbb7055c6194c930a453086f",
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "cleaned_timestamp": "2026-12-17T02:24:04.252204+00:00",
+    "cleaned_blocks": [
+        {
+            "block_id": "medlineplus_lactose_intolerance_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Lactose Intolerance"
+            ],
+            "source_location": "html:#mplus-content article .page-info h1",
+            "original_text": "Lactose Intolerance",
+            "cleaned_text": "Lactose Intolerance",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 1,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_lactose_intolerance_blk_0000",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 19,
+                    "chars_after": 19,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_lactose_intolerance_blk_0001",
+            "block_type": "note",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Lactose Intolerance"
+            ],
+            "source_location": "html:#mplus-content article .page-info .alsocalled",
+            "original_text": "Also called: Dairy product intolerance, Lactase deficiency, Milk intolerance",
+            "cleaned_text": "Also called: Dairy product intolerance, Lactase deficiency, Milk intolerance",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": "provenance_note",
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_lactose_intolerance_blk_0001",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 76,
+                    "chars_after": 76,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_lactose_intolerance_blk_0002",
+            "block_type": "paragraph",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Lactose Intolerance"
+            ],
+            "source_location": "html:p[1]",
+            "original_text": "Lactose intolerance means that you cannot digest foods with lactose in them. Lactose is the sugar found in milk and foods made with milk. After eating foods with lactose in them, you may feel sick to your stomach. You may also have:",
+            "cleaned_text": "Lactose intolerance means that you cannot digest foods with lactose in them. Lactose is the sugar found in milk and foods made with milk. After eating foods with lactose in them, you may feel sick to your stomach. You may also have:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_lactose_intolerance_blk_0002",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 232,
+                    "chars_after": 232,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_lactose_intolerance_blk_0003",
+            "block_type": "unordered_list",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Lactose Intolerance"
+            ],
+            "source_location": "html:ul[2]",
+            "original_text": "Gas\nDiarrhea\nSwelling in your stomach",
+            "cleaned_text": "Gas\nDiarrhea\nSwelling in your stomach",
+            "cleaned_items": [
+                "Gas",
+                "Diarrhea",
+                "Swelling in your stomach"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_lactose_intolerance_blk_0003",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 37,
+                    "chars_after": 37,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_lactose_intolerance_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Lactose Intolerance"
+            ],
+            "source_location": "html:p[3]",
+            "original_text": "Your doctor may do a blood, breath or stool test to find out if your problems are due to lactose intolerance.",
+            "cleaned_text": "Your doctor may do a blood, breath or stool test to find out if your problems are due to lactose intolerance.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_lactose_intolerance_blk_0004",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 109,
+                    "chars_after": 109,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_lactose_intolerance_blk_0005",
+            "block_type": "paragraph",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Lactose Intolerance"
+            ],
+            "source_location": "html:p[4]",
+            "original_text": "Lactose intolerance is not serious. Eating less food with lactose, or using pills or drops to help you digest lactose usually helps. You may need to take a calcium supplement if you don't get enough of it from your diet, since milk and foods made with milk are the most common source of calcium for most people.",
+            "cleaned_text": "Lactose intolerance is not serious. Eating less food with lactose, or using pills or drops to help you digest lactose usually helps. You may need to take a calcium supplement if you don't get enough of it from your diet, since milk and foods made with milk are the most common source of calcium for most people.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_lactose_intolerance_blk_0005",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 311,
+                    "chars_after": 311,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_lactose_intolerance_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Lactose Intolerance"
+            ],
+            "source_location": "html:p[5]",
+            "original_text": "NIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+            "cleaned_text": "NIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_lactose_intolerance_blk_0006",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 69,
+                    "chars_after": 69,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        }
+    ],
+    "operations": [
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_lactose_intolerance_blk_0000",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 19,
+            "chars_after": 19,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_lactose_intolerance_blk_0001",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 76,
+            "chars_after": 76,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_lactose_intolerance_blk_0002",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 232,
+            "chars_after": 232,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_lactose_intolerance_blk_0003",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 37,
+            "chars_after": 37,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_lactose_intolerance_blk_0004",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 109,
+            "chars_after": 109,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_lactose_intolerance_blk_0005",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 311,
+            "chars_after": 311,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_lactose_intolerance_blk_0006",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 69,
+            "chars_after": 69,
+            "changed": false
+        }
+    ],
+    "preservation_result": {
+        "source_id": "medlineplus_lactose_intolerance",
+        "passed": true,
+        "checks": [
+            [
+                "block_alignment",
+                true
+            ],
+            [
+                "numbers_ranges_decimals",
+                true
+            ],
+            [
+                "inequality_symbols",
+                true
+            ],
+            [
+                "measurement_units",
+                true
+            ],
+            [
+                "medical_negations",
+                true
+            ],
+            [
+                "tamil_unicode",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "lists_preserved",
+                true
+            ],
+            [
+                "tables_preserved",
+                true
+            ],
+            [
+                "references_and_footnotes",
+                true
+            ]
+        ],
+        "flags": [],
+        "missing_numbers_or_units": [],
+        "missing_negations": [],
+        "missing_warnings": [],
+        "tamil_script_preserved": true,
+        "block_count_matched": true
+    },
+    "requires_review": false,
+    "cleaning_warnings": [],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

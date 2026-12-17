@@ -1,0 +1,86 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "niddk_masld_nafld",
+    "discovery": {
+        "source_id": "niddk_masld_nafld",
+        "organization_id": "niddk",
+        "document_title": "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+        "document_type": "html",
+        "source_url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash",
+        "official_document_url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash",
+        "publication_date": null,
+        "last_updated_date": null,
+        "document_version": null,
+        "language": "en",
+        "medical_domains": [
+            "masld"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United States",
+        "license_reference": "NIDDK Public Domain (U.S. Government Work)",
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "usage_permission_status": "VERIFIED_ALLOWED",
+        "discovery_date": "2026-12-17",
+        "relevance_notes": "Last Reviewed April 2021 (exact day not stated on page). Covers MASLD/NAFLD dietary and weight management.",
+        "known_limitations": [
+            "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+            "Exact publication day not specified on page (month/year only: April 2021); check for MASLD terminology updates during clinical review."
+        ]
+    },
+    "license_evidence": {
+        "source_id": "niddk_masld_nafld",
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "license_reference": "NIDDK Public Domain (U.S. Government Work)",
+        "license_evidence_url": "https://www.niddk.nih.gov/copyright",
+        "verified_date": "2026-12-17",
+        "attribution_text": "Source: National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), NIH.",
+        "commercial_use_allowed": true,
+        "redistribution_allowed": true,
+        "restrictions": [
+            "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+            "Exact publication day not specified on page (month/year only: April 2021); check for MASLD terminology updates during clinical review."
+        ],
+        "notes": "Verified directly against https://www.niddk.nih.gov/copyright."
+    },
+    "usage_permission": {
+        "source_id": "niddk_masld_nafld",
+        "public_reading_permitted": true,
+        "local_download_permitted": true,
+        "local_storage_permitted": true,
+        "text_extraction_permitted": true,
+        "indexing_embedding_permitted": true,
+        "rag_processing_permitted": true,
+        "quotation_permitted": true,
+        "redistribution_permitted": true,
+        "commercial_use_permitted": true,
+        "download_permission_status": "VERIFIED_ALLOWED",
+        "rag_permission_status": "VERIFIED_ALLOWED",
+        "attribution_required": true,
+        "attribution_text": "Source: National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), NIH.",
+        "missing_permissions": [],
+        "restrictions": [
+            "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+            "Exact publication day not specified on page (month/year only: April 2021); check for MASLD terminology updates during clinical review."
+        ]
+    },
+    "download_result": {
+        "source_id": "niddk_masld_nafld",
+        "source_url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash",
+        "final_url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash",
+        "status": "DOWNLOADED",
+        "http_status": 200,
+        "content_type": "text/html",
+        "resolved_ip": "2603:1061:14:156::1",
+        "local_file_path": "raw/niddk_masld_nafld.html",
+        "file_size_bytes": 56677,
+        "decompressed_size_bytes": 56677,
+        "file_sha256": "8461101028cc8a6fe2a5ae378516742d7f0fe30750b3113ad14d005be7544519",
+        "redirect_count": 0,
+        "downloaded_at_utc": "2026-12-17T01:01:01.816666+00:00",
+        "error_reason": null
+    },
+    "verified_file_sha256": "8461101028cc8a6fe2a5ae378516742d7f0fe30750b3113ad14d005be7544519",
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

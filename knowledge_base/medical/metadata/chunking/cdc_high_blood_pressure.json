@@ -1,0 +1,370 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "cdc_high_blood_pressure",
+    "provenance": {
+        "source_id": "cdc_high_blood_pressure",
+        "organization_id": "cdc",
+        "document_title": "About High Blood Pressure",
+        "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+        "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+        "document_version": "official-web-edition",
+        "publication_date": "2024-05-15",
+        "last_updated_date": "2026-10-13",
+        "language": "en",
+        "medical_domains": [
+            "hypertension",
+            "cardiovascular_disease"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United States",
+        "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+        "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698"
+    },
+    "permissions": {
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "license_reference": "CDC Public Domain Agency Materials",
+        "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+        "usage_restrictions": [
+            "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+        ],
+        "refresh_requirements": null,
+        "freshness_status": "FRESH",
+        "cleaning_permitted": true,
+        "chunking_permitted": true,
+        "candidate_review_storage_permitted": true,
+        "rag_processing_permitted": true,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false,
+        "clinical_use_allowed": false
+    },
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "chunking_version": "nutricare-section-chunker/1.0.0",
+    "token_estimator_version": "nutricare-offline-token-estimator/1.0.0",
+    "exact_embedding_tokenizer_verified": false,
+    "cleaned_candidate_review_path": "processed/cleaned_candidate_review/cdc_high_blood_pressure.json",
+    "chunks_candidate_review_path": "chunks/candidate_review/cdc_high_blood_pressure.json",
+    "section_count": 13,
+    "chunk_count": 14,
+    "quality_result": {
+        "source_id": "cdc_high_blood_pressure",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "nonempty_chunks_generated",
+                true
+            ],
+            [
+                "unique_deterministic_chunk_ids",
+                true
+            ],
+            [
+                "chunk_sha256_integrity",
+                true
+            ],
+            [
+                "source_provenance_consistent",
+                true
+            ],
+            [
+                "original_block_references_valid",
+                true
+            ],
+            [
+                "source_content_coverage_complete",
+                true
+            ],
+            [
+                "numerical_values_preserved",
+                true
+            ],
+            [
+                "medical_negations_preserved",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "tables_and_lists_preserved",
+                true
+            ],
+            [
+                "overlap_constraints_valid",
+                true
+            ],
+            [
+                "license_and_attribution_inherited",
+                true
+            ],
+            [
+                "clinical_and_ingestion_safety",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "total_chunks": 14,
+        "unique_chunks": 14,
+        "duplicate_chunks": 0,
+        "oversized_chunks": 0,
+        "original_block_count": 43,
+        "covered_block_count": 43,
+        "excluded_block_ids": [],
+        "source_coverage_ratio": 1.0,
+        "is_technically_valid": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "chunk_index_map": [
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0000_f2a889cc",
+            "chunk_index": 0,
+            "section_id": "cdc_high_blood_pressure_sec_0000_76063d65",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Key points"
+            ],
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0000",
+                "cdc_high_blood_pressure_blk_0001",
+                "cdc_high_blood_pressure_blk_0002"
+            ],
+            "estimated_token_count": 121,
+            "chunk_sha256": "e732497206a45bc3b9ed99ffea0743c6e8c50a73dffb9340aebea798065d3fbf",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0001_21f71919",
+            "chunk_index": 1,
+            "section_id": "cdc_high_blood_pressure_sec_0001_a3530834",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Overview"
+            ],
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0003",
+                "cdc_high_blood_pressure_blk_0004"
+            ],
+            "estimated_token_count": 80,
+            "chunk_sha256": "070e34333ae46bda88e4d1a543303c36da535faa88ef899a2fc9a56993a519b8",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0002_5c44a946",
+            "chunk_index": 2,
+            "section_id": "cdc_high_blood_pressure_sec_0002_590a5469",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Signs and symptoms"
+            ],
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0005",
+                "cdc_high_blood_pressure_blk_0006"
+            ],
+            "estimated_token_count": 59,
+            "chunk_sha256": "dbcab09bbd1cf273ba1c325d2d974e163b9bf472a0427c85a7c188b8281982bf",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0003_4b767305",
+            "chunk_index": 3,
+            "section_id": "cdc_high_blood_pressure_sec_0003_fa4a68fd",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Complications"
+            ],
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0007",
+                "cdc_high_blood_pressure_blk_0008"
+            ],
+            "estimated_token_count": 65,
+            "chunk_sha256": "b290ced691e5b67ed2fa64a33a3e8d34e4a37226fdfed97b89b91a65e26493d3",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0004_32dd366d",
+            "chunk_index": 4,
+            "section_id": "cdc_high_blood_pressure_sec_0004_ac49c885",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Complications",
+                "Heart and blood vessel disease"
+            ],
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0009",
+                "cdc_high_blood_pressure_blk_0010"
+            ],
+            "estimated_token_count": 73,
+            "chunk_sha256": "b89c1c9e52bedf554c1b4be42e4cc09ddf81d2ab7a010b725a209e3a87e0fd00",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0005_bf94bff8",
+            "chunk_index": 5,
+            "section_id": "cdc_high_blood_pressure_sec_0005_0209c31d",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Complications",
+                "Stroke and brain health"
+            ],
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0011",
+                "cdc_high_blood_pressure_blk_0012"
+            ],
+            "estimated_token_count": 65,
+            "chunk_sha256": "f7ea4ff84d7af6c81de55b3707f32d45fcfa24b44e7134cea6aae36f5299a004",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0006_14094cf4",
+            "chunk_index": 6,
+            "section_id": "cdc_high_blood_pressure_sec_0006_9f5920cd",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Complications",
+                "Resource"
+            ],
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0013",
+                "cdc_high_blood_pressure_blk_0014"
+            ],
+            "estimated_token_count": 51,
+            "chunk_sha256": "469aebdfd107353951f042dcc83752fbe72f5957da40250b5fef64641806837e",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0007_a6dfe783",
+            "chunk_index": 7,
+            "section_id": "cdc_high_blood_pressure_sec_0007_1c4400cd",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Complications",
+                "Kidney disease"
+            ],
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0015",
+                "cdc_high_blood_pressure_blk_0016"
+            ],
+            "estimated_token_count": 38,
+            "chunk_sha256": "e59a96f23a37cbb32103547604b0a960941696df3cdceb2ba8546284515c7fc3",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0008_1dfee698",
+            "chunk_index": 8,
+            "section_id": "cdc_high_blood_pressure_sec_0008_de7bb63a",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Risk factors"
+            ],
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0017",
+                "cdc_high_blood_pressure_blk_0018",
+                "cdc_high_blood_pressure_blk_0019",
+                "cdc_high_blood_pressure_blk_0020",
+                "cdc_high_blood_pressure_blk_0021",
+                "cdc_high_blood_pressure_blk_0022",
+                "cdc_high_blood_pressure_blk_0023",
+                "cdc_high_blood_pressure_blk_0024"
+            ],
+            "estimated_token_count": 190,
+            "chunk_sha256": "26a1e8bb36995daa99787cbe3f0fe190fc0090f182d79b3f2b56a73e9a2cf343",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0009_1b6e97e7",
+            "chunk_index": 9,
+            "section_id": "cdc_high_blood_pressure_sec_0009_3405dd88",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Prevention"
+            ],
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0025",
+                "cdc_high_blood_pressure_blk_0026",
+                "cdc_high_blood_pressure_blk_0027",
+                "cdc_high_blood_pressure_blk_0028",
+                "cdc_high_blood_pressure_blk_0029",
+                "cdc_high_blood_pressure_blk_0030",
+                "cdc_high_blood_pressure_blk_0031"
+            ],
+            "estimated_token_count": 206,
+            "chunk_sha256": "388dda50137d9afaebe1c46b904193fa0afb849c8b4b9bccb902398606146dd5",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0010_b10919b9",
+            "chunk_index": 10,
+            "section_id": "cdc_high_blood_pressure_sec_0009_3405dd88",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Prevention"
+            ],
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0032"
+            ],
+            "estimated_token_count": 48,
+            "chunk_sha256": "a218584e1c40e751d50ad4ca90052c42d540d8c16d72d438a559a34fa32b6adc",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0011_2634f9d3",
+            "chunk_index": 11,
+            "section_id": "cdc_high_blood_pressure_sec_0010_8dc617f5",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Diagnosis"
+            ],
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0033",
+                "cdc_high_blood_pressure_blk_0034",
+                "cdc_high_blood_pressure_blk_0035"
+            ],
+            "estimated_token_count": 139,
+            "chunk_sha256": "9b27f1b91b7424f196291e9050d8f5549e87c0b60a30055e30e68b2286f26bf9",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0012_08076ed5",
+            "chunk_index": 12,
+            "section_id": "cdc_high_blood_pressure_sec_0011_00477051",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Diagnosis",
+                "Blood pressure categories"
+            ],
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0036",
+                "cdc_high_blood_pressure_blk_0037",
+                "cdc_high_blood_pressure_blk_0038"
+            ],
+            "estimated_token_count": 218,
+            "chunk_sha256": "00e08a6c32feed33da94f57e684fbb1d2e814bca61eb58f3064a02a1d9aaca1c",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0013_2761045a",
+            "chunk_index": 13,
+            "section_id": "cdc_high_blood_pressure_sec_0012_52568df7",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Treatment"
+            ],
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0039",
+                "cdc_high_blood_pressure_blk_0040",
+                "cdc_high_blood_pressure_blk_0041",
+                "cdc_high_blood_pressure_blk_0042"
+            ],
+            "estimated_token_count": 185,
+            "chunk_sha256": "e922e47c862f0a11bb34272de26da4fbbca070bff194034d44231e3be0a3d507",
+            "quality_status": "PASS"
+        }
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

@@ -1,0 +1,133 @@
+{
+    "project": "NutriCare AI",
+    "step": 49,
+    "status": "SUCCESS",
+    "models": {
+        "food_recommendation": {
+            "task_type": "binary_classification",
+            "target_column": "ordered",
+            "model_task": "Synthetic food ordering preference ranking",
+            "output_type": "integer_class_identifier",
+            "output_classes": [
+                0,
+                1
+            ],
+            "class_mapping": {
+                "0": "not_ordered",
+                "1": "ordered"
+            },
+            "class_mapping_status": "VERIFIED_FROM_SOURCE",
+            "class_identifiers_verified": true,
+            "target_distribution": {
+                "0": {
+                    "count": 193847,
+                    "percentage": 92.5712621118131
+                },
+                "1": {
+                    "count": 15556,
+                    "percentage": 7.428737888186893
+                }
+            },
+            "probability_supported": true,
+            "probability_class_order": [
+                0,
+                1
+            ],
+            "probability_range": [
+                0.0,
+                1.0
+            ],
+            "probability_calibrated": false,
+            "ranking_score_definition": "Model probability assigned to class 1 (ordered).",
+            "clinical_food_suitability_prediction": false,
+            "prediction_accuracy_from_probability": false,
+            "verification_status": "SUCCESS",
+            "class_mapping_verified": true,
+            "positive_class": 1,
+            "negative_class": 0
+        },
+        "dietary_compliance": {
+            "task_type": "regression",
+            "target_column": "next_week_compliance",
+            "model_task": "Synthetic next-week dietary compliance prediction",
+            "prediction_horizon": "next_week",
+            "output_type": "floating_point_number",
+            "output_unit": "decimal_compliance_score",
+            "observed_target_minimum": 0.0,
+            "observed_target_maximum": 1.0,
+            "target_mean": 0.7557497037663986,
+            "target_median": 0.783,
+            "target_standard_deviation": 0.17385294201639823,
+            "configured_output_range": [
+                0.0,
+                1.0
+            ],
+            "raw_regressor_output_guaranteed_bounded": false,
+            "prediction_clipping_required": true,
+            "clipping_formula": "float(np.clip(raw_prediction, 0.0, 1.0))",
+            "percentage_conversion": "clipped_prediction * 100",
+            "probability_supported": false,
+            "confidence_score_supported": false,
+            "actual_api_clipping_verified": false,
+            "historical_formula_verified": false,
+            "verification_status": "SUCCESS"
+        },
+        "health_trend": {
+            "task_type": "multiclass_classification",
+            "target_column": "next_quarter_health_trend",
+            "model_task": "Synthetic next-quarter health trend classification",
+            "prediction_horizon": "next_quarter",
+            "output_type": "integer_class_identifier",
+            "output_classes": [
+                0,
+                1,
+                2
+            ],
+            "label_mapping": {
+                "declining": 0,
+                "improving": 1,
+                "stable": 2
+            },
+            "reverse_label_mapping": {
+                "0": "declining",
+                "1": "improving",
+                "2": "stable"
+            },
+            "class_mapping_verified": true,
+            "target_distribution": {
+                "0": {
+                    "label": "declining",
+                    "count": 1734,
+                    "percentage": 16.446931613392774
+                },
+                "1": {
+                    "label": "improving",
+                    "count": 42,
+                    "percentage": 0.3983685857915204
+                },
+                "2": {
+                    "label": "stable",
+                    "count": 8767,
+                    "percentage": 83.1546998008157
+                }
+            },
+            "probability_supported": true,
+            "probability_class_order": [
+                0,
+                1,
+                2
+            ],
+            "probability_range": [
+                0.0,
+                1.0
+            ],
+            "probability_calibrated": false,
+            "health_trend_input_present": true,
+            "target_leakage_audit": "PENDING_STEP_50",
+            "clinical_diagnosis_supported": false,
+            "verification_status": "SUCCESS"
+        }
+    },
+    "clinical_use_allowed": false,
+    "finalized_at": "2026-12-15T07:17:08.297306+00:00"
+}

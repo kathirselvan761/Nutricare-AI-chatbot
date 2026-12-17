@@ -1,0 +1,372 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "cdc_diabetes_eating",
+    "organization_id": "cdc",
+    "document_title": "Healthy Eating",
+    "source_url": "https://www.cdc.gov/diabetes/healthy-eating/index.html",
+    "official_document_url": "https://www.cdc.gov/diabetes/healthy-eating/index.html",
+    "publication_date": "2024-05-15",
+    "last_updated_date": "2024-05-15",
+    "document_version": "official-web-edition",
+    "language": "en",
+    "medical_domains": [
+        "diabetes",
+        "general_nutrition"
+    ],
+    "target_audience": "general_public_education",
+    "geographic_scope": "United States",
+    "license_status": "PUBLIC_DOMAIN_VERIFIED",
+    "license_reference": "CDC Public Domain Agency Materials",
+    "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+    "usage_restrictions": [
+        "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+    ],
+    "refresh_requirements": null,
+    "raw_file_path": "raw/cdc_diabetes_eating.html",
+    "raw_file_sha256": "b79a1aaa323b9ea72a1b9696f272f042a655a91839948186b731206d2849783c",
+    "extraction_timestamp": "2026-12-17T02:00:42.157031+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "document_format": "html",
+    "content_blocks": [
+        {
+            "block_id": "cdc_diabetes_eating_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Healthy Eating"
+            ],
+            "source_location": "html:main h1",
+            "original_text": "Healthy Eating",
+            "structural_metadata": {
+                "tag": "h1"
+            },
+            "heading_level": 1
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0001",
+            "block_type": "heading",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Key points"
+            ],
+            "source_location": "html:h2[2]",
+            "original_text": "Key points",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0002",
+            "block_type": "unordered_list",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Key points"
+            ],
+            "source_location": "html:ul[4]",
+            "original_text": "Managing blood sugar is the key to living well with diabetes, and healthy eating is the key to managing blood sugar.\nSimply put, eat healthy foods in the right amounts at the right times so your blood sugar stays in your target range as much as possible.\nWork with your dietitian or diabetes educator to create a healthy eating plan and check out these resources to learn more.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 3
+            },
+            "items": [
+                "Managing blood sugar is the key to living well with diabetes, and healthy eating is the key to managing blood sugar.",
+                "Simply put, eat healthy foods in the right amounts at the right times so your blood sugar stays in your target range as much as possible.",
+                "Work with your dietitian or diabetes educator to create a healthy eating plan and check out these resources to learn more."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0003",
+            "block_type": "heading",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:h2[8]",
+            "original_text": "Eating well with diabetes",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[14]",
+            "original_text": "Diabetes Meal Planning: Discover helpful tools like the plate method and carb counting and learn about portion sizes.",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0005",
+            "block_type": "paragraph",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[20]",
+            "original_text": "Carb Counting: Here’s how counting carbs can help people with diabetes manage their blood sugar levels.",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[26]",
+            "original_text": "Carb Choices: Find out how many carbs are contained in common foods.",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0007",
+            "block_type": "paragraph",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[32]",
+            "original_text": "Eating Out: Here's how to enjoy a meal out while sticking to your healthy eating plan.",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0008",
+            "block_type": "paragraph",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[38]",
+            "original_text": "Can People With Diabetes Have Dessert?: These tips can help people with diabetes plan ahead to enjoy sweets and manage their blood sugar.",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0009",
+            "block_type": "paragraph",
+            "block_order": 9,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[44]",
+            "original_text": "Healthy Eating and the Holidays: Enjoying the holidays doesn’t mean you have to have mean a setback in your diabetes goals.",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0010",
+            "block_type": "paragraph",
+            "block_order": 10,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[50]",
+            "original_text": "Diabetes and Cultural Foods: Find out how you can embrace your culture when creating your diabetes meal plan.",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0011",
+            "block_type": "paragraph",
+            "block_order": 11,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[56]",
+            "original_text": "I Have Diabetes and Cancer. What Can I Eat?: Cancer treatment can disrupt your diabetes eating plan. Find tips to help manage both conditions.",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0012",
+            "block_type": "paragraph",
+            "block_order": 12,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[62]",
+            "original_text": "Diabetes and Kidney Disease: What to Eat?: Help for figuring out what to eat if you have diabetes and kidney disease.",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0013",
+            "block_type": "paragraph",
+            "block_order": 13,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[68]",
+            "original_text": "Fiber: The Carb That Helps You Manage Diabetes: Fiber can help you manage diabetes. Learn more about the surprising role of fiber.",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0014",
+            "block_type": "paragraph",
+            "block_order": 14,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[74]",
+            "original_text": "Diabetes and Food Insecurity: Food insecurity could increase your risk of developing type 2 diabetes or make it harder to manage.",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0015",
+            "block_type": "paragraph",
+            "block_order": 15,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[80]",
+            "original_text": "6 Tips for Eating Healthy on a Budget: These tips can help people with diabetes eat healthy on a budget.",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0016",
+            "block_type": "paragraph",
+            "block_order": 16,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[86]",
+            "original_text": "Buffet Table Tips for People with Diabetes: Provides tips for healthier eating at buffets for people with diabetes",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0017",
+            "block_type": "paragraph",
+            "block_order": 17,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[92]",
+            "original_text": "Choosing Healthy Carbs: Find out how to choose the most nutritious carbs if you’re living with diabetes.",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0018",
+            "block_type": "paragraph",
+            "block_order": 18,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:div[99]",
+            "original_text": "Spotting Hidden Sugars in Everyday Foods: Do you know how to spot hidden sugars in your everyday foods?",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "dfe-curated-link__content"
+            }
+        },
+        {
+            "block_id": "cdc_diabetes_eating_blk_0019",
+            "block_type": "note",
+            "block_order": 19,
+            "heading_hierarchy": [
+                "Healthy Eating",
+                "Eating well with diabetes"
+            ],
+            "source_location": "html:#content .callout-content-source",
+            "original_text": "Content Source: National Center for Chronic Disease Prevention and Health Promotion ; Diabetes",
+            "structural_metadata": {
+                "selector": "#content .callout-content-source",
+                "note_index": 0
+            },
+            "severity_hint": "provenance_note"
+        }
+    ],
+    "statistics": {
+        "raw_file_size_bytes": 67868,
+        "extracted_char_count": 2206,
+        "extracted_word_count": 374,
+        "heading_count": 3,
+        "paragraph_count": 15,
+        "list_count": 1,
+        "table_count": 0,
+        "warning_count": 1,
+        "reference_count": 0,
+        "footnote_count": 0,
+        "content_block_count": 20,
+        "page_count": null,
+        "extraction_duration_seconds": 0.39,
+        "extraction_warning_count": 2
+    },
+    "extraction_quality_status": "REVIEW_REQUIRED",
+    "extraction_warnings": [
+        "Hub/navigation-summary layout detected (link_ratio=0.20); linked sub-articles may contain deeper clinical details.",
+        "Parser reported structural layout, multi-column, image-page, or hub-link warnings."
+    ],
+    "limitations": [
+        "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary.",
+        "Pending qualified human clinical review; not approved for RAG ingestion or patient use."
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

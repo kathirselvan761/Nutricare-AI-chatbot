@@ -1,0 +1,474 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "cdc_healthy_eating",
+    "organization_id": "cdc",
+    "document_title": "Tips for Healthy Eating for a Healthy Weight",
+    "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+    "official_document_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+    "publication_date": "2024-05-15",
+    "last_updated_date": "2026-04-29",
+    "document_version": "official-web-edition",
+    "language": "en",
+    "medical_domains": [
+        "general_nutrition",
+        "obesity"
+    ],
+    "target_audience": "general_public_education",
+    "geographic_scope": "United States",
+    "license_status": "PUBLIC_DOMAIN_VERIFIED",
+    "license_reference": "CDC Public Domain Agency Materials",
+    "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+    "usage_restrictions": [
+        "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+    ],
+    "refresh_requirements": null,
+    "raw_file_path": "raw/cdc_healthy_eating.html",
+    "raw_file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+    "extraction_timestamp": "2026-12-17T02:00:41.231399+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "document_format": "html",
+    "content_blocks": [
+        {
+            "block_id": "cdc_healthy_eating_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight"
+            ],
+            "source_location": "html:main h1",
+            "original_text": "Tips for Healthy Eating for a Healthy Weight",
+            "structural_metadata": {
+                "tag": "h1"
+            },
+            "heading_level": 1
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0001",
+            "block_type": "heading",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Key points"
+            ],
+            "source_location": "html:#heading-xqbm-jyi-b[2]",
+            "original_text": "Key points",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0002",
+            "block_type": "unordered_list",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Key points"
+            ],
+            "source_location": "html:ul[4]",
+            "original_text": "An eating plan that helps promote health and manage weight includes a variety of nutrient-dense foods.\nHealthy eating patterns can help lower the risk for serious health problems.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 2
+            },
+            "items": [
+                "An eating plan that helps promote health and manage weight includes a variety of nutrient-dense foods.",
+                "Healthy eating patterns can help lower the risk for serious health problems."
+            ],
+            "nesting_depths": [
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0003",
+            "block_type": "heading",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Why it's important"
+            ],
+            "source_location": "html:#heading-kxi5189xgh[14]",
+            "original_text": "Why it's important",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Why it's important"
+            ],
+            "source_location": "html:p[15]",
+            "original_text": "People with healthy eating patterns live longer and are at lower risk for serious health problems such as heart disease, type 2 diabetes, and obesity. For people with chronic diseases, healthy eating can help manage these conditions and prevent complications.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0005",
+            "block_type": "paragraph",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Why it's important"
+            ],
+            "source_location": "html:p[16]",
+            "original_text": "According to the Dietary Guidelines for Americans , a healthy eating plan:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0006",
+            "block_type": "unordered_list",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Why it's important"
+            ],
+            "source_location": "html:ul[17]",
+            "original_text": "Emphasizes vegetables, fruits, protein, diary without added sugars, healthy fats, and whole grains.\nIncludes healthful protein options, such as seafood, meats, poultry, eggs, legumes (beans and peas), soy products, nuts, and seeds.\nIs low in added sugars , sodium (salt) , saturated fats, trans fats, and cholesterol.\nStays within your daily calorie needs . You can calculate your daily calorie needs by your age, sex, height, weight, and activity level.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 4
+            },
+            "items": [
+                "Emphasizes vegetables, fruits, protein, diary without added sugars, healthy fats, and whole grains.",
+                "Includes healthful protein options, such as seafood, meats, poultry, eggs, legumes (beans and peas), soy products, nuts, and seeds.",
+                "Is low in added sugars , sodium (salt) , saturated fats, trans fats, and cholesterol.",
+                "Stays within your daily calorie needs . You can calculate your daily calorie needs by your age, sex, height, weight, and activity level."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0007",
+            "block_type": "paragraph",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Why it's important"
+            ],
+            "source_location": "html:p[18]",
+            "original_text": "Keep reading for specific tips for vegetables, fruits, protein foods, and dairy with no added sugars.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0008",
+            "block_type": "heading",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Vegetables"
+            ],
+            "source_location": "html:#heading-z5ibzaohmz[21]",
+            "original_text": "Vegetables",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0009",
+            "block_type": "paragraph",
+            "block_order": 9,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Vegetables"
+            ],
+            "source_location": "html:p[22]",
+            "original_text": "Add variety to grilled or steamed vegetables with an herb such as rosemary. You can also sauté (pan-fry) vegetables in a non-stick pan with a small amount of olive oil cooking spray. Or try frozen or canned vegetables for a quick side dish—just microwave and serve. Frozen peppers, broccoli, or onions can give stews and omelets a quick and convenient boost of color and nutrients.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0010",
+            "block_type": "paragraph",
+            "block_order": 10,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Vegetables"
+            ],
+            "source_location": "html:p[23]",
+            "original_text": "Look for frozen and canned vegetables without added salt.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0011",
+            "block_type": "heading",
+            "block_order": 11,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Fruits"
+            ],
+            "source_location": "html:#heading-jktxtqnjaa[31]",
+            "original_text": "Fruits",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0012",
+            "block_type": "paragraph",
+            "block_order": 12,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Fruits"
+            ],
+            "source_location": "html:p[32]",
+            "original_text": "Fresh, frozen, or canned fruits are great choices. Try fruits beyond apples and bananas, such as mangos, pineapples, or kiwis. When fresh fruit is not in season, try a frozen, canned, or dried variety. Be aware that dried and canned fruit may contain added sugars or syrups. Choose canned varieties of fruit packed in water or in its own juice.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0013",
+            "block_type": "heading",
+            "block_order": 13,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Protein foods"
+            ],
+            "source_location": "html:#heading-z4yvl1qtz_[35]",
+            "original_text": "Protein foods",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0014",
+            "block_type": "paragraph",
+            "block_order": 14,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Protein foods"
+            ],
+            "source_location": "html:p[36]",
+            "original_text": "If your favorite recipe calls for frying fish or breading chicken, try healthier variations by baking or grilling. Maybe even try beans in place of meats. Ask friends or search the internet and magazines for recipes with fewer calories. You might be surprised to find you have a new favorite dish!",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0015",
+            "block_type": "heading",
+            "block_order": 15,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Dairy with no added sugars"
+            ],
+            "source_location": "html:#heading-8gh_b_7ikh[39]",
+            "original_text": "Dairy with no added sugars",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0016",
+            "block_type": "paragraph",
+            "block_order": 16,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Dairy with no added sugars"
+            ],
+            "source_location": "html:p[40]",
+            "original_text": "Dairy is an excellent source of protein, healthy fats, vitamins, and minerals. In addition to milk, consider regular or Greek-style yogurt without added sugars. These come in a variety of flavors and can be a great dessert substitute. Lactose-free and lactose-reduced products, as well as fortified dairy alternatives, are also options.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0017",
+            "block_type": "heading",
+            "block_order": 17,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "source_location": "html:#heading-s34ovjzz9j[43]",
+            "original_text": "Resources",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0018",
+            "block_type": "paragraph",
+            "block_order": 18,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "source_location": "html:p[44]",
+            "original_text": "Rethink Your Drink",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0019",
+            "block_type": "paragraph",
+            "block_order": 19,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "source_location": "html:p[45]",
+            "original_text": "How to Reduce Sodium",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0020",
+            "block_type": "paragraph",
+            "block_order": 20,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "source_location": "html:p[46]",
+            "original_text": "Healthy Eating Tips",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0021",
+            "block_type": "paragraph",
+            "block_order": 21,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "source_location": "html:p[47]",
+            "original_text": "Good Nutrition Starts Early",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0022",
+            "block_type": "paragraph",
+            "block_order": 22,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "source_location": "html:p[48]",
+            "original_text": "Planning Meals",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0023",
+            "block_type": "paragraph",
+            "block_order": 23,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "source_location": "html:p[49]",
+            "original_text": "Get Enough Sleep",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0024",
+            "block_type": "heading",
+            "block_order": 24,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources",
+                "Food Assistance and Food Systems Resources"
+            ],
+            "source_location": "html:h3[51]",
+            "original_text": "Food Assistance and Food Systems Resources",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0025",
+            "block_type": "note",
+            "block_order": 25,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources",
+                "Food Assistance and Food Systems Resources"
+            ],
+            "source_location": "html:div[52]",
+            "original_text": "Resources for food assistance in everyday situations, as well as before, during, and after emergencies and disasters. These resources are for individuals and organizations.",
+            "structural_metadata": {
+                "tag": "div",
+                "class": "cdc-callout__body"
+            },
+            "severity_hint": "note"
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0026",
+            "block_type": "note",
+            "block_order": 26,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources",
+                "Food Assistance and Food Systems Resources"
+            ],
+            "source_location": "html:#content .callout-content-source",
+            "original_text": "Content Source: National Center for Chronic Disease Prevention and Health Promotion (NCCDPHP)",
+            "structural_metadata": {
+                "selector": "#content .callout-content-source",
+                "note_index": 0
+            },
+            "severity_hint": "provenance_note"
+        }
+    ],
+    "statistics": {
+        "raw_file_size_bytes": 53138,
+        "extracted_char_count": 3039,
+        "extracted_word_count": 486,
+        "heading_count": 9,
+        "paragraph_count": 14,
+        "list_count": 2,
+        "table_count": 0,
+        "warning_count": 2,
+        "reference_count": 0,
+        "footnote_count": 0,
+        "content_block_count": 27,
+        "page_count": null,
+        "extraction_duration_seconds": 0.468,
+        "extraction_warning_count": 0
+    },
+    "extraction_quality_status": "PASS",
+    "extraction_warnings": [],
+    "limitations": [
+        "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary.",
+        "Pending qualified human clinical review; not approved for RAG ingestion or patient use."
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

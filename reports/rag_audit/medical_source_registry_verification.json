@@ -1,0 +1,165 @@
+{
+    "project": "NutriCare AI Chatbot",
+    "step": "12.4",
+    "timestamp_utc": "2026-12-16T20:35:52.769880+00:00",
+    "overall_status": "PASS",
+    "total_checks": 23,
+    "passed_checks": 23,
+    "failed_checks": 0,
+    "registry_counts": {
+        "candidate_organizations": 11,
+        "verified_organizations": 0,
+        "supported_medical_domains": 21,
+        "registered_medical_documents": 0,
+        "eligible_medical_documents": 0
+    },
+    "safety": {
+        "medical_documents_downloaded": 0,
+        "embedding_models_downloaded": 0,
+        "external_medical_api_requests": 0,
+        "real_patient_data_used": false,
+        "patient_facing_medical_use_allowed": false,
+        "clinical_use_allowed": false,
+        "existing_ml_models_modified": false
+    },
+    "checks": [
+        {
+            "name": "1. Correct Python environment",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Python 3.12.0 in .venv312"
+        },
+        {
+            "name": "2. Required RAG directories",
+            "status": "PASS",
+            "passed": true,
+            "detail": "9 directories verified"
+        },
+        {
+            "name": "3. Registry configuration",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Schema v1.0.0, fail_closed=True"
+        },
+        {
+            "name": "4. Organization registry loading",
+            "status": "PASS",
+            "passed": true,
+            "detail": "11 candidate organizations loaded"
+        },
+        {
+            "name": "5. Document registry loading",
+            "status": "PASS",
+            "passed": true,
+            "detail": "0 documents registered"
+        },
+        {
+            "name": "6. Source policy loading",
+            "status": "PASS",
+            "passed": true,
+            "detail": "fail_closed=True, max_review_age_days=365"
+        },
+        {
+            "name": "7. Organization schema validation",
+            "status": "PASS",
+            "passed": true,
+            "detail": "All 11 organizations validated strictly as PENDING"
+        },
+        {
+            "name": "8. Medical domain classification",
+            "status": "PASS",
+            "passed": true,
+            "detail": "21 planned domains; 0 active domains with eligible docs"
+        },
+        {
+            "name": "9. Supported language configuration",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Supported=['en', 'ta']; tanglish excluded"
+        },
+        {
+            "name": "10. Duplicate identifier protection",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Duplicate JSON keys and IDs blocked"
+        },
+        {
+            "name": "11. URL security",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Rejected 7 unsafe URL patterns"
+        },
+        {
+            "name": "12. Filesystem path security",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Traversal and outside-root paths blocked"
+        },
+        {
+            "name": "13. License verification requirements",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Unknown license and unverified usage blocked"
+        },
+        {
+            "name": "14. Document authenticity requirements",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Unverified source authenticity blocked"
+        },
+        {
+            "name": "15. Clinical review requirements",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Missing/non-approved clinical review blocked"
+        },
+        {
+            "name": "16. Review expiration handling",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Expired clinical review blocked"
+        },
+        {
+            "name": "17. File integrity requirements",
+            "status": "PASS",
+            "passed": true,
+            "detail": "SHA256 integrity mismatch blocked"
+        },
+        {
+            "name": "18. Fail-closed ingestion behavior",
+            "status": "PASS",
+            "passed": true,
+            "detail": "ingestion_allowed=True override blocked by fail-closed checks"
+        },
+        {
+            "name": "19. Zero eligible production medical documents",
+            "status": "PASS",
+            "passed": true,
+            "detail": "0 eligible production documents"
+        },
+        {
+            "name": "20. Patient-facing use disabled",
+            "status": "PASS",
+            "passed": true,
+            "detail": "patient_facing_allowed=False, clinical_use_allowed=False"
+        },
+        {
+            "name": "21. No external API requests",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Network calls blocked offline (0 external requests)"
+        },
+        {
+            "name": "22. Existing ML safety restrictions",
+            "status": "PASS",
+            "passed": true,
+            "detail": "ML research disabled, clinical_use_allowed=False"
+        },
+        {
+            "name": "23. Existing production file preservation",
+            "status": "PASS",
+            "passed": true,
+            "detail": "All 46 production Python & ML metadata files unchanged"
+        }
+    ]
+}

@@ -1,0 +1,683 @@
+{
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-12-17T01:01:21.175626+00:00",
+    "automatic_download_granted": false,
+    "automatic_ingestion_granted": false,
+    "clinical_use_allowed": false,
+    "patient_facing_allowed": false,
+    "total_discovered": 25,
+    "represented_medical_domains": [
+        "general_nutrition",
+        "diabetes",
+        "prediabetes",
+        "hypertension",
+        "masld",
+        "obesity",
+        "cardiovascular_disease",
+        "dyslipidemia",
+        "thyroid_disorders",
+        "chronic_kidney_disease",
+        "pcos",
+        "anemia",
+        "digestive_disorders",
+        "food_allergies",
+        "food_intolerances",
+        "seasonal_nutrition",
+        "hydration",
+        "physical_activity",
+        "general_medication_education",
+        "ncd_prevention"
+    ],
+    "missing_medical_domains": [
+        "emergency_guidance"
+    ],
+    "candidates": [
+        {
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "document_type": "html",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "WHO global guidance on balanced diet, fruit/vegetable intake, free sugars, fats, and salt.",
+            "known_limitations": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ]
+        },
+        {
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "document_type": "html",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "publication_date": "2026-11-11",
+            "last_updated_date": "2026-11-11",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "WHO overview of type 1/type 2 diabetes prevention, healthy diet, and physical activity.",
+            "known_limitations": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ]
+        },
+        {
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "document_type": "html",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "WHO guidance on hypertension risk factors, sodium reduction, and lifestyle modification.",
+            "known_limitations": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ]
+        },
+        {
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "document_type": "html",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "WHO overview on overweight, obesity definitions, BMI context, and dietary determinants.",
+            "known_limitations": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ]
+        },
+        {
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "document_type": "html",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "WHO physical activity recommendations supporting cardiometabolic and weight management.",
+            "known_limitations": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ]
+        },
+        {
+            "source_id": "niddk_diabetes_living",
+            "organization_id": "niddk",
+            "document_title": "Healthy Living with Diabetes",
+            "document_type": "html",
+            "source_url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
+            "official_document_url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
+            "publication_date": null,
+            "last_updated_date": null,
+            "document_version": null,
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "prediabetes",
+                "general_nutrition"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "NIDDK Public Domain (U.S. Government Work)",
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "Last Reviewed October 2023 (exact day not stated on page). Covers diabetes meal planning and healthy living.",
+            "known_limitations": [
+                "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+                "Exact publication day not specified on page (month/year only: October 2023)."
+            ]
+        },
+        {
+            "source_id": "niddk_masld_nafld",
+            "organization_id": "niddk",
+            "document_title": "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+            "document_type": "html",
+            "source_url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash",
+            "official_document_url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash",
+            "publication_date": null,
+            "last_updated_date": null,
+            "document_version": null,
+            "language": "en",
+            "medical_domains": [
+                "masld"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "NIDDK Public Domain (U.S. Government Work)",
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "Last Reviewed April 2021 (exact day not stated on page). Covers MASLD/NAFLD dietary and weight management.",
+            "known_limitations": [
+                "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+                "Exact publication day not specified on page (month/year only: April 2021); check for MASLD terminology updates during clinical review."
+            ]
+        },
+        {
+            "source_id": "niddk_ckd_nutrition",
+            "organization_id": "niddk",
+            "document_title": "Healthy Eating for Adults with Chronic Kidney Disease",
+            "document_type": "html",
+            "source_url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+            "official_document_url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+            "publication_date": null,
+            "last_updated_date": null,
+            "document_version": null,
+            "language": "en",
+            "medical_domains": [
+                "chronic_kidney_disease",
+                "general_nutrition"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "NIDDK Public Domain (U.S. Government Work)",
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "Last Reviewed January 2025 (exact day not stated on page). Covers sodium, protein, potassium, and phosphorus precautions in CKD.",
+            "known_limitations": [
+                "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+                "Exact publication day not specified on page (month/year only: January 2025)."
+            ]
+        },
+        {
+            "source_id": "cdc_healthy_eating",
+            "organization_id": "cdc",
+            "document_title": "Tips for Healthy Eating for a Healthy Weight",
+            "document_type": "html",
+            "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "official_document_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-04-29",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "obesity"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "CDC guidance on balanced eating patterns and healthy weight.",
+            "known_limitations": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ]
+        },
+        {
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "document_type": "html",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "CDC hypertension overview covering risk factors and lifestyle/dietary control.",
+            "known_limitations": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ]
+        },
+        {
+            "source_id": "cdc_diabetes_eating",
+            "organization_id": "cdc",
+            "document_title": "Healthy Eating with Diabetes",
+            "document_type": "html",
+            "source_url": "https://www.cdc.gov/diabetes/healthy-eating/index.html",
+            "official_document_url": "https://www.cdc.gov/diabetes/healthy-eating/index.html",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2024-05-15",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "general_nutrition"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "CDC meal planning and carbohydrate awareness guidance for diabetes.",
+            "known_limitations": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ]
+        },
+        {
+            "source_id": "medlineplus_cholesterol",
+            "organization_id": "medlineplus",
+            "document_title": "Cholesterol",
+            "document_type": "html",
+            "source_url": "https://medlineplus.gov/cholesterol.html",
+            "official_document_url": "https://medlineplus.gov/cholesterol.html",
+            "publication_date": "1998-10-22",
+            "last_updated_date": "2025-03-18",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "dyslipidemia",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "MedlinePlus summary covering LDL/HDL cholesterol, triglycerides, and heart-healthy diet.",
+            "known_limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "medlineplus_thyroid",
+            "organization_id": "medlineplus",
+            "document_title": "Thyroid Diseases",
+            "document_type": "html",
+            "source_url": "https://medlineplus.gov/thyroiddiseases.html",
+            "official_document_url": "https://medlineplus.gov/thyroiddiseases.html",
+            "publication_date": "1999-04-02",
+            "last_updated_date": "2024-04-22",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "thyroid_disorders"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "MedlinePlus summary covering hypothyroidism, hyperthyroidism, and nutrition/medication context.",
+            "known_limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "document_type": "html",
+            "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "official_document_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "publication_date": "2011-11-02",
+            "last_updated_date": "2026-09-22",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "pcos"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "MedlinePlus overview of PCOS, insulin resistance, and lifestyle management.",
+            "known_limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "medlineplus_anemia",
+            "organization_id": "medlineplus",
+            "document_title": "Anemia",
+            "document_type": "html",
+            "source_url": "https://medlineplus.gov/anemia.html",
+            "official_document_url": "https://medlineplus.gov/anemia.html",
+            "publication_date": "1999-09-02",
+            "last_updated_date": "2025-06-03",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "anemia"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "MedlinePlus overview of iron-deficiency and nutritional anemias.",
+            "known_limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "medlineplus_digestive",
+            "organization_id": "medlineplus",
+            "document_title": "Digestive Disorders",
+            "document_type": "html",
+            "source_url": "https://medlineplus.gov/digestivediseases.html",
+            "official_document_url": "https://medlineplus.gov/digestivediseases.html",
+            "publication_date": "1999-09-09",
+            "last_updated_date": "2025-11-24",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "digestive_disorders"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "MedlinePlus overview of gastrointestinal disorders and dietary triggers.",
+            "known_limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "medlineplus_food_allergy",
+            "organization_id": "medlineplus",
+            "document_title": "Food Allergy",
+            "document_type": "html",
+            "source_url": "https://medlineplus.gov/foodallergy.html",
+            "official_document_url": "https://medlineplus.gov/foodallergy.html",
+            "publication_date": "2000-03-21",
+            "last_updated_date": "2025-11-19",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "food_allergies"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "MedlinePlus overview of food allergies, allergen avoidance, and anaphylaxis precautions.",
+            "known_limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "medlineplus_lactose_intolerance",
+            "organization_id": "medlineplus",
+            "document_title": "Lactose Intolerance",
+            "document_type": "html",
+            "source_url": "https://medlineplus.gov/lactoseintolerance.html",
+            "official_document_url": "https://medlineplus.gov/lactoseintolerance.html",
+            "publication_date": "1999-11-23",
+            "last_updated_date": "2024-12-03",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "food_intolerances"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "MedlinePlus guidance on lactose intolerance and dairy alternatives.",
+            "known_limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "medlineplus_medicines",
+            "organization_id": "medlineplus",
+            "document_title": "Medicines",
+            "document_type": "html",
+            "source_url": "https://medlineplus.gov/medicines.html",
+            "official_document_url": "https://medlineplus.gov/medicines.html",
+            "publication_date": "1999-05-21",
+            "last_updated_date": "2025-09-30",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "general_medication_education"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "MedlinePlus patient education on safe medication use and food/drug awareness.",
+            "known_limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "document_type": "html",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "document_version": "official-web-edition",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "usage_permission_status": "VERIFIED_ALLOWED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "NHS balanced diet and daily hydration guidance.",
+            "known_limitations": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ]
+        },
+        {
+            "source_id": "nin_dietary_guidelines_2024",
+            "organization_id": "nin",
+            "document_title": "Dietary Guidelines for Indians (2024 Booklet)",
+            "document_type": "pdf",
+            "source_url": "https://www.nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf",
+            "official_document_url": "https://www.nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf",
+            "publication_date": null,
+            "last_updated_date": null,
+            "document_version": null,
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "seasonal_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "India",
+            "license_reference": "ICMR-NIN Copyright (electronic standalone reuse requires written permission)",
+            "license_status": "PERMISSION_REQUIRED",
+            "usage_permission_status": "PENDING",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "Primary Indian nutrition guideline candidate; size observed as 34,875,560 bytes (>25 MB limit) and site footer states All Rights Reserved.",
+            "known_limitations": [
+                "Blocked pending written ICMR-NIN permission and size policy review."
+            ]
+        },
+        {
+            "source_id": "nin_my_plate_day",
+            "organization_id": "nin",
+            "document_title": "My Plate for the Day",
+            "document_type": "pdf",
+            "source_url": "https://www.nin.res.in/downloads/My_Plate_for_the_day_J24.pdf",
+            "official_document_url": "https://www.nin.res.in/downloads/My_Plate_for_the_day_J24.pdf",
+            "publication_date": null,
+            "last_updated_date": null,
+            "document_version": null,
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "India",
+            "license_reference": "ICMR - National Institute of Nutrition - 2018 (PDF footer notice)",
+            "license_status": "ALL_RIGHTS_RESERVED",
+            "usage_permission_status": "DENIED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "Indian balanced plate food group proportions (1,867,496 bytes); PDF last page carries copyright notice without explicit RAG/redistribution license.",
+            "known_limitations": [
+                "Blocked due to copyright notice without explicit RAG reuse permission."
+            ]
+        },
+        {
+            "source_id": "nin_sampada_anaemia_2026",
+            "organization_id": "nin",
+            "document_title": "SAMPADA Fact Sheets: Anaemia and Micronutrient Deficiencies Across the Life Course in India",
+            "document_type": "pdf",
+            "source_url": "https://www.nin.res.in/ebooks/Sampada_Anaemia_BM_Factsheet.pdf",
+            "official_document_url": "https://www.nin.res.in/ebooks/Sampada_Anaemia_BM_Factsheet.pdf",
+            "publication_date": null,
+            "last_updated_date": null,
+            "document_version": null,
+            "language": "en",
+            "medical_domains": [
+                "anemia"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "India",
+            "license_reference": "ICMR-NIN 2026 (Suggested Citation only; website states All Rights Reserved)",
+            "license_status": "PERMISSION_REQUIRED",
+            "usage_permission_status": "PENDING",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "2026 Indian anaemia survey factsheet (3,402,705 bytes); no explicit open license statement observed.",
+            "known_limitations": [
+                "Blocked pending copyright clearance."
+            ]
+        },
+        {
+            "source_id": "ada_eating_healthy",
+            "organization_id": "ada",
+            "document_title": "Eating Well & Managing Diabetes",
+            "document_type": "html",
+            "source_url": "https://diabetes.org/food-nutrition/eating-healthy",
+            "official_document_url": "https://diabetes.org/food-nutrition/eating-healthy",
+            "publication_date": null,
+            "last_updated_date": null,
+            "document_version": null,
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "general_nutrition"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "American Diabetes Association Terms of Use (written permission required)",
+            "license_status": "PERMISSION_REQUIRED",
+            "usage_permission_status": "PENDING",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "ADA diabetes nutrition resource; restricted to personal non-commercial viewing without written permission.",
+            "known_limitations": [
+                "Blocked: proprietary copyright restrictions prohibit automated storage/RAG without written consent."
+            ]
+        },
+        {
+            "source_id": "aha_diet_lifestyle",
+            "organization_id": "aha",
+            "document_title": "The American Heart Association Diet and Lifestyle Recommendations",
+            "document_type": "html",
+            "source_url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/aha-diet-and-lifestyle-recommendations",
+            "official_document_url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/aha-diet-and-lifestyle-recommendations",
+            "publication_date": null,
+            "last_updated_date": null,
+            "document_version": null,
+            "language": "en",
+            "medical_domains": [
+                "cardiovascular_disease",
+                "dyslipidemia",
+                "hypertension"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "license_reference": "Copyright 2026 American Heart Association, Inc. All rights reserved.",
+            "license_status": "ALL_RIGHTS_RESERVED",
+            "usage_permission_status": "DENIED",
+            "discovery_date": "2026-12-17",
+            "relevance_notes": "AHA cardiovascular diet guidance; explicitly prohibits reproduction without written Legal Department permission.",
+            "known_limitations": [
+                "Blocked: All rights reserved; unauthorized reproduction prohibited."
+            ]
+        }
+    ]
+}

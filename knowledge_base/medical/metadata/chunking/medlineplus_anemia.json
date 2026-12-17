@@ -1,0 +1,160 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_anemia",
+    "provenance": {
+        "source_id": "medlineplus_anemia",
+        "organization_id": "medlineplus",
+        "document_title": "Anemia",
+        "source_url": "https://medlineplus.gov/anemia.html",
+        "official_document_url": "https://medlineplus.gov/anemia.html",
+        "document_version": "official-web-edition",
+        "publication_date": "1999-09-02",
+        "last_updated_date": "2025-06-03",
+        "language": "en",
+        "medical_domains": [
+            "anemia"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United States",
+        "raw_file_sha256": "01b55d257755cbd208b453248fcdaf384a2ab107c8f65a2882a87282ead511d9",
+        "extracted_document_sha256": "9cddbf684605e2a257958586db282953b8c1fdf1760ee30d5d7019a30dd1edc5"
+    },
+    "permissions": {
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+        "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+        "usage_restrictions": [
+            "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+        ],
+        "refresh_requirements": null,
+        "freshness_status": "FRESH",
+        "cleaning_permitted": true,
+        "chunking_permitted": true,
+        "candidate_review_storage_permitted": true,
+        "rag_processing_permitted": true,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false,
+        "clinical_use_allowed": false
+    },
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "chunking_version": "nutricare-section-chunker/1.0.0",
+    "token_estimator_version": "nutricare-offline-token-estimator/1.0.0",
+    "exact_embedding_tokenizer_verified": false,
+    "cleaned_candidate_review_path": "processed/cleaned_candidate_review/medlineplus_anemia.json",
+    "chunks_candidate_review_path": "chunks/candidate_review/medlineplus_anemia.json",
+    "section_count": 1,
+    "chunk_count": 2,
+    "quality_result": {
+        "source_id": "medlineplus_anemia",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "nonempty_chunks_generated",
+                true
+            ],
+            [
+                "unique_deterministic_chunk_ids",
+                true
+            ],
+            [
+                "chunk_sha256_integrity",
+                true
+            ],
+            [
+                "source_provenance_consistent",
+                true
+            ],
+            [
+                "original_block_references_valid",
+                true
+            ],
+            [
+                "source_content_coverage_complete",
+                true
+            ],
+            [
+                "numerical_values_preserved",
+                true
+            ],
+            [
+                "medical_negations_preserved",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "tables_and_lists_preserved",
+                true
+            ],
+            [
+                "overlap_constraints_valid",
+                true
+            ],
+            [
+                "license_and_attribution_inherited",
+                true
+            ],
+            [
+                "clinical_and_ingestion_safety",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "total_chunks": 2,
+        "unique_chunks": 2,
+        "duplicate_chunks": 0,
+        "oversized_chunks": 0,
+        "original_block_count": 9,
+        "covered_block_count": 9,
+        "excluded_block_ids": [],
+        "source_coverage_ratio": 1.0,
+        "is_technically_valid": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "chunk_index_map": [
+        {
+            "chunk_id": "medlineplus_anemia_chk_0000_96112a61",
+            "chunk_index": 0,
+            "section_id": "medlineplus_anemia_sec_0000_3e8ae9a3",
+            "heading_path": [
+                "Anemia"
+            ],
+            "original_block_ids": [
+                "medlineplus_anemia_blk_0000",
+                "medlineplus_anemia_blk_0001",
+                "medlineplus_anemia_blk_0002",
+                "medlineplus_anemia_blk_0003",
+                "medlineplus_anemia_blk_0004",
+                "medlineplus_anemia_blk_0005",
+                "medlineplus_anemia_blk_0006"
+            ],
+            "estimated_token_count": 239,
+            "chunk_sha256": "cdd6e4cd3a2ac5500ee5aa2fbeb61938aa0516943cc18d896171330c351b0bfb",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_anemia_chk_0001_f852f4d5",
+            "chunk_index": 1,
+            "section_id": "medlineplus_anemia_sec_0000_3e8ae9a3",
+            "heading_path": [
+                "Anemia"
+            ],
+            "original_block_ids": [
+                "medlineplus_anemia_blk_0007",
+                "medlineplus_anemia_blk_0008"
+            ],
+            "estimated_token_count": 56,
+            "chunk_sha256": "7bedad1974acbe55f0ea5481715d753a17560bedec4a3fe6e03e934b61dc7437",
+            "quality_status": "PASS"
+        }
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

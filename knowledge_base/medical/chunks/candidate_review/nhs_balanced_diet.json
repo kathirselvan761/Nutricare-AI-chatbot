@@ -1,0 +1,1012 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "nhs_balanced_diet",
+    "chunk_count": 15,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0000_adcfcffb",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0000_8c9c863d",
+            "heading_path": [
+                "Eating a balanced diet"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0000",
+                "nhs_balanced_diet_blk_0001",
+                "nhs_balanced_diet_blk_0002",
+                "nhs_balanced_diet_blk_0003",
+                "nhs_balanced_diet_blk_0004"
+            ],
+            "original_source_locations": [
+                "html:main#maincontent h1",
+                "html:p[3]",
+                "html:p[4]",
+                "html:p[5]",
+                "html:p[6]"
+            ],
+            "chunk_text": "[Eating a balanced diet]\nEating a healthy, balanced diet is an important part of maintaining good health and can help you feel your best.\n\nThis means eating a wide variety of foods in the right proportions, and consuming the right amount of food and drink to achieve and maintain a healthy body weight.\n\nThis page covers healthy eating advice for the general population.\n\nPeople with special dietary needs or a medical condition should ask their doctor or a registered dietitian for advice.",
+            "character_count": 490,
+            "word_count": 82,
+            "estimated_token_count": 118,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "30f89e6df3fbbf557c12f78fdf93ee597ed09d0f7f46d86f3f98fd5ced055105",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0001_36df95b7",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0001_32ed24a8",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Food groups in your diet"
+            ],
+            "chunk_index": 1,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0005",
+                "nhs_balanced_diet_blk_0006",
+                "nhs_balanced_diet_blk_0007",
+                "nhs_balanced_diet_blk_0008",
+                "nhs_balanced_diet_blk_0009"
+            ],
+            "original_source_locations": [
+                "html:h2[8]",
+                "html:p[9]",
+                "html:ul[10]",
+                "html:p[11]",
+                "html:p[12]"
+            ],
+            "chunk_text": "[Eating a balanced diet > Food groups in your diet]\nThe Eatwell Guide shows that to have a healthy, balanced diet, people should try to:\n- eat at least 5 portions of a variety of fruit and vegetables every day (see 5 A Day )\n- base meals on higher-fibre starchy foods like potatoes, bread, rice or pasta\n- have some dairy or dairy alternatives (such as soya drinks)\n- eat some beans, pulses, fish, eggs, meat and other protein\n- choose unsaturated oils and spreads, and eat them in small amounts\n- drink at least 6 to 8 glasses of fluids a day – this can include tap and bottled water, tea, coffee and fruit juice\n\nIf you're having foods and drinks that are high in fat, salt and sugar, have these less often and in small amounts.\n\nTry to choose a variety of different foods from the 5 main food groups to get a wide range of nutrients.",
+            "character_count": 836,
+            "word_count": 160,
+            "estimated_token_count": 212,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "09a52f903f527a4878472cd1e2e75a6328c851adf4236ddd0cad00e77c0a89d7",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0002_c0d3c2ac",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0001_32ed24a8",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Food groups in your diet"
+            ],
+            "chunk_index": 2,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0010",
+                "nhs_balanced_diet_blk_0011",
+                "nhs_balanced_diet_blk_0012"
+            ],
+            "original_source_locations": [
+                "html:p[13]",
+                "html:p[14]",
+                "html:p[15]"
+            ],
+            "chunk_text": "[Eating a balanced diet > Food groups in your diet]\nTry to choose a variety of different foods from the 5 main food groups to get a wide range of nutrients.\n\nMost people in the UK eat and drink too many calories, too much saturated fat, sugar and salt, and not enough fruit, vegetables, oily fish or fibre .\n\nThe Eatwell Guide does not apply to children under the age of 2 because they have different nutritional needs.\n\nAfter the age of 2 years, children should move to eating the same foods as the rest of the family in the proportions shown in the Eatwell Guide.",
+            "character_count": 565,
+            "word_count": 106,
+            "estimated_token_count": 139,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "nhs_balanced_diet_chk_0001_36df95b7",
+                "overlap_estimated_tokens": 27,
+                "overlap_preview": "Try to choose a variety of different foods from the 5 main food groups to get a wide range of nutrients."
+            },
+            "warning_context": [],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "b8add72bac04c326f16c18c9a6a44f76864ec1004f24156d8e575c111769c5a4",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0003_05d94ec7",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0002_fc5252e7",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "chunk_index": 3,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0013",
+                "nhs_balanced_diet_blk_0014",
+                "nhs_balanced_diet_blk_0015",
+                "nhs_balanced_diet_blk_0016",
+                "nhs_balanced_diet_blk_0017"
+            ],
+            "original_source_locations": [
+                "html:h2[17]",
+                "html:p[18]",
+                "html:p[19]",
+                "html:p[20]",
+                "html:p[21]"
+            ],
+            "chunk_text": "[Eating a balanced diet > Fruit and vegetables: are you getting your 5 A Day?]\nFruit and vegetables are a good source of vitamins and minerals and fibre, and should make up just over a third of the food you eat each day.\n\nIt's recommended that you eat at least 5 portions of a variety of fruit and vegetables every day. They can be fresh, frozen, canned, dried or juiced.\n\nThere's evidence that people who eat at least 5 portions of fruit and vegetables a day can have a lower risk of heart disease, stroke and some cancers.\n\nEating 5 portions is not as hard as it sounds.",
+            "character_count": 572,
+            "word_count": 108,
+            "estimated_token_count": 147,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "ceba0c9dc1a0905e53754dcb65e91c5e3b5cdaf12d80bc2cbd7a1d1aacc9d895",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0004_afe06815",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0002_fc5252e7",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "chunk_index": 4,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0018",
+                "nhs_balanced_diet_blk_0019",
+                "nhs_balanced_diet_blk_0020",
+                "nhs_balanced_diet_blk_0021",
+                "nhs_balanced_diet_blk_0022",
+                "nhs_balanced_diet_blk_0023"
+            ],
+            "original_source_locations": [
+                "html:p[22]",
+                "html:ul[23]",
+                "html:p[24]",
+                "html:p[25]",
+                "html:p[26]",
+                "html:p[27]"
+            ],
+            "chunk_text": "[Eating a balanced diet > Fruit and vegetables: are you getting your 5 A Day?]\nEating 5 portions is not as hard as it sounds.\n\nA portion is:\n- 80g of fresh, canned or frozen fruit and vegetables\n- 80g of beans (kidney, soy and butter beans) and pulses (lentils and chickpeas)\n- 30g of dried fruit – which should be kept to mealtimes\n- 150ml glass of fruit juice or smoothie – but do not have more than 1 portion a day as these drinks are sugary and can damage teeth\n\nJust 1 apple, banana, pear or similar-sized fruit is 1 portion each.\n\nA slice of pineapple or melon is also 1 portion, and 3 heaped tablespoons of vegetables is another portion.\n\nAdding a tablespoon of dried fruit, such as raisins, to your morning cereal is an easy way to get 1 portion.\n\nYou could also swap your mid-morning biscuit for a banana and add a side salad to your lunch.",
+            "character_count": 849,
+            "word_count": 162,
+            "estimated_token_count": 226,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "nhs_balanced_diet_chk_0003_05d94ec7",
+                "overlap_estimated_tokens": 12,
+                "overlap_preview": "Eating 5 portions is not as hard as it sounds."
+            },
+            "warning_context": [],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "e73cb8d1c79258a0a16519cae395906ca55628e82a32f1c49dbb8c6bcaa06b58",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0005_8f817233",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0002_fc5252e7",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "chunk_index": 5,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0024",
+                "nhs_balanced_diet_blk_0025"
+            ],
+            "original_source_locations": [
+                "html:p[28]",
+                "html:p[29]"
+            ],
+            "chunk_text": "[Eating a balanced diet > Fruit and vegetables: are you getting your 5 A Day?]\nYou could also swap your mid-morning biscuit for a banana and add a side salad to your lunch.\n\nIn the evening, have a portion of vegetables with dinner and fresh fruit with plain, lower-fat yoghurt for dessert to reach your 5 A Day.\n\nFind out more about what counts towards your 5 A Day",
+            "character_count": 365,
+            "word_count": 69,
+            "estimated_token_count": 94,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "nhs_balanced_diet_chk_0004_afe06815",
+                "overlap_estimated_tokens": 23,
+                "overlap_preview": "You could also swap your mid-morning biscuit for a banana and add a side salad to your lunch."
+            },
+            "warning_context": [],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "9a6b83235ca397e768146cfb77e900fb478a1b7728b9ba693f095df4c6d5f06d",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0006_af6f7570",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0003_7047f15c",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Starchy foods in your diet"
+            ],
+            "chunk_index": 6,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0026",
+                "nhs_balanced_diet_blk_0027",
+                "nhs_balanced_diet_blk_0028",
+                "nhs_balanced_diet_blk_0029",
+                "nhs_balanced_diet_blk_0030",
+                "nhs_balanced_diet_blk_0031"
+            ],
+            "original_source_locations": [
+                "html:h2[31]",
+                "html:p[32]",
+                "html:p[33]",
+                "html:p[34]",
+                "html:p[35]",
+                "html:p[36]"
+            ],
+            "chunk_text": "[Eating a balanced diet > Starchy foods in your diet]\nStarchy foods should make up just over a third of everything you eat. This means your meals should be based on these foods.\n\nChoose wholegrain or wholemeal varieties of starchy foods, such as brown rice, wholewheat pasta, and brown, wholemeal or higher-fibre white bread.\n\nThey contain more fibre, and usually more vitamins and minerals, than white varieties.\n\nPotatoes with the skins on are a great source of fibre and vitamins. For example, when having boiled potatoes or a jacket potato, eat the skin too.\n\nFind out more about starchy foods",
+            "character_count": 597,
+            "word_count": 100,
+            "estimated_token_count": 145,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "a2d1e6e36ac7412d0ea9e09282511fa01624bf10c137c2d55ecb46dcaf7cef6f",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0007_817cb648",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0004_cdafe614",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Milk and dairy foods (and alternatives)"
+            ],
+            "chunk_index": 7,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0032",
+                "nhs_balanced_diet_blk_0033",
+                "nhs_balanced_diet_blk_0034",
+                "nhs_balanced_diet_blk_0035",
+                "nhs_balanced_diet_blk_0036",
+                "nhs_balanced_diet_blk_0037",
+                "nhs_balanced_diet_blk_0038"
+            ],
+            "original_source_locations": [
+                "html:h2[38]",
+                "html:p[39]",
+                "html:p[40]",
+                "html:p[41]",
+                "html:p[42]",
+                "html:p[43]",
+                "html:p[44]"
+            ],
+            "chunk_text": "[Eating a balanced diet > Milk and dairy foods (and alternatives)]\nMilk and dairy foods, such as cheese and yoghurt, are good sources of protein. They also contain calcium, which helps keep your bones healthy.\n\nGo for lower-fat and lower-sugar products where possible.\n\nChoose semi-skimmed, 1% fat or skimmed milk, as well as lower-fat hard cheeses or cottage cheese, and lower-fat, lower-sugar yoghurt.\n\nDairy alternatives, such as soya drinks, are also included in this food group.\n\nWhen buying alternatives, choose unsweetened versions that are fortified with vitamins and minerals, such as vitamin D and calcium.\n\nFind out more about milk and dairy foods",
+            "character_count": 658,
+            "word_count": 103,
+            "estimated_token_count": 167,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "7203a8027919da4563ebffc883d74b9e46b27ca0b7e4dfb45061650b7dbf381f",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0008_998c9a9b",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0005_d82c616b",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "chunk_index": 8,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0039",
+                "nhs_balanced_diet_blk_0040",
+                "nhs_balanced_diet_blk_0041",
+                "nhs_balanced_diet_blk_0042",
+                "nhs_balanced_diet_blk_0043",
+                "nhs_balanced_diet_blk_0044",
+                "nhs_balanced_diet_blk_0045",
+                "nhs_balanced_diet_blk_0046"
+            ],
+            "original_source_locations": [
+                "html:h2[46]",
+                "html:p[47]",
+                "html:p[48]",
+                "html:p[49]",
+                "html:p[50]",
+                "html:p[51]",
+                "html:p[52]",
+                "html:p[53]"
+            ],
+            "chunk_text": "[Eating a balanced diet > Beans, pulses, fish, eggs, meat and other proteins]\nThese foods are all good sources of protein, which is essential for the body to grow and repair itself.\n\nThey're also good sources of a range of vitamins and minerals.\n\nMeat is a good source of protein, vitamins and minerals, including iron, zinc and B vitamins. It's also one of the main sources of vitamin B12.\n\nChoose lean cuts of meat and skinless poultry whenever possible to cut down on fat. Always cook meat thoroughly.\n\nTry to eat less red and processed meat like bacon, ham and sausages as this may help reduce your risk of getting certain cancers, such as bowel cancer.\n\nYou should limit the amount of red and processed meat you eat each week. Try to eat no more than 70g a day.\n\nFind out more about including meat in your diet",
+            "character_count": 815,
+            "word_count": 148,
+            "estimated_token_count": 208,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "f35f249d935c0622fa19d180246731832aad65cf91acde8ae516f9189fd6e118",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0009_9837796f",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0005_d82c616b",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "chunk_index": 9,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0047",
+                "nhs_balanced_diet_blk_0048",
+                "nhs_balanced_diet_blk_0049",
+                "nhs_balanced_diet_blk_0050",
+                "nhs_balanced_diet_blk_0051"
+            ],
+            "original_source_locations": [
+                "html:p[54]",
+                "html:p[55]",
+                "html:p[56]",
+                "html:p[57]",
+                "html:p[58]"
+            ],
+            "chunk_text": "[Eating a balanced diet > Beans, pulses, fish, eggs, meat and other proteins]\nFind out more about including meat in your diet\n\nEggs and fish are also good sources of protein, and contain many vitamins and minerals. Oily fish is particularly rich in omega-3 fatty acids.\n\nAim to eat at least 2 portions of fish a week, including 1 portion of oily fish.\n\nYou can choose from fresh, frozen or canned, but remember that canned and smoked fish can often be high in salt.\n\nPulses, including beans, peas and lentils, are naturally very low in fat and high in fibre, protein, vitamins and minerals.\n\nNuts are high in fibre, and unsalted nuts make a good snack. But they do still contain high levels of fat, so eat them in moderation.",
+            "character_count": 725,
+            "word_count": 130,
+            "estimated_token_count": 184,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "nhs_balanced_diet_chk_0008_998c9a9b",
+                "overlap_estimated_tokens": 11,
+                "overlap_preview": "Find out more about including meat in your diet"
+            },
+            "warning_context": [],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "34db705307f2c54ae6fd2db4a4c1e113c8cfba753606b13281952571e595fd86",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0010_cd19a48d",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0006_a6fff7f9",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Oils and spreads"
+            ],
+            "chunk_index": 10,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0052",
+                "nhs_balanced_diet_blk_0053",
+                "nhs_balanced_diet_blk_0054",
+                "nhs_balanced_diet_blk_0055",
+                "nhs_balanced_diet_blk_0056",
+                "nhs_balanced_diet_blk_0057"
+            ],
+            "original_source_locations": [
+                "html:h2[60]",
+                "html:p[61]",
+                "html:p[62]",
+                "html:p[63]",
+                "html:p[64]",
+                "html:p[65]"
+            ],
+            "chunk_text": "[Eating a balanced diet > Oils and spreads]\nSome fat in the diet is essential, but on average people in the UK eat too much saturated fat.\n\nIt's important to get most of your fat from unsaturated oils and spreads.\n\nSwapping to unsaturated fats can help lower cholesterol .\n\nRemember that all types of fat are high in energy and should be eaten in small amounts.\n\nFind out more about the different types of fats",
+            "character_count": 410,
+            "word_count": 75,
+            "estimated_token_count": 104,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "8d741f4f751c6abd788734e5ec6cee3fdfc3c50c2e8d5738218bd505fdd8f154",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0011_6958b77c",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0007_2f02e919",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Eat less saturated fat, sugar and salt"
+            ],
+            "chunk_index": 11,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0058",
+                "nhs_balanced_diet_blk_0059",
+                "nhs_balanced_diet_blk_0060",
+                "nhs_balanced_diet_blk_0061",
+                "nhs_balanced_diet_blk_0062",
+                "nhs_balanced_diet_blk_0063"
+            ],
+            "original_source_locations": [
+                "html:h2[67]",
+                "html:p[68]",
+                "html:p[69]",
+                "html:p[70]",
+                "html:p[71]",
+                "html:p[72]"
+            ],
+            "chunk_text": "[Eating a balanced diet > Eat less saturated fat, sugar and salt]\nToo much saturated fat can increase the amount of cholesterol in the blood, which increases your risk of developing heart disease .\n\nRegularly consuming foods and drinks high in sugar increases your risk of obesity and tooth decay .\n\nEating too much salt can raise your blood pressure, which increases your risk of getting heart disease or having a stroke.\n\nSee 8 tips for healthy eating to find out more about why you need to cut down on saturated fat, sugar and salt, which foods they're found in and how to make healthier choices.\n\nFind out more about how to eat less saturated fat",
+            "character_count": 650,
+            "word_count": 116,
+            "estimated_token_count": 160,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "4379f87c0b9ad0ccb41b4ba0fb7777c2a3944c7ff33c0569a688d8c505f6ebe4",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0012_c6d62cdf",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0008_4104f01d",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Need to lose weight?"
+            ],
+            "chunk_index": 12,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0064",
+                "nhs_balanced_diet_blk_0065",
+                "nhs_balanced_diet_blk_0066"
+            ],
+            "original_source_locations": [
+                "html:h2[74]",
+                "html:p[75]",
+                "html:p[76]"
+            ],
+            "chunk_text": "[Eating a balanced diet > Need to lose weight?]\nMost adults in England are overweight or obese. Check whether you're a healthy weight using the BMI calculator .\n\nIf you need to lose weight, you can use the NHS weight loss plan . It's a free 12-week diet and exercise plan to help you lose weight and develop healthier habits.",
+            "character_count": 325,
+            "word_count": 60,
+            "estimated_token_count": 84,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "4971f9850e83c6ddedcba95c56511ec26f6108ebfd981ee63ae52c998fb5f395",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0013_854b573b",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0009_2c29cc95",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Take the Healthy Choices quiz"
+            ],
+            "chunk_index": 13,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0067",
+                "nhs_balanced_diet_blk_0068"
+            ],
+            "original_source_locations": [
+                "html:h2[78]",
+                "html:p[79]"
+            ],
+            "chunk_text": "[Eating a balanced diet > Take the Healthy Choices quiz]\nIf you want to improve your health and wellbeing but are not sure where to start, the Healthy Choices quiz on the NHS Better Health website can give you personalised advice about how to live a healthier life.",
+            "character_count": 265,
+            "word_count": 48,
+            "estimated_token_count": 65,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "07db920d32ae66965b1b9fbf5907ac934a78726f2534906375e746f99dcd7094",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0014_d0a0dbb8",
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "document_version": "official-web-edition",
+            "publication_date": "2022-02-23",
+            "last_updated_date": "2026-11-03",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United Kingdom",
+            "section_id": "nhs_balanced_diet_sec_0010_1ea4ab5e",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Video: Eating well on a budget"
+            ],
+            "chunk_index": 14,
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0069",
+                "nhs_balanced_diet_blk_0070",
+                "nhs_balanced_diet_blk_0071",
+                "nhs_balanced_diet_blk_0072"
+            ],
+            "original_source_locations": [
+                "html:h2[82]",
+                "html:p[83]",
+                "html:main#maincontent .nhsuk-u-secondary-text-color"
+            ],
+            "chunk_text": "[Eating a balanced diet > Video: Eating well on a budget]\nIn this video, a dietitian gives advice on how to eat healthily on a budget\n\nPage last reviewed: 30 June 2026\n\nNext review due: 30 June 2029",
+            "character_count": 198,
+            "word_count": 38,
+            "estimated_token_count": 52,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [
+                "Page last reviewed: 30 June 2026",
+                "Next review due: 30 June 2029"
+            ],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "usage_restrictions": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ],
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+            "chunk_sha256": "4654db735038e7f76b5bdf5fe6991754d0f73ddfa4ae699af951557f24d17dfc",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

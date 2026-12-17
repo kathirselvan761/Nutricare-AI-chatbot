@@ -1,0 +1,55 @@
+{
+    "project": "NutriCare AI",
+    "step": 49,
+    "generated_at": "2026-12-15T07:11:24.442328+00:00",
+    "total_models": 3,
+    "models_passed": 3,
+    "models_requiring_review": 0,
+    "models_failed": 0,
+    "model_results": {
+        "food_recommendation": {
+            "status": "SUCCESS",
+            "target": "ordered",
+            "feature_count": 28,
+            "training_rows": 209403,
+            "model_file_unchanged": true,
+            "report": "food_output_labels.json"
+        },
+        "dietary_compliance": {
+            "status": "SUCCESS",
+            "target": "next_week_compliance",
+            "feature_count": 8,
+            "training_rows": 141780,
+            "model_file_unchanged": true,
+            "report": "compliance_output_definition.json"
+        },
+        "health_trend": {
+            "status": "SUCCESS",
+            "target": "next_quarter_health_trend",
+            "feature_count": 14,
+            "training_rows": 10543,
+            "model_file_unchanged": true,
+            "report": "health_output_labels.json"
+        }
+    },
+    "output_verification_status": "SUCCESS",
+    "food_binary_semantics_review": "VERIFIED",
+    "health_target_leakage_audit": "PENDING",
+    "historical_feature_formulas": "PENDING",
+    "actual_api_response_verification": "PENDING",
+    "source_semantic_review_completed": false,
+    "model_retraining": false,
+    "validation_dataset_used": false,
+    "test_dataset_used": false,
+    "clinical_use_allowed": false,
+    "finalized_at": "2026-12-15T07:17:08.297306+00:00",
+    "remaining_limitations": [
+        "Food probabilities are not calibrated.",
+        "Health probabilities are not calibrated.",
+        "Health improving class has only 42 training rows.",
+        "Health target leakage audit is pending.",
+        "Historical feature formulas are pending.",
+        "Actual API response verification is pending.",
+        "Clinical validation is pending."
+    ]
+}

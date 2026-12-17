@@ -1,0 +1,163 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_lactose_intolerance",
+    "organization_id": "medlineplus",
+    "document_title": "Lactose Intolerance",
+    "source_url": "https://medlineplus.gov/lactoseintolerance.html",
+    "official_document_url": "https://medlineplus.gov/lactoseintolerance.html",
+    "publication_date": "1999-11-23",
+    "last_updated_date": "2024-12-03",
+    "document_version": "official-web-edition",
+    "language": "en",
+    "medical_domains": [
+        "food_intolerances"
+    ],
+    "target_audience": "general_public_education",
+    "geographic_scope": "United States",
+    "license_status": "PUBLIC_DOMAIN_VERIFIED",
+    "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+    "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+    "usage_restrictions": [
+        "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+    ],
+    "refresh_requirements": null,
+    "raw_file_path": "raw/medlineplus_lactose_intolerance.html",
+    "raw_file_sha256": "f633da5cf58d1ac8c7f4664d0d49363a7e31bb8f415e382737eed2e4dc01b6f5",
+    "extraction_timestamp": "2026-12-17T02:00:44.750652+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "document_format": "html",
+    "content_blocks": [
+        {
+            "block_id": "medlineplus_lactose_intolerance_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Lactose Intolerance"
+            ],
+            "source_location": "html:#mplus-content article .page-info h1",
+            "original_text": "Lactose Intolerance",
+            "structural_metadata": {
+                "tag": "h1"
+            },
+            "heading_level": 1
+        },
+        {
+            "block_id": "medlineplus_lactose_intolerance_blk_0001",
+            "block_type": "note",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Lactose Intolerance"
+            ],
+            "source_location": "html:#mplus-content article .page-info .alsocalled",
+            "original_text": "Also called: Dairy product intolerance, Lactase deficiency, Milk intolerance",
+            "structural_metadata": {
+                "selector": "#mplus-content article .page-info .alsocalled",
+                "note_index": 0
+            },
+            "severity_hint": "provenance_note"
+        },
+        {
+            "block_id": "medlineplus_lactose_intolerance_blk_0002",
+            "block_type": "paragraph",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Lactose Intolerance"
+            ],
+            "source_location": "html:p[1]",
+            "original_text": "Lactose intolerance means that you cannot digest foods with lactose in them. Lactose is the sugar found in milk and foods made with milk. After eating foods with lactose in them, you may feel sick to your stomach. You may also have:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_lactose_intolerance_blk_0003",
+            "block_type": "unordered_list",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Lactose Intolerance"
+            ],
+            "source_location": "html:ul[2]",
+            "original_text": "Gas\nDiarrhea\nSwelling in your stomach",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 3
+            },
+            "items": [
+                "Gas",
+                "Diarrhea",
+                "Swelling in your stomach"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_lactose_intolerance_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Lactose Intolerance"
+            ],
+            "source_location": "html:p[3]",
+            "original_text": "Your doctor may do a blood, breath or stool test to find out if your problems are due to lactose intolerance.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_lactose_intolerance_blk_0005",
+            "block_type": "paragraph",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Lactose Intolerance"
+            ],
+            "source_location": "html:p[4]",
+            "original_text": "Lactose intolerance is not serious. Eating less food with lactose, or using pills or drops to help you digest lactose usually helps. You may need to take a calcium supplement if you don't get enough of it from your diet, since milk and foods made with milk are the most common source of calcium for most people.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_lactose_intolerance_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Lactose Intolerance"
+            ],
+            "source_location": "html:p[5]",
+            "original_text": "NIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        }
+    ],
+    "statistics": {
+        "raw_file_size_bytes": 78457,
+        "extracted_char_count": 853,
+        "extracted_word_count": 147,
+        "heading_count": 1,
+        "paragraph_count": 4,
+        "list_count": 1,
+        "table_count": 0,
+        "warning_count": 1,
+        "reference_count": 0,
+        "footnote_count": 0,
+        "content_block_count": 7,
+        "page_count": null,
+        "extraction_duration_seconds": 0.266,
+        "extraction_warning_count": 0
+    },
+    "extraction_quality_status": "PASS",
+    "extraction_warnings": [],
+    "limitations": [
+        "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded.",
+        "Pending qualified human clinical review; not approved for RAG ingestion or patient use."
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

@@ -1,0 +1,358 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_thyroid",
+    "organization_id": "medlineplus",
+    "document_title": "Thyroid Diseases",
+    "raw_file_sha256": "de1e5fc3f066f366ac5661a43257e84297a67a83165d8a7f7a9363c9855d20fd",
+    "extracted_document_sha256": "d17fa960925c874a228de8aa6783c9e0790903df239658a022b74fec99e8b2aa",
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "cleaned_timestamp": "2026-12-17T02:24:04.045938+00:00",
+    "cleaned_blocks": [
+        {
+            "block_id": "medlineplus_thyroid_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Thyroid Diseases"
+            ],
+            "source_location": "html:#mplus-content article .page-info h1",
+            "original_text": "Thyroid Diseases",
+            "cleaned_text": "Thyroid Diseases",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 1,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_thyroid_blk_0000",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 16,
+                    "chars_after": 16,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_thyroid_blk_0001",
+            "block_type": "paragraph",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Thyroid Diseases"
+            ],
+            "source_location": "html:p[0]",
+            "original_text": "Your thyroid is a small, butterfly-shaped gland in the front of your neck. It makes hormones that control the way the body uses energy. These hormones affect nearly every organ in your body and control many of your body's most important functions. For example, they affect your breathing, heart rate, weight, digestion, and moods.",
+            "cleaned_text": "Your thyroid is a small, butterfly-shaped gland in the front of your neck. It makes hormones that control the way the body uses energy. These hormones affect nearly every organ in your body and control many of your body's most important functions. For example, they affect your breathing, heart rate, weight, digestion, and moods.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_thyroid_blk_0001",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 330,
+                    "chars_after": 330,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_thyroid_blk_0002",
+            "block_type": "paragraph",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Thyroid Diseases"
+            ],
+            "source_location": "html:p[1]",
+            "original_text": "Thyroid diseases cause your thyroid to make either too much or too little of the hormones. Some of the different thyroid diseases include:",
+            "cleaned_text": "Thyroid diseases cause your thyroid to make either too much or too little of the hormones. Some of the different thyroid diseases include:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_thyroid_blk_0002",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 138,
+                    "chars_after": 138,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_thyroid_blk_0003",
+            "block_type": "unordered_list",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Thyroid Diseases"
+            ],
+            "source_location": "html:ul[2]",
+            "original_text": "Goiter, an enlargement of the thyroid gland\nHyperthyroidism , which happens when your thyroid gland makes more thyroid hormones than your body needs\nHypothyroidism , which happens when your thyroid gland does not make enough thyroid hormones\nThyroid cancer\nThyroid nodules, which are solid or fluid-filled growths within the thyroid gland\nThyroiditis, swelling of the thyroid",
+            "cleaned_text": "Goiter, an enlargement of the thyroid gland\nHyperthyroidism , which happens when your thyroid gland makes more thyroid hormones than your body needs\nHypothyroidism , which happens when your thyroid gland does not make enough thyroid hormones\nThyroid cancer\nThyroid nodules, which are solid or fluid-filled growths within the thyroid gland\nThyroiditis, swelling of the thyroid",
+            "cleaned_items": [
+                "Goiter, an enlargement of the thyroid gland",
+                "Hyperthyroidism , which happens when your thyroid gland makes more thyroid hormones than your body needs",
+                "Hypothyroidism , which happens when your thyroid gland does not make enough thyroid hormones",
+                "Thyroid cancer",
+                "Thyroid nodules, which are solid or fluid-filled growths within the thyroid gland",
+                "Thyroiditis, swelling of the thyroid"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_thyroid_blk_0003",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 375,
+                    "chars_after": 375,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_thyroid_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Thyroid Diseases"
+            ],
+            "source_location": "html:p[3]",
+            "original_text": "To diagnose thyroid diseases, your health care provider may use a medical history, physical exam, and thyroid tests . In some cases, your provider may also do a biopsy .",
+            "cleaned_text": "To diagnose thyroid diseases, your health care provider may use a medical history, physical exam, and thyroid tests . In some cases, your provider may also do a biopsy .",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_thyroid_blk_0004",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 169,
+                    "chars_after": 169,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_thyroid_blk_0005",
+            "block_type": "paragraph",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Thyroid Diseases"
+            ],
+            "source_location": "html:p[4]",
+            "original_text": "Treatment depends on the problem, how severe it is, and what your symptoms are. Possible treatments may include medicines, radioiodine therapy, or thyroid surgery.",
+            "cleaned_text": "Treatment depends on the problem, how severe it is, and what your symptoms are. Possible treatments may include medicines, radioiodine therapy, or thyroid surgery.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_thyroid_blk_0005",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 163,
+                    "chars_after": 163,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_thyroid_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Thyroid Diseases"
+            ],
+            "source_location": "html:p[5]",
+            "original_text": "Dept. of Health and Human Services Office on Women's Health",
+            "cleaned_text": "Dept. of Health and Human Services Office on Women's Health",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_thyroid_blk_0006",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 59,
+                    "chars_after": 59,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        }
+    ],
+    "operations": [
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_thyroid_blk_0000",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 16,
+            "chars_after": 16,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_thyroid_blk_0001",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 330,
+            "chars_after": 330,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_thyroid_blk_0002",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 138,
+            "chars_after": 138,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_thyroid_blk_0003",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 375,
+            "chars_after": 375,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_thyroid_blk_0004",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 169,
+            "chars_after": 169,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_thyroid_blk_0005",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 163,
+            "chars_after": 163,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_thyroid_blk_0006",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 59,
+            "chars_after": 59,
+            "changed": false
+        }
+    ],
+    "preservation_result": {
+        "source_id": "medlineplus_thyroid",
+        "passed": true,
+        "checks": [
+            [
+                "block_alignment",
+                true
+            ],
+            [
+                "numbers_ranges_decimals",
+                true
+            ],
+            [
+                "inequality_symbols",
+                true
+            ],
+            [
+                "measurement_units",
+                true
+            ],
+            [
+                "medical_negations",
+                true
+            ],
+            [
+                "tamil_unicode",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "lists_preserved",
+                true
+            ],
+            [
+                "tables_preserved",
+                true
+            ],
+            [
+                "references_and_footnotes",
+                true
+            ]
+        ],
+        "flags": [],
+        "missing_numbers_or_units": [],
+        "missing_negations": [],
+        "missing_warnings": [],
+        "tamil_script_preserved": true,
+        "block_count_matched": true
+    },
+    "requires_review": false,
+    "cleaning_warnings": [],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

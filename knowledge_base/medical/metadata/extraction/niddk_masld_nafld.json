@@ -1,0 +1,100 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "niddk_masld_nafld",
+    "organization_id": "niddk",
+    "raw_file_path": "raw/niddk_masld_nafld.html",
+    "raw_file_sha256": "8461101028cc8a6fe2a5ae378516742d7f0fe30750b3113ad14d005be7544519",
+    "candidate_review_output_path": "processed/candidate_review/niddk_masld_nafld.json",
+    "extracted_content_blocks_sha256": "5eef68b8380f653e3619cb44698e27604813ce9ebd531fbb1f28bbf67b19570f",
+    "extraction_timestamp": "2026-12-17T02:00:40.293315+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "quality_result": {
+        "source_id": "niddk_masld_nafld",
+        "quality_status": "REVIEW_REQUIRED",
+        "checks": [
+            [
+                "extraction_permission_verified",
+                true
+            ],
+            [
+                "clinical_safety_preserved",
+                true
+            ],
+            [
+                "attribution_preserved",
+                true
+            ],
+            [
+                "usage_restrictions_preserved",
+                true
+            ],
+            [
+                "format_and_mime_valid",
+                true
+            ],
+            [
+                "language_supported",
+                true
+            ],
+            [
+                "sha256_integrity_matches",
+                true
+            ],
+            [
+                "title_present",
+                true
+            ],
+            [
+                "body_content_nonempty",
+                true
+            ],
+            [
+                "content_block_structure_valid",
+                true
+            ],
+            [
+                "resource_limits_respected",
+                true
+            ],
+            [
+                "no_excessive_boilerplate",
+                true
+            ],
+            [
+                "source_warnings_preserved",
+                true
+            ]
+        ],
+        "warnings": [
+            "Hub/navigation-summary layout detected (link_ratio=0.08); linked sub-articles may contain deeper clinical details.",
+            "Missing exact publication_date and/or document_version in upstream source metadata.",
+            "Parser reported structural layout, multi-column, image-page, or hub-link warnings."
+        ],
+        "failure_reasons": [],
+        "statistics": {
+            "raw_file_size_bytes": 56677,
+            "extracted_char_count": 2659,
+            "extracted_word_count": 402,
+            "heading_count": 11,
+            "paragraph_count": 8,
+            "list_count": 2,
+            "table_count": 0,
+            "warning_count": 2,
+            "reference_count": 0,
+            "footnote_count": 0,
+            "content_block_count": 23,
+            "page_count": null,
+            "extraction_duration_seconds": 0.422,
+            "extraction_warning_count": 3
+        },
+        "is_technically_valid": true,
+        "requires_technical_review": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

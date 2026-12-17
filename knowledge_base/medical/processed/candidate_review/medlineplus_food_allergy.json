@@ -1,0 +1,521 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_food_allergy",
+    "organization_id": "medlineplus",
+    "document_title": "Food Allergy",
+    "source_url": "https://medlineplus.gov/foodallergy.html",
+    "official_document_url": "https://medlineplus.gov/foodallergy.html",
+    "publication_date": "2000-03-21",
+    "last_updated_date": "2025-11-19",
+    "document_version": "official-web-edition",
+    "language": "en",
+    "medical_domains": [
+        "food_allergies"
+    ],
+    "target_audience": "general_public_education",
+    "geographic_scope": "United States",
+    "license_status": "PUBLIC_DOMAIN_VERIFIED",
+    "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+    "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+    "usage_restrictions": [
+        "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+    ],
+    "refresh_requirements": null,
+    "raw_file_path": "raw/medlineplus_food_allergy.html",
+    "raw_file_sha256": "5fa8448422fd08aed0b67a78a7666de806a8b7645bbe3308605d271350740ab2",
+    "extraction_timestamp": "2026-12-17T02:00:44.451754+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "document_format": "html",
+    "content_blocks": [
+        {
+            "block_id": "medlineplus_food_allergy_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Food Allergy"
+            ],
+            "source_location": "html:#mplus-content article .page-info h1",
+            "original_text": "Food Allergy",
+            "structural_metadata": {
+                "tag": "h1"
+            },
+            "heading_level": 1
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0001",
+            "block_type": "heading",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What is a food allergy?"
+            ],
+            "source_location": "html:h3[0]",
+            "original_text": "What is a food allergy?",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0002",
+            "block_type": "paragraph",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What is a food allergy?"
+            ],
+            "source_location": "html:p[1]",
+            "original_text": "A food allergy is an abnormal immune system reaction to certain foods. Your immune system normally protects you from germs. But if you have a food allergy, your immune system mistakenly reacts to certain foods as if they were harmful. This reaction is usually mild. But in some cases, it can be serious or even life-threatening.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0003",
+            "block_type": "paragraph",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What is a food allergy?"
+            ],
+            "source_location": "html:p[2]",
+            "original_text": "A food intolerance is different than a food allergy. If you have a food intolerance, you also have symptoms when you eat that food. But these are typically just digestive symptoms such as bloating and gas . Also, an intolerance is not an immune system reaction.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What is a food allergy?"
+            ],
+            "source_location": "html:p[3]",
+            "original_text": "Most food allergies are caused by:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0005",
+            "block_type": "unordered_list",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What is a food allergy?"
+            ],
+            "source_location": "html:ul[4]",
+            "original_text": "Cow's milk\nChicken eggs\nCrustacean shellfish, such as shrimp, crab, lobster, and crayfish\nFish\nPeanuts\nSesame\nSoy\nTree nuts, such as almonds, walnuts, pecans\nWheat",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 9
+            },
+            "items": [
+                "Cow's milk",
+                "Chicken eggs",
+                "Crustacean shellfish, such as shrimp, crab, lobster, and crayfish",
+                "Fish",
+                "Peanuts",
+                "Sesame",
+                "Soy",
+                "Tree nuts, such as almonds, walnuts, pecans",
+                "Wheat"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What is a food allergy?"
+            ],
+            "source_location": "html:p[5]",
+            "original_text": "People with a food allergy may be allergic to more than one type of food.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0007",
+            "block_type": "heading",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "Who is more likely to develop a food allergy?"
+            ],
+            "source_location": "html:h3[6]",
+            "original_text": "Who is more likely to develop a food allergy?",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0008",
+            "block_type": "paragraph",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "Who is more likely to develop a food allergy?"
+            ],
+            "source_location": "html:p[7]",
+            "original_text": "Both children and adults can have food allergies. Some children will outgrow their food allergies. And sometimes people can develop food allergies as adult.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0009",
+            "block_type": "paragraph",
+            "block_order": 9,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "Who is more likely to develop a food allergy?"
+            ],
+            "source_location": "html:p[8]",
+            "original_text": "Certain factors can make you more likely to have a food allergy. They include:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0010",
+            "block_type": "unordered_list",
+            "block_order": 10,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "Who is more likely to develop a food allergy?"
+            ],
+            "source_location": "html:ul[9]",
+            "original_text": "Having eczema , a disease that causes inflammation, redness, and irritation of the skin. Your immune system also plays a role in eczema.\nHaving asthma or other allergies , such as hay fever .\nYour genes. Certain genes may influence the development of food allergies. And you are more likely to have food allergies if someone in your family has allergies, asthma, or eczema.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 3
+            },
+            "items": [
+                "Having eczema , a disease that causes inflammation, redness, and irritation of the skin. Your immune system also plays a role in eczema.",
+                "Having asthma or other allergies , such as hay fever .",
+                "Your genes. Certain genes may influence the development of food allergies. And you are more likely to have food allergies if someone in your family has allergies, asthma, or eczema."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0011",
+            "block_type": "heading",
+            "block_order": 11,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "source_location": "html:h3[10]",
+            "original_text": "What are the symptoms of food allergies?",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0012",
+            "block_type": "paragraph",
+            "block_order": 12,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "source_location": "html:p[11]",
+            "original_text": "If you are allergic to a food you have eaten, you may have a variety of symptoms. These symptoms are not always the same for every person. And the symptoms that you get each time you eat the food may not always be the same. For example, your symptoms may sometimes depend on how much of the food you ate.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0013",
+            "block_type": "paragraph",
+            "block_order": 13,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "source_location": "html:p[12]",
+            "original_text": "Food allergy symptoms usually start within a few minutes to two hours after you eat that food. They may include:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0014",
+            "block_type": "unordered_list",
+            "block_order": 14,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "source_location": "html:ul[13]",
+            "original_text": "Hives\nFlushed skin or rash\nTingling or itchy sensation in the mouth\nFace, tongue, or lip swelling\nVomiting and/or diarrhea\nAbdominal (belly) cramps\nCoughing or wheezing\nDizziness and/or lightheadedness\nSwelling of the throat and vocal cords\nTrouble breathing",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 10
+            },
+            "items": [
+                "Hives",
+                "Flushed skin or rash",
+                "Tingling or itchy sensation in the mouth",
+                "Face, tongue, or lip swelling",
+                "Vomiting and/or diarrhea",
+                "Abdominal (belly) cramps",
+                "Coughing or wheezing",
+                "Dizziness and/or lightheadedness",
+                "Swelling of the throat and vocal cords",
+                "Trouble breathing"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0015",
+            "block_type": "paragraph",
+            "block_order": 15,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "source_location": "html:p[14]",
+            "original_text": "In rare cases, a food allergy can cause a life-threatening reaction called anaphylaxis . It may start out with some milder symptoms, but then it becomes more serious. It can lead to:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0016",
+            "block_type": "unordered_list",
+            "block_order": 16,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "source_location": "html:ul[15]",
+            "original_text": "Narrowed airways in the lungs\nSevere trouble breathing because of swelling in the throat\nSevere lowering of blood pressure and shock (\"anaphylactic shock\")\nLoss of consciousness",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 4
+            },
+            "items": [
+                "Narrowed airways in the lungs",
+                "Severe trouble breathing because of swelling in the throat",
+                "Severe lowering of blood pressure and shock (\"anaphylactic shock\")",
+                "Loss of consciousness"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0017",
+            "block_type": "paragraph",
+            "block_order": 17,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "source_location": "html:p[16]",
+            "original_text": "This is a medical emergency. Call 911 if someone is having the symptoms of anaphylaxis.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0018",
+            "block_type": "heading",
+            "block_order": 18,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "How are food allergies diagnosed?"
+            ],
+            "source_location": "html:h3[17]",
+            "original_text": "How are food allergies diagnosed?",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0019",
+            "block_type": "paragraph",
+            "block_order": 19,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "How are food allergies diagnosed?"
+            ],
+            "source_location": "html:p[18]",
+            "original_text": "To find out if you have a food allergy, your health care provider will",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0020",
+            "block_type": "unordered_list",
+            "block_order": 20,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "How are food allergies diagnosed?"
+            ],
+            "source_location": "html:ul[19]",
+            "original_text": "Ask about your symptoms, family health history, and medical history, including other allergies.\nLikely do a physical exam.\nDo food allergy testing . This could involve skin testing, blood testing, a food elimination diet, and/or an oral food challenge test. An oral food challenge test is the most accurate food allergy test.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 3
+            },
+            "items": [
+                "Ask about your symptoms, family health history, and medical history, including other allergies.",
+                "Likely do a physical exam.",
+                "Do food allergy testing . This could involve skin testing, blood testing, a food elimination diet, and/or an oral food challenge test. An oral food challenge test is the most accurate food allergy test."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0021",
+            "block_type": "heading",
+            "block_order": 21,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the treatments for food allergies?"
+            ],
+            "source_location": "html:h3[20]",
+            "original_text": "What are the treatments for food allergies?",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0022",
+            "block_type": "paragraph",
+            "block_order": 22,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the treatments for food allergies?"
+            ],
+            "source_location": "html:p[21]",
+            "original_text": "There is no cure for food allergies. The only way to prevent a reaction is to avoid eating the food that you are allergic to.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0023",
+            "block_type": "paragraph",
+            "block_order": 23,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the treatments for food allergies?"
+            ],
+            "source_location": "html:p[22]",
+            "original_text": "There are medicines for people with food allergies. They include:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0024",
+            "block_type": "unordered_list",
+            "block_order": 24,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the treatments for food allergies?"
+            ],
+            "source_location": "html:ul[23]",
+            "original_text": "Medicines to reduce food allergy symptoms, including antihistamines and corticosteroids .\nMedicines to reduce allergic reactions, including severe reactions.\nEpinephrine, a medicine to treat anaphylaxis. Your provider may give you a prescription for an epinephrine auto-injector. It is a device used to inject epinephrine when someone is having symptoms of anaphylaxis. If you have been prescribed one, it's important to learn how to use it and to carry it with you at all times.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 3
+            },
+            "items": [
+                "Medicines to reduce food allergy symptoms, including antihistamines and corticosteroids .",
+                "Medicines to reduce allergic reactions, including severe reactions.",
+                "Epinephrine, a medicine to treat anaphylaxis. Your provider may give you a prescription for an epinephrine auto-injector. It is a device used to inject epinephrine when someone is having symptoms of anaphylaxis. If you have been prescribed one, it's important to learn how to use it and to carry it with you at all times."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0025",
+            "block_type": "paragraph",
+            "block_order": 25,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the treatments for food allergies?"
+            ],
+            "source_location": "html:p[24]",
+            "original_text": "If you have a food allergy, it's a good idea to have a medical alert bracelet that says what your allergy is.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        }
+    ],
+    "statistics": {
+        "raw_file_size_bytes": 156485,
+        "extracted_char_count": 3955,
+        "extracted_word_count": 673,
+        "heading_count": 6,
+        "paragraph_count": 14,
+        "list_count": 6,
+        "table_count": 0,
+        "warning_count": 0,
+        "reference_count": 0,
+        "footnote_count": 0,
+        "content_block_count": 26,
+        "page_count": null,
+        "extraction_duration_seconds": 0.375,
+        "extraction_warning_count": 0
+    },
+    "extraction_quality_status": "PASS",
+    "extraction_warnings": [],
+    "limitations": [
+        "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded.",
+        "Pending qualified human clinical review; not approved for RAG ingestion or patient use."
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

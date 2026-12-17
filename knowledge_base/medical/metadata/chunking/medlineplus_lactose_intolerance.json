@@ -1,0 +1,145 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_lactose_intolerance",
+    "provenance": {
+        "source_id": "medlineplus_lactose_intolerance",
+        "organization_id": "medlineplus",
+        "document_title": "Lactose Intolerance",
+        "source_url": "https://medlineplus.gov/lactoseintolerance.html",
+        "official_document_url": "https://medlineplus.gov/lactoseintolerance.html",
+        "document_version": "official-web-edition",
+        "publication_date": "1999-11-23",
+        "last_updated_date": "2024-12-03",
+        "language": "en",
+        "medical_domains": [
+            "food_intolerances"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United States",
+        "raw_file_sha256": "f633da5cf58d1ac8c7f4664d0d49363a7e31bb8f415e382737eed2e4dc01b6f5",
+        "extracted_document_sha256": "38464871ae0b67545f456c894db2a19358c18513fbb7055c6194c930a453086f"
+    },
+    "permissions": {
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+        "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+        "usage_restrictions": [
+            "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+        ],
+        "refresh_requirements": null,
+        "freshness_status": "FRESH",
+        "cleaning_permitted": true,
+        "chunking_permitted": true,
+        "candidate_review_storage_permitted": true,
+        "rag_processing_permitted": true,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false,
+        "clinical_use_allowed": false
+    },
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "chunking_version": "nutricare-section-chunker/1.0.0",
+    "token_estimator_version": "nutricare-offline-token-estimator/1.0.0",
+    "exact_embedding_tokenizer_verified": false,
+    "cleaned_candidate_review_path": "processed/cleaned_candidate_review/medlineplus_lactose_intolerance.json",
+    "chunks_candidate_review_path": "chunks/candidate_review/medlineplus_lactose_intolerance.json",
+    "section_count": 1,
+    "chunk_count": 1,
+    "quality_result": {
+        "source_id": "medlineplus_lactose_intolerance",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "nonempty_chunks_generated",
+                true
+            ],
+            [
+                "unique_deterministic_chunk_ids",
+                true
+            ],
+            [
+                "chunk_sha256_integrity",
+                true
+            ],
+            [
+                "source_provenance_consistent",
+                true
+            ],
+            [
+                "original_block_references_valid",
+                true
+            ],
+            [
+                "source_content_coverage_complete",
+                true
+            ],
+            [
+                "numerical_values_preserved",
+                true
+            ],
+            [
+                "medical_negations_preserved",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "tables_and_lists_preserved",
+                true
+            ],
+            [
+                "overlap_constraints_valid",
+                true
+            ],
+            [
+                "license_and_attribution_inherited",
+                true
+            ],
+            [
+                "clinical_and_ingestion_safety",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "total_chunks": 1,
+        "unique_chunks": 1,
+        "duplicate_chunks": 0,
+        "oversized_chunks": 0,
+        "original_block_count": 7,
+        "covered_block_count": 7,
+        "excluded_block_ids": [],
+        "source_coverage_ratio": 1.0,
+        "is_technically_valid": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "chunk_index_map": [
+        {
+            "chunk_id": "medlineplus_lactose_intolerance_chk_0000_492053d3",
+            "chunk_index": 0,
+            "section_id": "medlineplus_lactose_intolerance_sec_0000_207b4cab",
+            "heading_path": [
+                "Lactose Intolerance"
+            ],
+            "original_block_ids": [
+                "medlineplus_lactose_intolerance_blk_0000",
+                "medlineplus_lactose_intolerance_blk_0001",
+                "medlineplus_lactose_intolerance_blk_0002",
+                "medlineplus_lactose_intolerance_blk_0003",
+                "medlineplus_lactose_intolerance_blk_0004",
+                "medlineplus_lactose_intolerance_blk_0005",
+                "medlineplus_lactose_intolerance_blk_0006"
+            ],
+            "estimated_token_count": 213,
+            "chunk_sha256": "bac28fb7ac006a862deb240504d2a5689d1d862aa9e4c20680af0393a09cfc3f",
+            "quality_status": "PASS"
+        }
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

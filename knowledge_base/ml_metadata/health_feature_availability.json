@@ -1,0 +1,41 @@
+{
+    "prediction_cutoff": "After current-quarter data has been completed and made available.",
+    "future_prediction_period": "Immediately following calendar quarter.",
+    "current_health_trend": {
+        "required": true,
+        "temporal_alignment": "Current-quarter label",
+        "real_patient_availability_verified": false,
+        "upstream_generation_formula_verified": false
+    },
+    "current_quarter_features": [
+        "current_bmi",
+        "bmi_change",
+        "condition_severity_change",
+        "nutritional_gap_score",
+        "compliance_rate",
+        "compliance_improvement",
+        "health_trend",
+        "quarter"
+    ],
+    "historical_features": [
+        "previous_quarter_bmi",
+        "previous_quarter_compliance",
+        "quarterly_bmi_difference",
+        "quarterly_compliance_difference",
+        "bmi_rolling_2quarters",
+        "compliance_rolling_2quarters"
+    ],
+    "historical_missing_policy": "Use missing values when the immediately previous quarter is unavailable. Do not substitute zero or future values.",
+    "required_backend_controls": [
+        "Use only completed-quarter observations.",
+        "Check feature observation timestamps.",
+        "Check feature availability timestamps.",
+        "Reject future-quarter information.",
+        "Do not fabricate current health trend.",
+        "Do not use model predictions as observed health labels without separate validation.",
+        "Keep clinical predictions disabled."
+    ],
+    "upstream_feature_generation_verified": false,
+    "production_inference_availability_verified": false,
+    "full_leakage_clearance": false
+}

@@ -1,0 +1,1169 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "cdc_healthy_eating",
+    "organization_id": "cdc",
+    "document_title": "Tips for Healthy Eating for a Healthy Weight",
+    "raw_file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+    "extracted_document_sha256": "3ebcfc87c554820971e406c84332013ff1dc983aca1f01eb366451b009354921",
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "cleaned_timestamp": "2026-12-17T02:24:03.841693+00:00",
+    "cleaned_blocks": [
+        {
+            "block_id": "cdc_healthy_eating_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight"
+            ],
+            "source_location": "html:main h1",
+            "original_text": "Tips for Healthy Eating for a Healthy Weight",
+            "cleaned_text": "Tips for Healthy Eating for a Healthy Weight",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 1,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0000",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 44,
+                    "chars_after": 44,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0001",
+            "block_type": "heading",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Key points"
+            ],
+            "source_location": "html:#heading-xqbm-jyi-b[2]",
+            "original_text": "Key points",
+            "cleaned_text": "Key points",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0001",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 10,
+                    "chars_after": 10,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0002",
+            "block_type": "unordered_list",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Key points"
+            ],
+            "source_location": "html:ul[4]",
+            "original_text": "An eating plan that helps promote health and manage weight includes a variety of nutrient-dense foods.\nHealthy eating patterns can help lower the risk for serious health problems.",
+            "cleaned_text": "An eating plan that helps promote health and manage weight includes a variety of nutrient-dense foods.\nHealthy eating patterns can help lower the risk for serious health problems.",
+            "cleaned_items": [
+                "An eating plan that helps promote health and manage weight includes a variety of nutrient-dense foods.",
+                "Healthy eating patterns can help lower the risk for serious health problems."
+            ],
+            "nesting_depths": [
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0002",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 179,
+                    "chars_after": 179,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0003",
+            "block_type": "heading",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Why it's important"
+            ],
+            "source_location": "html:#heading-kxi5189xgh[14]",
+            "original_text": "Why it's important",
+            "cleaned_text": "Why it's important",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0003",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 18,
+                    "chars_after": 18,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Why it's important"
+            ],
+            "source_location": "html:p[15]",
+            "original_text": "People with healthy eating patterns live longer and are at lower risk for serious health problems such as heart disease, type 2 diabetes, and obesity. For people with chronic diseases, healthy eating can help manage these conditions and prevent complications.",
+            "cleaned_text": "People with healthy eating patterns live longer and are at lower risk for serious health problems such as heart disease, type 2 diabetes, and obesity. For people with chronic diseases, healthy eating can help manage these conditions and prevent complications.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0004",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 259,
+                    "chars_after": 259,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0005",
+            "block_type": "paragraph",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Why it's important"
+            ],
+            "source_location": "html:p[16]",
+            "original_text": "According to the Dietary Guidelines for Americans , a healthy eating plan:",
+            "cleaned_text": "According to the Dietary Guidelines for Americans , a healthy eating plan:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0005",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 74,
+                    "chars_after": 74,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0006",
+            "block_type": "unordered_list",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Why it's important"
+            ],
+            "source_location": "html:ul[17]",
+            "original_text": "Emphasizes vegetables, fruits, protein, diary without added sugars, healthy fats, and whole grains.\nIncludes healthful protein options, such as seafood, meats, poultry, eggs, legumes (beans and peas), soy products, nuts, and seeds.\nIs low in added sugars , sodium (salt) , saturated fats, trans fats, and cholesterol.\nStays within your daily calorie needs . You can calculate your daily calorie needs by your age, sex, height, weight, and activity level.",
+            "cleaned_text": "Emphasizes vegetables, fruits, protein, diary without added sugars, healthy fats, and whole grains.\nIncludes healthful protein options, such as seafood, meats, poultry, eggs, legumes (beans and peas), soy products, nuts, and seeds.\nIs low in added sugars , sodium (salt) , saturated fats, trans fats, and cholesterol.\nStays within your daily calorie needs . You can calculate your daily calorie needs by your age, sex, height, weight, and activity level.",
+            "cleaned_items": [
+                "Emphasizes vegetables, fruits, protein, diary without added sugars, healthy fats, and whole grains.",
+                "Includes healthful protein options, such as seafood, meats, poultry, eggs, legumes (beans and peas), soy products, nuts, and seeds.",
+                "Is low in added sugars , sodium (salt) , saturated fats, trans fats, and cholesterol.",
+                "Stays within your daily calorie needs . You can calculate your daily calorie needs by your age, sex, height, weight, and activity level."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0006",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 454,
+                    "chars_after": 454,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0007",
+            "block_type": "paragraph",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Why it's important"
+            ],
+            "source_location": "html:p[18]",
+            "original_text": "Keep reading for specific tips for vegetables, fruits, protein foods, and dairy with no added sugars.",
+            "cleaned_text": "Keep reading for specific tips for vegetables, fruits, protein foods, and dairy with no added sugars.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0007",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 101,
+                    "chars_after": 101,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0008",
+            "block_type": "heading",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Vegetables"
+            ],
+            "source_location": "html:#heading-z5ibzaohmz[21]",
+            "original_text": "Vegetables",
+            "cleaned_text": "Vegetables",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0008",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 10,
+                    "chars_after": 10,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0009",
+            "block_type": "paragraph",
+            "block_order": 9,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Vegetables"
+            ],
+            "source_location": "html:p[22]",
+            "original_text": "Add variety to grilled or steamed vegetables with an herb such as rosemary. You can also sauté (pan-fry) vegetables in a non-stick pan with a small amount of olive oil cooking spray. Or try frozen or canned vegetables for a quick side dish—just microwave and serve. Frozen peppers, broccoli, or onions can give stews and omelets a quick and convenient boost of color and nutrients.",
+            "cleaned_text": "Add variety to grilled or steamed vegetables with an herb such as rosemary. You can also sauté (pan-fry) vegetables in a non-stick pan with a small amount of olive oil cooking spray. Or try frozen or canned vegetables for a quick side dish—just microwave and serve. Frozen peppers, broccoli, or onions can give stews and omelets a quick and convenient boost of color and nutrients.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0009",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 381,
+                    "chars_after": 381,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0010",
+            "block_type": "paragraph",
+            "block_order": 10,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Vegetables"
+            ],
+            "source_location": "html:p[23]",
+            "original_text": "Look for frozen and canned vegetables without added salt.",
+            "cleaned_text": "Look for frozen and canned vegetables without added salt.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0010",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 57,
+                    "chars_after": 57,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0011",
+            "block_type": "heading",
+            "block_order": 11,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Fruits"
+            ],
+            "source_location": "html:#heading-jktxtqnjaa[31]",
+            "original_text": "Fruits",
+            "cleaned_text": "Fruits",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0011",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 6,
+                    "chars_after": 6,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0012",
+            "block_type": "paragraph",
+            "block_order": 12,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Fruits"
+            ],
+            "source_location": "html:p[32]",
+            "original_text": "Fresh, frozen, or canned fruits are great choices. Try fruits beyond apples and bananas, such as mangos, pineapples, or kiwis. When fresh fruit is not in season, try a frozen, canned, or dried variety. Be aware that dried and canned fruit may contain added sugars or syrups. Choose canned varieties of fruit packed in water or in its own juice.",
+            "cleaned_text": "Fresh, frozen, or canned fruits are great choices. Try fruits beyond apples and bananas, such as mangos, pineapples, or kiwis. When fresh fruit is not in season, try a frozen, canned, or dried variety. Be aware that dried and canned fruit may contain added sugars or syrups. Choose canned varieties of fruit packed in water or in its own juice.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0012",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 344,
+                    "chars_after": 344,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0013",
+            "block_type": "heading",
+            "block_order": 13,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Protein foods"
+            ],
+            "source_location": "html:#heading-z4yvl1qtz_[35]",
+            "original_text": "Protein foods",
+            "cleaned_text": "Protein foods",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0013",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 13,
+                    "chars_after": 13,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0014",
+            "block_type": "paragraph",
+            "block_order": 14,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Protein foods"
+            ],
+            "source_location": "html:p[36]",
+            "original_text": "If your favorite recipe calls for frying fish or breading chicken, try healthier variations by baking or grilling. Maybe even try beans in place of meats. Ask friends or search the internet and magazines for recipes with fewer calories. You might be surprised to find you have a new favorite dish!",
+            "cleaned_text": "If your favorite recipe calls for frying fish or breading chicken, try healthier variations by baking or grilling. Maybe even try beans in place of meats. Ask friends or search the internet and magazines for recipes with fewer calories. You might be surprised to find you have a new favorite dish!",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0014",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 297,
+                    "chars_after": 297,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0015",
+            "block_type": "heading",
+            "block_order": 15,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Dairy with no added sugars"
+            ],
+            "source_location": "html:#heading-8gh_b_7ikh[39]",
+            "original_text": "Dairy with no added sugars",
+            "cleaned_text": "Dairy with no added sugars",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0015",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 26,
+                    "chars_after": 26,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0016",
+            "block_type": "paragraph",
+            "block_order": 16,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Dairy with no added sugars"
+            ],
+            "source_location": "html:p[40]",
+            "original_text": "Dairy is an excellent source of protein, healthy fats, vitamins, and minerals. In addition to milk, consider regular or Greek-style yogurt without added sugars. These come in a variety of flavors and can be a great dessert substitute. Lactose-free and lactose-reduced products, as well as fortified dairy alternatives, are also options.",
+            "cleaned_text": "Dairy is an excellent source of protein, healthy fats, vitamins, and minerals. In addition to milk, consider regular or Greek-style yogurt without added sugars. These come in a variety of flavors and can be a great dessert substitute. Lactose-free and lactose-reduced products, as well as fortified dairy alternatives, are also options.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0016",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 336,
+                    "chars_after": 336,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0017",
+            "block_type": "heading",
+            "block_order": 17,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "source_location": "html:#heading-s34ovjzz9j[43]",
+            "original_text": "Resources",
+            "cleaned_text": "Resources",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0017",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 9,
+                    "chars_after": 9,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0018",
+            "block_type": "paragraph",
+            "block_order": 18,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "source_location": "html:p[44]",
+            "original_text": "Rethink Your Drink",
+            "cleaned_text": "Rethink Your Drink",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0018",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 18,
+                    "chars_after": 18,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0019",
+            "block_type": "paragraph",
+            "block_order": 19,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "source_location": "html:p[45]",
+            "original_text": "How to Reduce Sodium",
+            "cleaned_text": "How to Reduce Sodium",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0019",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 20,
+                    "chars_after": 20,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0020",
+            "block_type": "paragraph",
+            "block_order": 20,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "source_location": "html:p[46]",
+            "original_text": "Healthy Eating Tips",
+            "cleaned_text": "Healthy Eating Tips",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0020",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 19,
+                    "chars_after": 19,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0021",
+            "block_type": "paragraph",
+            "block_order": 21,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "source_location": "html:p[47]",
+            "original_text": "Good Nutrition Starts Early",
+            "cleaned_text": "Good Nutrition Starts Early",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0021",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 27,
+                    "chars_after": 27,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0022",
+            "block_type": "paragraph",
+            "block_order": 22,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "source_location": "html:p[48]",
+            "original_text": "Planning Meals",
+            "cleaned_text": "Planning Meals",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0022",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 14,
+                    "chars_after": 14,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0023",
+            "block_type": "paragraph",
+            "block_order": 23,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "source_location": "html:p[49]",
+            "original_text": "Get Enough Sleep",
+            "cleaned_text": "Get Enough Sleep",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0023",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 16,
+                    "chars_after": 16,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0024",
+            "block_type": "heading",
+            "block_order": 24,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources",
+                "Food Assistance and Food Systems Resources"
+            ],
+            "source_location": "html:h3[51]",
+            "original_text": "Food Assistance and Food Systems Resources",
+            "cleaned_text": "Food Assistance and Food Systems Resources",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0024",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 42,
+                    "chars_after": 42,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0025",
+            "block_type": "note",
+            "block_order": 25,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources",
+                "Food Assistance and Food Systems Resources"
+            ],
+            "source_location": "html:div[52]",
+            "original_text": "Resources for food assistance in everyday situations, as well as before, during, and after emergencies and disasters. These resources are for individuals and organizations.",
+            "cleaned_text": "Resources for food assistance in everyday situations, as well as before, during, and after emergencies and disasters. These resources are for individuals and organizations.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": "note",
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0025",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 172,
+                    "chars_after": 172,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_healthy_eating_blk_0026",
+            "block_type": "note",
+            "block_order": 26,
+            "heading_hierarchy": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources",
+                "Food Assistance and Food Systems Resources"
+            ],
+            "source_location": "html:#content .callout-content-source",
+            "original_text": "Content Source: National Center for Chronic Disease Prevention and Health Promotion (NCCDPHP)",
+            "cleaned_text": "Content Source: National Center for Chronic Disease Prevention and Health Promotion (NCCDPHP)",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": "provenance_note",
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_healthy_eating_blk_0026",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 93,
+                    "chars_after": 93,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        }
+    ],
+    "operations": [
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0000",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 44,
+            "chars_after": 44,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0001",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 10,
+            "chars_after": 10,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0002",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 179,
+            "chars_after": 179,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0003",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 18,
+            "chars_after": 18,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0004",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 259,
+            "chars_after": 259,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0005",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 74,
+            "chars_after": 74,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0006",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 454,
+            "chars_after": 454,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0007",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 101,
+            "chars_after": 101,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0008",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 10,
+            "chars_after": 10,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0009",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 381,
+            "chars_after": 381,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0010",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 57,
+            "chars_after": 57,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0011",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 6,
+            "chars_after": 6,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0012",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 344,
+            "chars_after": 344,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0013",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 13,
+            "chars_after": 13,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0014",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 297,
+            "chars_after": 297,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0015",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 26,
+            "chars_after": 26,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0016",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 336,
+            "chars_after": 336,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0017",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 9,
+            "chars_after": 9,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0018",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 18,
+            "chars_after": 18,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0019",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 20,
+            "chars_after": 20,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0020",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 19,
+            "chars_after": 19,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0021",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 27,
+            "chars_after": 27,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0022",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 14,
+            "chars_after": 14,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0023",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 16,
+            "chars_after": 16,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0024",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 42,
+            "chars_after": 42,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0025",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 172,
+            "chars_after": 172,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_healthy_eating_blk_0026",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 93,
+            "chars_after": 93,
+            "changed": false
+        }
+    ],
+    "preservation_result": {
+        "source_id": "cdc_healthy_eating",
+        "passed": true,
+        "checks": [
+            [
+                "block_alignment",
+                true
+            ],
+            [
+                "numbers_ranges_decimals",
+                true
+            ],
+            [
+                "inequality_symbols",
+                true
+            ],
+            [
+                "measurement_units",
+                true
+            ],
+            [
+                "medical_negations",
+                true
+            ],
+            [
+                "tamil_unicode",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "lists_preserved",
+                true
+            ],
+            [
+                "tables_preserved",
+                true
+            ],
+            [
+                "references_and_footnotes",
+                true
+            ]
+        ],
+        "flags": [],
+        "missing_numbers_or_units": [],
+        "missing_negations": [],
+        "missing_warnings": [],
+        "tamil_script_preserved": true,
+        "block_count_matched": true
+    },
+    "requires_review": false,
+    "cleaning_warnings": [],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

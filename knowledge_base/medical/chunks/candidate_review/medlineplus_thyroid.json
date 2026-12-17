@@ -1,0 +1,134 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_thyroid",
+    "chunk_count": 2,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "medlineplus_thyroid_chk_0000_37d10622",
+            "source_id": "medlineplus_thyroid",
+            "organization_id": "medlineplus",
+            "document_title": "Thyroid Diseases",
+            "source_url": "https://medlineplus.gov/thyroiddiseases.html",
+            "official_document_url": "https://medlineplus.gov/thyroiddiseases.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1999-04-02",
+            "last_updated_date": "2024-04-22",
+            "language": "en",
+            "medical_domains": [
+                "thyroid_disorders"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_thyroid_sec_0000_63e718c3",
+            "heading_path": [
+                "Thyroid Diseases"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "medlineplus_thyroid_blk_0000",
+                "medlineplus_thyroid_blk_0001",
+                "medlineplus_thyroid_blk_0002",
+                "medlineplus_thyroid_blk_0003"
+            ],
+            "original_source_locations": [
+                "html:#mplus-content article .page-info h1",
+                "html:p[0]",
+                "html:p[1]",
+                "html:ul[2]"
+            ],
+            "chunk_text": "[Thyroid Diseases]\nYour thyroid is a small, butterfly-shaped gland in the front of your neck. It makes hormones that control the way the body uses energy. These hormones affect nearly every organ in your body and control many of your body's most important functions. For example, they affect your breathing, heart rate, weight, digestion, and moods.\n\nThyroid diseases cause your thyroid to make either too much or too little of the hormones. Some of the different thyroid diseases include:\n- Goiter, an enlargement of the thyroid gland\n- Hyperthyroidism , which happens when your thyroid gland makes more thyroid hormones than your body needs\n- Hypothyroidism , which happens when your thyroid gland does not make enough thyroid hormones\n- Thyroid cancer\n- Thyroid nodules, which are solid or fluid-filled growths within the thyroid gland\n- Thyroiditis, swelling of the thyroid",
+            "character_count": 877,
+            "word_count": 141,
+            "estimated_token_count": 217,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "de1e5fc3f066f366ac5661a43257e84297a67a83165d8a7f7a9363c9855d20fd",
+            "extracted_document_sha256": "d17fa960925c874a228de8aa6783c9e0790903df239658a022b74fec99e8b2aa",
+            "chunk_sha256": "a45639115928a32cc2293edbfd4dcc4f82ccac52f08019d608bee2c087333e82",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_thyroid_chk_0001_cfab20d0",
+            "source_id": "medlineplus_thyroid",
+            "organization_id": "medlineplus",
+            "document_title": "Thyroid Diseases",
+            "source_url": "https://medlineplus.gov/thyroiddiseases.html",
+            "official_document_url": "https://medlineplus.gov/thyroiddiseases.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1999-04-02",
+            "last_updated_date": "2024-04-22",
+            "language": "en",
+            "medical_domains": [
+                "thyroid_disorders"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_thyroid_sec_0000_63e718c3",
+            "heading_path": [
+                "Thyroid Diseases"
+            ],
+            "chunk_index": 1,
+            "original_block_ids": [
+                "medlineplus_thyroid_blk_0004",
+                "medlineplus_thyroid_blk_0005",
+                "medlineplus_thyroid_blk_0006"
+            ],
+            "original_source_locations": [
+                "html:p[3]",
+                "html:p[4]",
+                "html:p[5]"
+            ],
+            "chunk_text": "[Thyroid Diseases]\nTo diagnose thyroid diseases, your health care provider may use a medical history, physical exam, and thyroid tests . In some cases, your provider may also do a biopsy .\n\nTreatment depends on the problem, how severe it is, and what your symptoms are. Possible treatments may include medicines, radioiodine therapy, or thyroid surgery.\n\nDept. of Health and Human Services Office on Women's Health",
+            "character_count": 414,
+            "word_count": 66,
+            "estimated_token_count": 109,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "de1e5fc3f066f366ac5661a43257e84297a67a83165d8a7f7a9363c9855d20fd",
+            "extracted_document_sha256": "d17fa960925c874a228de8aa6783c9e0790903df239658a022b74fec99e8b2aa",
+            "chunk_sha256": "a328eb004756e307c00ef64abf854e4a7b9ff229a5719d6f3f67e2c13385e8c7",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

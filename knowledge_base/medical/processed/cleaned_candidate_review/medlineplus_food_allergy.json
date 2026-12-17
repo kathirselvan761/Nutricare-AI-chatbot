@@ -1,0 +1,1186 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_food_allergy",
+    "organization_id": "medlineplus",
+    "document_title": "Food Allergy",
+    "raw_file_sha256": "5fa8448422fd08aed0b67a78a7666de806a8b7645bbe3308605d271350740ab2",
+    "extracted_document_sha256": "d857abd9c4ea5a426797af993bbeed8d88c0ae8a1a4d2696ecdb79145e1c1f33",
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "cleaned_timestamp": "2026-12-17T02:24:04.211687+00:00",
+    "cleaned_blocks": [
+        {
+            "block_id": "medlineplus_food_allergy_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Food Allergy"
+            ],
+            "source_location": "html:#mplus-content article .page-info h1",
+            "original_text": "Food Allergy",
+            "cleaned_text": "Food Allergy",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 1,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0000",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 12,
+                    "chars_after": 12,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0001",
+            "block_type": "heading",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What is a food allergy?"
+            ],
+            "source_location": "html:h3[0]",
+            "original_text": "What is a food allergy?",
+            "cleaned_text": "What is a food allergy?",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0001",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 23,
+                    "chars_after": 23,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0002",
+            "block_type": "paragraph",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What is a food allergy?"
+            ],
+            "source_location": "html:p[1]",
+            "original_text": "A food allergy is an abnormal immune system reaction to certain foods. Your immune system normally protects you from germs. But if you have a food allergy, your immune system mistakenly reacts to certain foods as if they were harmful. This reaction is usually mild. But in some cases, it can be serious or even life-threatening.",
+            "cleaned_text": "A food allergy is an abnormal immune system reaction to certain foods. Your immune system normally protects you from germs. But if you have a food allergy, your immune system mistakenly reacts to certain foods as if they were harmful. This reaction is usually mild. But in some cases, it can be serious or even life-threatening.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0002",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 328,
+                    "chars_after": 328,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0003",
+            "block_type": "paragraph",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What is a food allergy?"
+            ],
+            "source_location": "html:p[2]",
+            "original_text": "A food intolerance is different than a food allergy. If you have a food intolerance, you also have symptoms when you eat that food. But these are typically just digestive symptoms such as bloating and gas . Also, an intolerance is not an immune system reaction.",
+            "cleaned_text": "A food intolerance is different than a food allergy. If you have a food intolerance, you also have symptoms when you eat that food. But these are typically just digestive symptoms such as bloating and gas . Also, an intolerance is not an immune system reaction.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0003",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 261,
+                    "chars_after": 261,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What is a food allergy?"
+            ],
+            "source_location": "html:p[3]",
+            "original_text": "Most food allergies are caused by:",
+            "cleaned_text": "Most food allergies are caused by:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0004",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 34,
+                    "chars_after": 34,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0005",
+            "block_type": "unordered_list",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What is a food allergy?"
+            ],
+            "source_location": "html:ul[4]",
+            "original_text": "Cow's milk\nChicken eggs\nCrustacean shellfish, such as shrimp, crab, lobster, and crayfish\nFish\nPeanuts\nSesame\nSoy\nTree nuts, such as almonds, walnuts, pecans\nWheat",
+            "cleaned_text": "Cow's milk\nChicken eggs\nCrustacean shellfish, such as shrimp, crab, lobster, and crayfish\nFish\nPeanuts\nSesame\nSoy\nTree nuts, such as almonds, walnuts, pecans\nWheat",
+            "cleaned_items": [
+                "Cow's milk",
+                "Chicken eggs",
+                "Crustacean shellfish, such as shrimp, crab, lobster, and crayfish",
+                "Fish",
+                "Peanuts",
+                "Sesame",
+                "Soy",
+                "Tree nuts, such as almonds, walnuts, pecans",
+                "Wheat"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0005",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 163,
+                    "chars_after": 163,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What is a food allergy?"
+            ],
+            "source_location": "html:p[5]",
+            "original_text": "People with a food allergy may be allergic to more than one type of food.",
+            "cleaned_text": "People with a food allergy may be allergic to more than one type of food.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0006",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 73,
+                    "chars_after": 73,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0007",
+            "block_type": "heading",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "Who is more likely to develop a food allergy?"
+            ],
+            "source_location": "html:h3[6]",
+            "original_text": "Who is more likely to develop a food allergy?",
+            "cleaned_text": "Who is more likely to develop a food allergy?",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0007",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 45,
+                    "chars_after": 45,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0008",
+            "block_type": "paragraph",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "Who is more likely to develop a food allergy?"
+            ],
+            "source_location": "html:p[7]",
+            "original_text": "Both children and adults can have food allergies. Some children will outgrow their food allergies. And sometimes people can develop food allergies as adult.",
+            "cleaned_text": "Both children and adults can have food allergies. Some children will outgrow their food allergies. And sometimes people can develop food allergies as adult.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0008",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 156,
+                    "chars_after": 156,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0009",
+            "block_type": "paragraph",
+            "block_order": 9,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "Who is more likely to develop a food allergy?"
+            ],
+            "source_location": "html:p[8]",
+            "original_text": "Certain factors can make you more likely to have a food allergy. They include:",
+            "cleaned_text": "Certain factors can make you more likely to have a food allergy. They include:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0009",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 78,
+                    "chars_after": 78,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0010",
+            "block_type": "unordered_list",
+            "block_order": 10,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "Who is more likely to develop a food allergy?"
+            ],
+            "source_location": "html:ul[9]",
+            "original_text": "Having eczema , a disease that causes inflammation, redness, and irritation of the skin. Your immune system also plays a role in eczema.\nHaving asthma or other allergies , such as hay fever .\nYour genes. Certain genes may influence the development of food allergies. And you are more likely to have food allergies if someone in your family has allergies, asthma, or eczema.",
+            "cleaned_text": "Having eczema , a disease that causes inflammation, redness, and irritation of the skin. Your immune system also plays a role in eczema.\nHaving asthma or other allergies , such as hay fever .\nYour genes. Certain genes may influence the development of food allergies. And you are more likely to have food allergies if someone in your family has allergies, asthma, or eczema.",
+            "cleaned_items": [
+                "Having eczema , a disease that causes inflammation, redness, and irritation of the skin. Your immune system also plays a role in eczema.",
+                "Having asthma or other allergies , such as hay fever .",
+                "Your genes. Certain genes may influence the development of food allergies. And you are more likely to have food allergies if someone in your family has allergies, asthma, or eczema."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0010",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 373,
+                    "chars_after": 373,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0011",
+            "block_type": "heading",
+            "block_order": 11,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "source_location": "html:h3[10]",
+            "original_text": "What are the symptoms of food allergies?",
+            "cleaned_text": "What are the symptoms of food allergies?",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0011",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 40,
+                    "chars_after": 40,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0012",
+            "block_type": "paragraph",
+            "block_order": 12,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "source_location": "html:p[11]",
+            "original_text": "If you are allergic to a food you have eaten, you may have a variety of symptoms. These symptoms are not always the same for every person. And the symptoms that you get each time you eat the food may not always be the same. For example, your symptoms may sometimes depend on how much of the food you ate.",
+            "cleaned_text": "If you are allergic to a food you have eaten, you may have a variety of symptoms. These symptoms are not always the same for every person. And the symptoms that you get each time you eat the food may not always be the same. For example, your symptoms may sometimes depend on how much of the food you ate.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0012",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 304,
+                    "chars_after": 304,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0013",
+            "block_type": "paragraph",
+            "block_order": 13,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "source_location": "html:p[12]",
+            "original_text": "Food allergy symptoms usually start within a few minutes to two hours after you eat that food. They may include:",
+            "cleaned_text": "Food allergy symptoms usually start within a few minutes to two hours after you eat that food. They may include:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0013",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 112,
+                    "chars_after": 112,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0014",
+            "block_type": "unordered_list",
+            "block_order": 14,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "source_location": "html:ul[13]",
+            "original_text": "Hives\nFlushed skin or rash\nTingling or itchy sensation in the mouth\nFace, tongue, or lip swelling\nVomiting and/or diarrhea\nAbdominal (belly) cramps\nCoughing or wheezing\nDizziness and/or lightheadedness\nSwelling of the throat and vocal cords\nTrouble breathing",
+            "cleaned_text": "Hives\nFlushed skin or rash\nTingling or itchy sensation in the mouth\nFace, tongue, or lip swelling\nVomiting and/or diarrhea\nAbdominal (belly) cramps\nCoughing or wheezing\nDizziness and/or lightheadedness\nSwelling of the throat and vocal cords\nTrouble breathing",
+            "cleaned_items": [
+                "Hives",
+                "Flushed skin or rash",
+                "Tingling or itchy sensation in the mouth",
+                "Face, tongue, or lip swelling",
+                "Vomiting and/or diarrhea",
+                "Abdominal (belly) cramps",
+                "Coughing or wheezing",
+                "Dizziness and/or lightheadedness",
+                "Swelling of the throat and vocal cords",
+                "Trouble breathing"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0014",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 258,
+                    "chars_after": 258,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0015",
+            "block_type": "paragraph",
+            "block_order": 15,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "source_location": "html:p[14]",
+            "original_text": "In rare cases, a food allergy can cause a life-threatening reaction called anaphylaxis . It may start out with some milder symptoms, but then it becomes more serious. It can lead to:",
+            "cleaned_text": "In rare cases, a food allergy can cause a life-threatening reaction called anaphylaxis . It may start out with some milder symptoms, but then it becomes more serious. It can lead to:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0015",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 182,
+                    "chars_after": 182,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0016",
+            "block_type": "unordered_list",
+            "block_order": 16,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "source_location": "html:ul[15]",
+            "original_text": "Narrowed airways in the lungs\nSevere trouble breathing because of swelling in the throat\nSevere lowering of blood pressure and shock (\"anaphylactic shock\")\nLoss of consciousness",
+            "cleaned_text": "Narrowed airways in the lungs\nSevere trouble breathing because of swelling in the throat\nSevere lowering of blood pressure and shock (\"anaphylactic shock\")\nLoss of consciousness",
+            "cleaned_items": [
+                "Narrowed airways in the lungs",
+                "Severe trouble breathing because of swelling in the throat",
+                "Severe lowering of blood pressure and shock (\"anaphylactic shock\")",
+                "Loss of consciousness"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0016",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 177,
+                    "chars_after": 177,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0017",
+            "block_type": "paragraph",
+            "block_order": 17,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "source_location": "html:p[16]",
+            "original_text": "This is a medical emergency. Call 911 if someone is having the symptoms of anaphylaxis.",
+            "cleaned_text": "This is a medical emergency. Call 911 if someone is having the symptoms of anaphylaxis.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0017",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 87,
+                    "chars_after": 87,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0018",
+            "block_type": "heading",
+            "block_order": 18,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "How are food allergies diagnosed?"
+            ],
+            "source_location": "html:h3[17]",
+            "original_text": "How are food allergies diagnosed?",
+            "cleaned_text": "How are food allergies diagnosed?",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0018",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 33,
+                    "chars_after": 33,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0019",
+            "block_type": "paragraph",
+            "block_order": 19,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "How are food allergies diagnosed?"
+            ],
+            "source_location": "html:p[18]",
+            "original_text": "To find out if you have a food allergy, your health care provider will",
+            "cleaned_text": "To find out if you have a food allergy, your health care provider will",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0019",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 70,
+                    "chars_after": 70,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0020",
+            "block_type": "unordered_list",
+            "block_order": 20,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "How are food allergies diagnosed?"
+            ],
+            "source_location": "html:ul[19]",
+            "original_text": "Ask about your symptoms, family health history, and medical history, including other allergies.\nLikely do a physical exam.\nDo food allergy testing . This could involve skin testing, blood testing, a food elimination diet, and/or an oral food challenge test. An oral food challenge test is the most accurate food allergy test.",
+            "cleaned_text": "Ask about your symptoms, family health history, and medical history, including other allergies.\nLikely do a physical exam.\nDo food allergy testing . This could involve skin testing, blood testing, a food elimination diet, and/or an oral food challenge test. An oral food challenge test is the most accurate food allergy test.",
+            "cleaned_items": [
+                "Ask about your symptoms, family health history, and medical history, including other allergies.",
+                "Likely do a physical exam.",
+                "Do food allergy testing . This could involve skin testing, blood testing, a food elimination diet, and/or an oral food challenge test. An oral food challenge test is the most accurate food allergy test."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0020",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 325,
+                    "chars_after": 325,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0021",
+            "block_type": "heading",
+            "block_order": 21,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the treatments for food allergies?"
+            ],
+            "source_location": "html:h3[20]",
+            "original_text": "What are the treatments for food allergies?",
+            "cleaned_text": "What are the treatments for food allergies?",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0021",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 43,
+                    "chars_after": 43,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0022",
+            "block_type": "paragraph",
+            "block_order": 22,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the treatments for food allergies?"
+            ],
+            "source_location": "html:p[21]",
+            "original_text": "There is no cure for food allergies. The only way to prevent a reaction is to avoid eating the food that you are allergic to.",
+            "cleaned_text": "There is no cure for food allergies. The only way to prevent a reaction is to avoid eating the food that you are allergic to.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0022",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 125,
+                    "chars_after": 125,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0023",
+            "block_type": "paragraph",
+            "block_order": 23,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the treatments for food allergies?"
+            ],
+            "source_location": "html:p[22]",
+            "original_text": "There are medicines for people with food allergies. They include:",
+            "cleaned_text": "There are medicines for people with food allergies. They include:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0023",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 65,
+                    "chars_after": 65,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0024",
+            "block_type": "unordered_list",
+            "block_order": 24,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the treatments for food allergies?"
+            ],
+            "source_location": "html:ul[23]",
+            "original_text": "Medicines to reduce food allergy symptoms, including antihistamines and corticosteroids .\nMedicines to reduce allergic reactions, including severe reactions.\nEpinephrine, a medicine to treat anaphylaxis. Your provider may give you a prescription for an epinephrine auto-injector. It is a device used to inject epinephrine when someone is having symptoms of anaphylaxis. If you have been prescribed one, it's important to learn how to use it and to carry it with you at all times.",
+            "cleaned_text": "Medicines to reduce food allergy symptoms, including antihistamines and corticosteroids .\nMedicines to reduce allergic reactions, including severe reactions.\nEpinephrine, a medicine to treat anaphylaxis. Your provider may give you a prescription for an epinephrine auto-injector. It is a device used to inject epinephrine when someone is having symptoms of anaphylaxis. If you have been prescribed one, it's important to learn how to use it and to carry it with you at all times.",
+            "cleaned_items": [
+                "Medicines to reduce food allergy symptoms, including antihistamines and corticosteroids .",
+                "Medicines to reduce allergic reactions, including severe reactions.",
+                "Epinephrine, a medicine to treat anaphylaxis. Your provider may give you a prescription for an epinephrine auto-injector. It is a device used to inject epinephrine when someone is having symptoms of anaphylaxis. If you have been prescribed one, it's important to learn how to use it and to carry it with you at all times."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0024",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 479,
+                    "chars_after": 479,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_food_allergy_blk_0025",
+            "block_type": "paragraph",
+            "block_order": 25,
+            "heading_hierarchy": [
+                "Food Allergy",
+                "What are the treatments for food allergies?"
+            ],
+            "source_location": "html:p[24]",
+            "original_text": "If you have a food allergy, it's a good idea to have a medical alert bracelet that says what your allergy is.",
+            "cleaned_text": "If you have a food allergy, it's a good idea to have a medical alert bracelet that says what your allergy is.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_food_allergy_blk_0025",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 109,
+                    "chars_after": 109,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        }
+    ],
+    "operations": [
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0000",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 12,
+            "chars_after": 12,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0001",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 23,
+            "chars_after": 23,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0002",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 328,
+            "chars_after": 328,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0003",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 261,
+            "chars_after": 261,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0004",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 34,
+            "chars_after": 34,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0005",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 163,
+            "chars_after": 163,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0006",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 73,
+            "chars_after": 73,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0007",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 45,
+            "chars_after": 45,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0008",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 156,
+            "chars_after": 156,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0009",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 78,
+            "chars_after": 78,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0010",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 373,
+            "chars_after": 373,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0011",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 40,
+            "chars_after": 40,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0012",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 304,
+            "chars_after": 304,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0013",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 112,
+            "chars_after": 112,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0014",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 258,
+            "chars_after": 258,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0015",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 182,
+            "chars_after": 182,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0016",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 177,
+            "chars_after": 177,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0017",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 87,
+            "chars_after": 87,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0018",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 33,
+            "chars_after": 33,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0019",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 70,
+            "chars_after": 70,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0020",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 325,
+            "chars_after": 325,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0021",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 43,
+            "chars_after": 43,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0022",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 125,
+            "chars_after": 125,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0023",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 65,
+            "chars_after": 65,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0024",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 479,
+            "chars_after": 479,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_food_allergy_blk_0025",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 109,
+            "chars_after": 109,
+            "changed": false
+        }
+    ],
+    "preservation_result": {
+        "source_id": "medlineplus_food_allergy",
+        "passed": true,
+        "checks": [
+            [
+                "block_alignment",
+                true
+            ],
+            [
+                "numbers_ranges_decimals",
+                true
+            ],
+            [
+                "inequality_symbols",
+                true
+            ],
+            [
+                "measurement_units",
+                true
+            ],
+            [
+                "medical_negations",
+                true
+            ],
+            [
+                "tamil_unicode",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "lists_preserved",
+                true
+            ],
+            [
+                "tables_preserved",
+                true
+            ],
+            [
+                "references_and_footnotes",
+                true
+            ]
+        ],
+        "flags": [],
+        "missing_numbers_or_units": [],
+        "missing_negations": [],
+        "missing_warnings": [],
+        "tamil_script_preserved": true,
+        "block_count_matched": true
+    },
+    "requires_review": false,
+    "cleaning_warnings": [],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

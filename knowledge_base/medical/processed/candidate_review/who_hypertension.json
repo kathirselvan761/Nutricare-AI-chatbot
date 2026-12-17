@@ -1,0 +1,965 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "who_hypertension",
+    "organization_id": "who",
+    "document_title": "Hypertension",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+    "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+    "publication_date": "2025-09-25",
+    "last_updated_date": "2025-09-25",
+    "document_version": "official-web-edition",
+    "language": "en",
+    "medical_domains": [
+        "hypertension",
+        "cardiovascular_disease"
+    ],
+    "target_audience": "general_public_education",
+    "geographic_scope": "Global",
+    "license_status": "CREATIVE_COMMONS_VERIFIED",
+    "license_reference": "CC BY-NC-SA 3.0 IGO",
+    "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+    "usage_restrictions": [
+        "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+    ],
+    "refresh_requirements": null,
+    "raw_file_path": "raw/who_hypertension.html",
+    "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+    "extraction_timestamp": "2026-12-17T02:00:37.959832+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "document_format": "html",
+    "content_blocks": [
+        {
+            "block_id": "who_hypertension_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Hypertension"
+            ],
+            "source_location": "html:#content h1",
+            "original_text": "Hypertension",
+            "structural_metadata": {
+                "tag": "h1"
+            },
+            "heading_level": 1
+        },
+        {
+            "block_id": "who_hypertension_blk_0001",
+            "block_type": "note",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Hypertension"
+            ],
+            "source_location": "html:.sf-item-header-wrapper .timestamp",
+            "original_text": "25 September 2025",
+            "structural_metadata": {
+                "selector": ".sf-item-header-wrapper .timestamp",
+                "note_index": 0
+            },
+            "severity_hint": "provenance_note"
+        },
+        {
+            "block_id": "who_hypertension_blk_0002",
+            "block_type": "heading",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Key facts"
+            ],
+            "source_location": "html:h2[3]",
+            "original_text": "Key facts",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "who_hypertension_blk_0003",
+            "block_type": "unordered_list",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Key facts"
+            ],
+            "source_location": "html:ul[4]",
+            "original_text": "An estimated 1.4 billion adults aged 30–79\nyears worldwide had hypertension in 2024; this represents 33% of the population in this age range.\nTwo-thirds of adults aged 30–79 years who have hypertension live in low- and\nmiddle-income countries.\nAn estimated 600 million adults with hypertension (44%) are unaware that they have the condition.\nApproximately 630 million adults with hypertension (44%) are diagnosed and treated.\nApproximately 320 million adults with hypertension (23%) have it under control.\nHypertension is a major cause of premature death worldwide.\nOne of the global targets for noncommunicable diseases is to reduce the prevalence of uncontrolled hypertension by 25% between 2010 and 2025.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 7
+            },
+            "items": [
+                "An estimated 1.4 billion adults aged 30–79\nyears worldwide had hypertension in 2024; this represents 33% of the population in this age range.",
+                "Two-thirds of adults aged 30–79 years who have hypertension live in low- and\nmiddle-income countries.",
+                "An estimated 600 million adults with hypertension (44%) are unaware that they have the condition.",
+                "Approximately 630 million adults with hypertension (44%) are diagnosed and treated.",
+                "Approximately 320 million adults with hypertension (23%) have it under control.",
+                "Hypertension is a major cause of premature death worldwide.",
+                "One of the global targets for noncommunicable diseases is to reduce the prevalence of uncontrolled hypertension by 25% between 2010 and 2025."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "who_hypertension_blk_0004",
+            "block_type": "heading",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Overview"
+            ],
+            "source_location": "html:h2[6]",
+            "original_text": "Overview",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "who_hypertension_blk_0005",
+            "block_type": "paragraph",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Overview"
+            ],
+            "source_location": "html:p[7]",
+            "original_text": "Hypertension (high blood pressure) is when the pressure in your blood vessels is too high (140/90 mmHg or higher). It is common but can be serious if not treated.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Overview"
+            ],
+            "source_location": "html:p[8]",
+            "original_text": "People with high blood pressure may not feel symptoms. The only way to know is to get your blood pressure checked.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0007",
+            "block_type": "paragraph",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Overview"
+            ],
+            "source_location": "html:p[9]",
+            "original_text": "Things that increase the risk of having high blood pressure include:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0008",
+            "block_type": "unordered_list",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Overview"
+            ],
+            "source_location": "html:ul[10]",
+            "original_text": "older age\ngenetics\nbeing overweight or obese\nnot being physically active\nhigh-salt diet\ndrinking too much alcohol",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 6
+            },
+            "items": [
+                "older age",
+                "genetics",
+                "being overweight or obese",
+                "not being physically active",
+                "high-salt diet",
+                "drinking too much alcohol"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "who_hypertension_blk_0009",
+            "block_type": "paragraph",
+            "block_order": 9,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Overview"
+            ],
+            "source_location": "html:p[11]",
+            "original_text": "Lifestyle changes like eating a healthier diet, quitting tobacco and being more active can help lower blood pressure. Some people may still need to take medicines.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0010",
+            "block_type": "paragraph",
+            "block_order": 10,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Overview"
+            ],
+            "source_location": "html:p[12]",
+            "original_text": "Blood pressure is written as two numbers. The first (systolic) number represents the pressure in blood vessels when the heart contracts or beats. The second (diastolic) number represents the pressure in the vessels when the heart rests between beats. Hypertension is diagnosed if, when it is measured on two different days, the systolic blood pressure readings on both days is ≥140 mmHg and/or the diastolic blood pressure readings on both days is ≥90 mmHg.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0011",
+            "block_type": "heading",
+            "block_order": 11,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Risk factors"
+            ],
+            "source_location": "html:h2[13]",
+            "original_text": "Risk factors",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "who_hypertension_blk_0012",
+            "block_type": "paragraph",
+            "block_order": 12,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Risk factors"
+            ],
+            "source_location": "html:p[14]",
+            "original_text": "Modifiable risk factors include unhealthy diets (excessive salt consumption, a diet high in saturated fat and trans fats, low intake of fruits and vegetables), physical inactivity, consumption of tobacco and alcohol, and being overweight or obese. In addition, there are environmental risk factors for hypertension and associated diseases, where air pollution is the most significant. Non-modifiable risk factors include a family history of hypertension, age over 65 years and co-existing diseases such as diabetes or kidney disease.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0013",
+            "block_type": "heading",
+            "block_order": 13,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Symptoms"
+            ],
+            "source_location": "html:h2[15]",
+            "original_text": "Symptoms",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "who_hypertension_blk_0014",
+            "block_type": "paragraph",
+            "block_order": 14,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Symptoms"
+            ],
+            "source_location": "html:p[16]",
+            "original_text": "Most people with hypertension don’t feel any symptoms. Very high blood pressures can cause headaches, blurred vision, chest pain and other symptoms.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0015",
+            "block_type": "paragraph",
+            "block_order": 15,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Symptoms"
+            ],
+            "source_location": "html:p[17]",
+            "original_text": "Checking your blood pressure is the best way to know if you have high blood pressure. If hypertension isn’t treated, it can cause other health conditions like kidney disease, heart disease and stroke.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0016",
+            "block_type": "paragraph",
+            "block_order": 16,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Symptoms"
+            ],
+            "source_location": "html:p[18]",
+            "original_text": "People with very high blood pressure (usually 180/120 or higher) can experience symptoms including:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0017",
+            "block_type": "unordered_list",
+            "block_order": 17,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Symptoms"
+            ],
+            "source_location": "html:ul[19]",
+            "original_text": "severe headaches\nchest pain\ndizziness\ndifficulty breathing\nnausea\nvomiting\nblurred vision or other vision changes\nanxiety\nconfusion\nbuzzing in the ears\nnosebleeds\nabnormal heart rhythm",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 12
+            },
+            "items": [
+                "severe headaches",
+                "chest pain",
+                "dizziness",
+                "difficulty breathing",
+                "nausea",
+                "vomiting",
+                "blurred vision or other vision changes",
+                "anxiety",
+                "confusion",
+                "buzzing in the ears",
+                "nosebleeds",
+                "abnormal heart rhythm"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "who_hypertension_blk_0018",
+            "block_type": "paragraph",
+            "block_order": 18,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Symptoms"
+            ],
+            "source_location": "html:p[20]",
+            "original_text": "If you are experiencing any of these symptoms and a high blood pressure, seek care immediately.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0019",
+            "block_type": "paragraph",
+            "block_order": 19,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Symptoms"
+            ],
+            "source_location": "html:p[21]",
+            "original_text": "The only way to detect hypertension is to have a health professional measure blood pressure. Having blood pressure measured is quick and painless. Although individuals can measure their own blood pressure using automated devices, an evaluation by a health professional is important for assessment of risk and associated conditions.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0020",
+            "block_type": "heading",
+            "block_order": 20,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Treatment"
+            ],
+            "source_location": "html:h2[22]",
+            "original_text": "Treatment",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "who_hypertension_blk_0021",
+            "block_type": "paragraph",
+            "block_order": 21,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Treatment"
+            ],
+            "source_location": "html:p[23]",
+            "original_text": "Lifestyle changes can help lower high blood pressure. These include:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0022",
+            "block_type": "unordered_list",
+            "block_order": 22,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Treatment"
+            ],
+            "source_location": "html:ul[24]",
+            "original_text": "eating a healthy, low-salt diet\nlosing weight\nbeing physically active\nquitting tobacco.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 4
+            },
+            "items": [
+                "eating a healthy, low-salt diet",
+                "losing weight",
+                "being physically active",
+                "quitting tobacco."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "who_hypertension_blk_0023",
+            "block_type": "paragraph",
+            "block_order": 23,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Treatment"
+            ],
+            "source_location": "html:p[25]",
+            "original_text": "If you have high blood pressure, your doctor may recommend one or more medicines. Your recommended blood pressure goal may depend on what other health conditions you have.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0024",
+            "block_type": "paragraph",
+            "block_order": 24,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Treatment"
+            ],
+            "source_location": "html:p[26]",
+            "original_text": "Blood pressure goal is less than 130/80 if you have:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0025",
+            "block_type": "unordered_list",
+            "block_order": 25,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Treatment"
+            ],
+            "source_location": "html:ul[27]",
+            "original_text": "cardiovascular disease (heart disease or stroke)\ndiabetes (high blood sugar)\nchronic kidney disease\nhigh risk for cardiovascular disease.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 4
+            },
+            "items": [
+                "cardiovascular disease (heart disease or stroke)",
+                "diabetes (high blood sugar)",
+                "chronic kidney disease",
+                "high risk for cardiovascular disease."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "who_hypertension_blk_0026",
+            "block_type": "paragraph",
+            "block_order": 26,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Treatment"
+            ],
+            "source_location": "html:p[28]",
+            "original_text": "For most people, the goal is to have a blood pressure less than 140/90.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0027",
+            "block_type": "paragraph",
+            "block_order": 27,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Treatment"
+            ],
+            "source_location": "html:p[29]",
+            "original_text": "There are several common blood pressure medicines:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0028",
+            "block_type": "unordered_list",
+            "block_order": 28,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Treatment"
+            ],
+            "source_location": "html:ul[30]",
+            "original_text": "ACE inhibitors including enalapril and lisinopril relax blood vessels and prevent kidney damage.\nAngiotensin-2 receptor blockers (ARBs) including losartan and telmisartan relax blood vessels and prevent kidney damage.\nCalcium channel blockers including amlodipine and felodipine relax blood vessels.\nDiuretics including hydrochlorothiazide and chlorthalidone eliminate extra water from the body, lowering blood pressure.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 4
+            },
+            "items": [
+                "ACE inhibitors including enalapril and lisinopril relax blood vessels and prevent kidney damage.",
+                "Angiotensin-2 receptor blockers (ARBs) including losartan and telmisartan relax blood vessels and prevent kidney damage.",
+                "Calcium channel blockers including amlodipine and felodipine relax blood vessels.",
+                "Diuretics including hydrochlorothiazide and chlorthalidone eliminate extra water from the body, lowering blood pressure."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "who_hypertension_blk_0029",
+            "block_type": "heading",
+            "block_order": 29,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Prevention"
+            ],
+            "source_location": "html:h2[31]",
+            "original_text": "Prevention",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "who_hypertension_blk_0030",
+            "block_type": "paragraph",
+            "block_order": 30,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Prevention"
+            ],
+            "source_location": "html:p[32]",
+            "original_text": "Lifestyle changes can help lower high blood pressure and can help anyone with hypertension. Many who make these changes will still need to take medicine.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0031",
+            "block_type": "paragraph",
+            "block_order": 31,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Prevention"
+            ],
+            "source_location": "html:p[33]",
+            "original_text": "These lifestyle changes can help prevent and lower high blood pressure.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0032",
+            "block_type": "paragraph",
+            "block_order": 32,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Prevention"
+            ],
+            "source_location": "html:p[34]",
+            "original_text": "Do:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0033",
+            "block_type": "unordered_list",
+            "block_order": 33,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Prevention"
+            ],
+            "source_location": "html:ul[35]",
+            "original_text": "Eat more vegetables and fruits.\nSit less.\nBe more physically active, which can include walking, running, swimming, dancing or activities that build strength, like lifting weights.\nGet at least 150 minutes per week of moderate-intensity aerobic activity or 75 minutes per week of vigorous aerobic activity.\nDo strength building exercises 2 or more days each week.\nLose weight if you’re overweight or obese.\nTake medicines as prescribed by your health care professional.\nKeep appointments with your health care professional.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 8
+            },
+            "items": [
+                "Eat more vegetables and fruits.",
+                "Sit less.",
+                "Be more physically active, which can include walking, running, swimming, dancing or activities that build strength, like lifting weights.",
+                "Get at least 150 minutes per week of moderate-intensity aerobic activity or 75 minutes per week of vigorous aerobic activity.",
+                "Do strength building exercises 2 or more days each week.",
+                "Lose weight if you’re overweight or obese.",
+                "Take medicines as prescribed by your health care professional.",
+                "Keep appointments with your health care professional."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "who_hypertension_blk_0034",
+            "block_type": "paragraph",
+            "block_order": 34,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Prevention"
+            ],
+            "source_location": "html:p[36]",
+            "original_text": "Don’t:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0035",
+            "block_type": "unordered_list",
+            "block_order": 35,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Prevention"
+            ],
+            "source_location": "html:ul[37]",
+            "original_text": "eat too much salty food (try to stay under 2 grams per day)\neat foods high in saturated or trans fats\nsmoke or use tobacco\ndrink too much alcohol (1 drink daily max for women, 2 for men)\nmiss or share medication.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 5
+            },
+            "items": [
+                "eat too much salty food (try to stay under 2 grams per day)",
+                "eat foods high in saturated or trans fats",
+                "smoke or use tobacco",
+                "drink too much alcohol (1 drink daily max for women, 2 for men)",
+                "miss or share medication."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "who_hypertension_blk_0036",
+            "block_type": "paragraph",
+            "block_order": 36,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Prevention"
+            ],
+            "source_location": "html:p[38]",
+            "original_text": "Reducing hypertension prevents heart attack, stroke and kidney damage, as well as other health problems.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0037",
+            "block_type": "paragraph",
+            "block_order": 37,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Prevention"
+            ],
+            "source_location": "html:p[39]",
+            "original_text": "Reduce the risks of hypertension by:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0038",
+            "block_type": "unordered_list",
+            "block_order": 38,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Prevention"
+            ],
+            "source_location": "html:ul[40]",
+            "original_text": "reducing and managing stress\nregularly checking blood pressure\ntreating high blood pressure\nmanaging other medical conditions\nreducing exposure to polluted air.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 5
+            },
+            "items": [
+                "reducing and managing stress",
+                "regularly checking blood pressure",
+                "treating high blood pressure",
+                "managing other medical conditions",
+                "reducing exposure to polluted air."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "who_hypertension_blk_0039",
+            "block_type": "heading",
+            "block_order": 39,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Complications of uncontrolled hypertension"
+            ],
+            "source_location": "html:h2[41]",
+            "original_text": "Complications of uncontrolled hypertension",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "who_hypertension_blk_0040",
+            "block_type": "paragraph",
+            "block_order": 40,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Complications of uncontrolled hypertension"
+            ],
+            "source_location": "html:p[42]",
+            "original_text": "Among other complications, hypertension can cause serious damage to the heart. Excessive pressure can harden arteries, decreasing the flow of blood and oxygen to the heart. This elevated pressure and reduced blood flow can cause:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0041",
+            "block_type": "unordered_list",
+            "block_order": 41,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Complications of uncontrolled hypertension"
+            ],
+            "source_location": "html:ul[43]",
+            "original_text": "chest pain, also called angina;\nheart attack, which occurs when the blood supply to the heart is blocked and heart muscle cells die from lack of oxygen. The longer the blood flow is blocked, the greater the damage to the heart;\nheart failure, which occurs when the heart cannot pump enough blood and oxygen to other vital body organs; and\nirregular heart beat which can lead to a sudden death.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 4
+            },
+            "items": [
+                "chest pain, also called angina;",
+                "heart attack, which occurs when the blood supply to the heart is blocked and heart muscle cells die from lack of oxygen. The longer the blood flow is blocked, the greater the damage to the heart;",
+                "heart failure, which occurs when the heart cannot pump enough blood and oxygen to other vital body organs; and",
+                "irregular heart beat which can lead to a sudden death."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "who_hypertension_blk_0042",
+            "block_type": "paragraph",
+            "block_order": 42,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Complications of uncontrolled hypertension"
+            ],
+            "source_location": "html:p[44]",
+            "original_text": "Hypertension can also burst or block arteries that supply blood and oxygen to the brain, causing a stroke.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0043",
+            "block_type": "paragraph",
+            "block_order": 43,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Complications of uncontrolled hypertension"
+            ],
+            "source_location": "html:p[45]",
+            "original_text": "In addition, hypertension can cause kidney damage, leading to kidney failure.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0044",
+            "block_type": "heading",
+            "block_order": 44,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Prevalence of hypertension"
+            ],
+            "source_location": "html:h2[46]",
+            "original_text": "Prevalence of hypertension",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "who_hypertension_blk_0045",
+            "block_type": "paragraph",
+            "block_order": 45,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Prevalence of hypertension"
+            ],
+            "source_location": "html:p[47]",
+            "original_text": "The prevalence of hypertension varies across regions and country income groups. The WHO Eastern Mediterranean Region has the highest prevalence of hypertension (38%) while the WHO Western Pacific Region has the lowest prevalence of hypertension (29%).",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0046",
+            "block_type": "paragraph",
+            "block_order": 46,
+            "heading_hierarchy": [
+                "Hypertension",
+                "Prevalence of hypertension"
+            ],
+            "source_location": "html:p[48]",
+            "original_text": "The number of adults with hypertension increased from 650 million in 1990 to 1.4 billion in 2024, with the increase seen largely in low- and middle-income countries. This increase is due mainly to a rise in the number of older adults in those countries.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0047",
+            "block_type": "heading",
+            "block_order": 47,
+            "heading_hierarchy": [
+                "Hypertension",
+                "WHO response"
+            ],
+            "source_location": "html:h2[49]",
+            "original_text": "WHO response",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "who_hypertension_blk_0048",
+            "block_type": "paragraph",
+            "block_order": 48,
+            "heading_hierarchy": [
+                "Hypertension",
+                "WHO response"
+            ],
+            "source_location": "html:p[50]",
+            "original_text": "The World Health Organization (WHO) supports countries to reduce hypertension as a public health problem.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0049",
+            "block_type": "paragraph",
+            "block_order": 49,
+            "heading_hierarchy": [
+                "Hypertension",
+                "WHO response"
+            ],
+            "source_location": "html:p[51]",
+            "original_text": "In 2021, WHO released a new guideline for on the pharmacological treatment of hypertension in adults. The publication provides evidence-based recommendations for the initiation of treatment of hypertension, and recommended intervals for follow-up. The document also includes target blood pressure to be achieved for control, and information on who, in the health-care system, can initiate treatment.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0050",
+            "block_type": "paragraph",
+            "block_order": 50,
+            "heading_hierarchy": [
+                "Hypertension",
+                "WHO response"
+            ],
+            "source_location": "html:p[52]",
+            "original_text": "To support governments in strengthening the prevention and control of cardiovascular disease, WHO and the United States Centers for Disease Control and Prevention (U.S. CDC) launched the Global Hearts Initiative in September 2016, which includes the HEARTS technical package. The six modules of the HEARTS technical package (Healthy-lifestyle counselling, Evidence-based treatment protocols, Access to essential medicines and technology, Risk-based management, Team-based care, and Systems for monitoring) provide a strategic approach to improve cardiovascular health in countries across the world.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "who_hypertension_blk_0051",
+            "block_type": "paragraph",
+            "block_order": 51,
+            "heading_hierarchy": [
+                "Hypertension",
+                "WHO response"
+            ],
+            "source_location": "html:p[53]",
+            "original_text": "In September 2017, WHO began a partnership with Resolve to Save Lives, an initiative of Vital Strategies, to support national governments to implement the Global Hearts Initiative. Other partners contributing to the Global Hearts Initiative are the CDC Foundation, the Global Health Advocacy Incubator, the Johns Hopkins Bloomberg School of Public Health, the Pan American Health Organization (PAHO) and the U.S. CDC. Since implementation of the programme in 2017, in more than 40 low- and middle-income countries, 13.5 million people have been put on protocol-based hypertension treatment through person-centred models of care. These programmes demonstrate the feasibility and effectiveness of standardized hypertension control programmes.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        }
+    ],
+    "statistics": {
+        "raw_file_size_bytes": 219253,
+        "extracted_char_count": 9013,
+        "extracted_word_count": 1361,
+        "heading_count": 10,
+        "paragraph_count": 31,
+        "list_count": 10,
+        "table_count": 0,
+        "warning_count": 1,
+        "reference_count": 0,
+        "footnote_count": 0,
+        "content_block_count": 52,
+        "page_count": null,
+        "extraction_duration_seconds": 0.484,
+        "extraction_warning_count": 0
+    },
+    "extraction_quality_status": "PASS",
+    "extraction_warnings": [],
+    "limitations": [
+        "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded.",
+        "Pending qualified human clinical review; not approved for RAG ingestion or patient use."
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

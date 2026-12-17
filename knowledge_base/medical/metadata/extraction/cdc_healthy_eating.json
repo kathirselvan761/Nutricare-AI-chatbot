@@ -1,0 +1,96 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "cdc_healthy_eating",
+    "organization_id": "cdc",
+    "raw_file_path": "raw/cdc_healthy_eating.html",
+    "raw_file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+    "candidate_review_output_path": "processed/candidate_review/cdc_healthy_eating.json",
+    "extracted_content_blocks_sha256": "086510c5b95abe73138d0103a0db3aedfea19ad0cde806b73e2d02ca6ef312f0",
+    "extraction_timestamp": "2026-12-17T02:00:41.231399+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "quality_result": {
+        "source_id": "cdc_healthy_eating",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "extraction_permission_verified",
+                true
+            ],
+            [
+                "clinical_safety_preserved",
+                true
+            ],
+            [
+                "attribution_preserved",
+                true
+            ],
+            [
+                "usage_restrictions_preserved",
+                true
+            ],
+            [
+                "format_and_mime_valid",
+                true
+            ],
+            [
+                "language_supported",
+                true
+            ],
+            [
+                "sha256_integrity_matches",
+                true
+            ],
+            [
+                "title_present",
+                true
+            ],
+            [
+                "body_content_nonempty",
+                true
+            ],
+            [
+                "content_block_structure_valid",
+                true
+            ],
+            [
+                "resource_limits_respected",
+                true
+            ],
+            [
+                "no_excessive_boilerplate",
+                true
+            ],
+            [
+                "source_warnings_preserved",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "statistics": {
+            "raw_file_size_bytes": 53138,
+            "extracted_char_count": 3039,
+            "extracted_word_count": 486,
+            "heading_count": 9,
+            "paragraph_count": 14,
+            "list_count": 2,
+            "table_count": 0,
+            "warning_count": 2,
+            "reference_count": 0,
+            "footnote_count": 0,
+            "content_block_count": 27,
+            "page_count": null,
+            "extraction_duration_seconds": 0.468,
+            "extraction_warning_count": 0
+        },
+        "is_technically_valid": true,
+        "requires_technical_review": false,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

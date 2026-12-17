@@ -1,0 +1,155 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_medicines",
+    "provenance": {
+        "source_id": "medlineplus_medicines",
+        "organization_id": "medlineplus",
+        "document_title": "Medicines",
+        "source_url": "https://medlineplus.gov/medicines.html",
+        "official_document_url": "https://medlineplus.gov/medicines.html",
+        "document_version": "official-web-edition",
+        "publication_date": "1999-05-21",
+        "last_updated_date": "2025-09-30",
+        "language": "en",
+        "medical_domains": [
+            "general_medication_education"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United States",
+        "raw_file_sha256": "9170403964473d6cc70648ca57940c4af8cb12281c44f13ff69b140e78c9a73a",
+        "extracted_document_sha256": "8eb58792c568979225690bb9f1c31479801367567d3b23cd67275c7aa558e92d"
+    },
+    "permissions": {
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+        "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+        "usage_restrictions": [
+            "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+        ],
+        "refresh_requirements": null,
+        "freshness_status": "FRESH",
+        "cleaning_permitted": true,
+        "chunking_permitted": true,
+        "candidate_review_storage_permitted": true,
+        "rag_processing_permitted": true,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false,
+        "clinical_use_allowed": false
+    },
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "chunking_version": "nutricare-section-chunker/1.0.0",
+    "token_estimator_version": "nutricare-offline-token-estimator/1.0.0",
+    "exact_embedding_tokenizer_verified": false,
+    "cleaned_candidate_review_path": "processed/cleaned_candidate_review/medlineplus_medicines.json",
+    "chunks_candidate_review_path": "chunks/candidate_review/medlineplus_medicines.json",
+    "section_count": 1,
+    "chunk_count": 2,
+    "quality_result": {
+        "source_id": "medlineplus_medicines",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "nonempty_chunks_generated",
+                true
+            ],
+            [
+                "unique_deterministic_chunk_ids",
+                true
+            ],
+            [
+                "chunk_sha256_integrity",
+                true
+            ],
+            [
+                "source_provenance_consistent",
+                true
+            ],
+            [
+                "original_block_references_valid",
+                true
+            ],
+            [
+                "source_content_coverage_complete",
+                true
+            ],
+            [
+                "numerical_values_preserved",
+                true
+            ],
+            [
+                "medical_negations_preserved",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "tables_and_lists_preserved",
+                true
+            ],
+            [
+                "overlap_constraints_valid",
+                true
+            ],
+            [
+                "license_and_attribution_inherited",
+                true
+            ],
+            [
+                "clinical_and_ingestion_safety",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "total_chunks": 2,
+        "unique_chunks": 2,
+        "duplicate_chunks": 0,
+        "oversized_chunks": 0,
+        "original_block_count": 4,
+        "covered_block_count": 4,
+        "excluded_block_ids": [],
+        "source_coverage_ratio": 1.0,
+        "is_technically_valid": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "chunk_index_map": [
+        {
+            "chunk_id": "medlineplus_medicines_chk_0000_519820b5",
+            "chunk_index": 0,
+            "section_id": "medlineplus_medicines_sec_0000_39c2d7ca",
+            "heading_path": [
+                "Medicines"
+            ],
+            "original_block_ids": [
+                "medlineplus_medicines_blk_0000",
+                "medlineplus_medicines_blk_0001",
+                "medlineplus_medicines_blk_0002"
+            ],
+            "estimated_token_count": 136,
+            "chunk_sha256": "5846e86aed6e08843f1635424f2a574bc470c75b0f1800f2b5a56b339b0c6052",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_medicines_chk_0001_5ef96e3a",
+            "chunk_index": 1,
+            "section_id": "medlineplus_medicines_sec_0000_39c2d7ca",
+            "heading_path": [
+                "Medicines"
+            ],
+            "original_block_ids": [
+                "medlineplus_medicines_blk_0003"
+            ],
+            "estimated_token_count": 142,
+            "chunk_sha256": "13b4a3bbd8f132224894b95ca91f496e15997f2d26ca0df661b3a644f08cd3ab",
+            "quality_status": "PASS"
+        }
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

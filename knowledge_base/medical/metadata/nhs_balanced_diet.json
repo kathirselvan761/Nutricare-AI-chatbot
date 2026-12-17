@@ -1,0 +1,84 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "nhs_balanced_diet",
+    "discovery": {
+        "source_id": "nhs_balanced_diet",
+        "organization_id": "nhs",
+        "document_title": "Eating a balanced diet",
+        "document_type": "html",
+        "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+        "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+        "publication_date": "2022-02-23",
+        "last_updated_date": "2026-11-03",
+        "document_version": "official-web-edition",
+        "language": "en",
+        "medical_domains": [
+            "general_nutrition",
+            "hydration"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United Kingdom",
+        "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+        "license_status": "OPEN_ACCESS_VERIFIED",
+        "usage_permission_status": "VERIFIED_ALLOWED",
+        "discovery_date": "2026-12-17",
+        "relevance_notes": "NHS balanced diet and daily hydration guidance.",
+        "known_limitations": [
+            "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+        ]
+    },
+    "license_evidence": {
+        "source_id": "nhs_balanced_diet",
+        "license_status": "OPEN_ACCESS_VERIFIED",
+        "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+        "license_evidence_url": "https://www.nhs.uk/our-policies/terms-and-conditions/",
+        "verified_date": "2026-12-17",
+        "attribution_text": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+        "commercial_use_allowed": true,
+        "redistribution_allowed": true,
+        "restrictions": [
+            "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+        ],
+        "notes": "Verified directly against https://www.nhs.uk/our-policies/terms-and-conditions/."
+    },
+    "usage_permission": {
+        "source_id": "nhs_balanced_diet",
+        "public_reading_permitted": true,
+        "local_download_permitted": true,
+        "local_storage_permitted": true,
+        "text_extraction_permitted": true,
+        "indexing_embedding_permitted": true,
+        "rag_processing_permitted": true,
+        "quotation_permitted": true,
+        "redistribution_permitted": true,
+        "commercial_use_permitted": true,
+        "download_permission_status": "VERIFIED_ALLOWED",
+        "rag_permission_status": "VERIFIED_ALLOWED",
+        "attribution_required": true,
+        "attribution_text": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+        "missing_permissions": [],
+        "restrictions": [
+            "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+        ]
+    },
+    "download_result": {
+        "source_id": "nhs_balanced_diet",
+        "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+        "final_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+        "status": "DOWNLOADED",
+        "http_status": 200,
+        "content_type": "text/html",
+        "resolved_ip": "104.82.235.226",
+        "local_file_path": "raw/nhs_balanced_diet.html",
+        "file_size_bytes": 35683,
+        "decompressed_size_bytes": 35683,
+        "file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+        "redirect_count": 0,
+        "downloaded_at_utc": "2026-12-17T01:01:20.969719+00:00",
+        "error_reason": null
+    },
+    "verified_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

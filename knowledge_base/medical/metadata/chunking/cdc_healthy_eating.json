@@ -1,0 +1,280 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "cdc_healthy_eating",
+    "provenance": {
+        "source_id": "cdc_healthy_eating",
+        "organization_id": "cdc",
+        "document_title": "Tips for Healthy Eating for a Healthy Weight",
+        "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+        "official_document_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+        "document_version": "official-web-edition",
+        "publication_date": "2024-05-15",
+        "last_updated_date": "2026-04-29",
+        "language": "en",
+        "medical_domains": [
+            "general_nutrition",
+            "obesity"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United States",
+        "raw_file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+        "extracted_document_sha256": "3ebcfc87c554820971e406c84332013ff1dc983aca1f01eb366451b009354921"
+    },
+    "permissions": {
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "license_reference": "CDC Public Domain Agency Materials",
+        "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+        "usage_restrictions": [
+            "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+        ],
+        "refresh_requirements": null,
+        "freshness_status": "FRESH",
+        "cleaning_permitted": true,
+        "chunking_permitted": true,
+        "candidate_review_storage_permitted": true,
+        "rag_processing_permitted": true,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false,
+        "clinical_use_allowed": false
+    },
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "chunking_version": "nutricare-section-chunker/1.0.0",
+    "token_estimator_version": "nutricare-offline-token-estimator/1.0.0",
+    "exact_embedding_tokenizer_verified": false,
+    "cleaned_candidate_review_path": "processed/cleaned_candidate_review/cdc_healthy_eating.json",
+    "chunks_candidate_review_path": "chunks/candidate_review/cdc_healthy_eating.json",
+    "section_count": 8,
+    "chunk_count": 9,
+    "quality_result": {
+        "source_id": "cdc_healthy_eating",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "nonempty_chunks_generated",
+                true
+            ],
+            [
+                "unique_deterministic_chunk_ids",
+                true
+            ],
+            [
+                "chunk_sha256_integrity",
+                true
+            ],
+            [
+                "source_provenance_consistent",
+                true
+            ],
+            [
+                "original_block_references_valid",
+                true
+            ],
+            [
+                "source_content_coverage_complete",
+                true
+            ],
+            [
+                "numerical_values_preserved",
+                true
+            ],
+            [
+                "medical_negations_preserved",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "tables_and_lists_preserved",
+                true
+            ],
+            [
+                "overlap_constraints_valid",
+                true
+            ],
+            [
+                "license_and_attribution_inherited",
+                true
+            ],
+            [
+                "clinical_and_ingestion_safety",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "total_chunks": 9,
+        "unique_chunks": 9,
+        "duplicate_chunks": 0,
+        "oversized_chunks": 0,
+        "original_block_count": 27,
+        "covered_block_count": 27,
+        "excluded_block_ids": [],
+        "source_coverage_ratio": 1.0,
+        "is_technically_valid": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "chunk_index_map": [
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0000_9f1813b3",
+            "chunk_index": 0,
+            "section_id": "cdc_healthy_eating_sec_0000_c22ea483",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Key points"
+            ],
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0000",
+                "cdc_healthy_eating_blk_0001",
+                "cdc_healthy_eating_blk_0002"
+            ],
+            "estimated_token_count": 57,
+            "chunk_sha256": "10eb42836199a2f2cd8f5f5d9eeb355fe2822114f2ef104b682dd5b8075bdc4b",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0001_d7c37288",
+            "chunk_index": 1,
+            "section_id": "cdc_healthy_eating_sec_0001_718bf12e",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Why it's important"
+            ],
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0003",
+                "cdc_healthy_eating_blk_0004"
+            ],
+            "estimated_token_count": 81,
+            "chunk_sha256": "f9366d4dcbb2d43b745be51a25c58d3bf1e8a5a68087223fdeee2139b55b2bb9",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0002_c1eae3b5",
+            "chunk_index": 2,
+            "section_id": "cdc_healthy_eating_sec_0001_718bf12e",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Why it's important"
+            ],
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0005",
+                "cdc_healthy_eating_blk_0006",
+                "cdc_healthy_eating_blk_0007"
+            ],
+            "estimated_token_count": 218,
+            "chunk_sha256": "cac216fc44d923798a0824aedd14ea3afe53325b111c04fdaf682a2178425dd1",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0003_ce01d3ae",
+            "chunk_index": 3,
+            "section_id": "cdc_healthy_eating_sec_0002_4f6594b2",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Vegetables"
+            ],
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0008",
+                "cdc_healthy_eating_blk_0009",
+                "cdc_healthy_eating_blk_0010"
+            ],
+            "estimated_token_count": 131,
+            "chunk_sha256": "f73ab6e8b8c188e66b58470a394dfff4a3e7a0286fb9dc972987742b20f0b8d8",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0004_edd5c1a4",
+            "chunk_index": 4,
+            "section_id": "cdc_healthy_eating_sec_0003_ed8e8653",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Fruits"
+            ],
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0011",
+                "cdc_healthy_eating_blk_0012"
+            ],
+            "estimated_token_count": 95,
+            "chunk_sha256": "7cb3530a4131712db1e9e78ddb90675e918bb6d5ea9ad185296dd47529cfd3cc",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0005_0d8a5352",
+            "chunk_index": 5,
+            "section_id": "cdc_healthy_eating_sec_0004_ec858a47",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Protein foods"
+            ],
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0013",
+                "cdc_healthy_eating_blk_0014"
+            ],
+            "estimated_token_count": 89,
+            "chunk_sha256": "dc063391230439aef7d9e04b6b9d8a04cec4d124f04fefb347f845448b5d4420",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0006_fa55d281",
+            "chunk_index": 6,
+            "section_id": "cdc_healthy_eating_sec_0005_472a42ca",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Dairy with no added sugars"
+            ],
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0015",
+                "cdc_healthy_eating_blk_0016"
+            ],
+            "estimated_token_count": 109,
+            "chunk_sha256": "4f431065d2cdee27849b470c0360f2c5a4b14a835ececb940446131119bc811c",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0007_7b8ba8b9",
+            "chunk_index": 7,
+            "section_id": "cdc_healthy_eating_sec_0006_6f08601c",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0017",
+                "cdc_healthy_eating_blk_0018",
+                "cdc_healthy_eating_blk_0019",
+                "cdc_healthy_eating_blk_0020",
+                "cdc_healthy_eating_blk_0021",
+                "cdc_healthy_eating_blk_0022",
+                "cdc_healthy_eating_blk_0023"
+            ],
+            "estimated_token_count": 40,
+            "chunk_sha256": "4f819f9e9df0c09dfe3be187596ddc229b65b322cefdfd56524ca55992cbbee6",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0008_4a1088cb",
+            "chunk_index": 8,
+            "section_id": "cdc_healthy_eating_sec_0007_ae15e807",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources",
+                "Food Assistance and Food Systems Resources"
+            ],
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0024",
+                "cdc_healthy_eating_blk_0025",
+                "cdc_healthy_eating_blk_0026"
+            ],
+            "estimated_token_count": 99,
+            "chunk_sha256": "379009cebd64eaa9953634aafef98833642ed7968c14b1795041dd3f8bd97d14",
+            "quality_status": "PASS"
+        }
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

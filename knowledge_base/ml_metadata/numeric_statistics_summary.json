@@ -1,0 +1,53 @@
+{
+    "project": "NutriCare AI",
+    "step": 48,
+    "generated_at": "2026-12-15T05:14:41.099960+00:00",
+    "total_models": 3,
+    "models_passed": 3,
+    "models_requiring_review": 0,
+    "models_failed": 0,
+    "expected_numeric_features": 38,
+    "total_numeric_features": 38,
+    "total_median_matches": 38,
+    "total_median_mismatches": 0,
+    "total_median_unavailable": 0,
+    "model_results": {
+        "food_recommendation": {
+            "status": "SUCCESS",
+            "training_rows": 209403,
+            "numeric_feature_count": 17,
+            "median_matches": 17,
+            "median_mismatches": 0,
+            "median_unavailable": 0,
+            "report": "food_numeric_statistics.json"
+        },
+        "dietary_compliance": {
+            "status": "SUCCESS",
+            "training_rows": 141780,
+            "numeric_feature_count": 8,
+            "median_matches": 8,
+            "median_mismatches": 0,
+            "median_unavailable": 0,
+            "report": "compliance_numeric_statistics.json"
+        },
+        "health_trend": {
+            "status": "SUCCESS",
+            "training_rows": 10543,
+            "numeric_feature_count": 13,
+            "median_matches": 13,
+            "median_mismatches": 0,
+            "median_unavailable": 0,
+            "report": "health_numeric_statistics.json"
+        }
+    },
+    "numeric_statistics_status": "SUCCESS",
+    "feature_units_verified": false,
+    "acceptable_ranges_verified": false,
+    "exact_training_provenance_verified": false,
+    "historical_formulas_verified": false,
+    "validation_dataset_used": false,
+    "test_dataset_used": false,
+    "model_retraining": false,
+    "model_files_modified": false,
+    "clinical_use_allowed": false
+}

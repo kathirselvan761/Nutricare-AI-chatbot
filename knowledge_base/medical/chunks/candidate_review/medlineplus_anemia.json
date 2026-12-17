@@ -1,0 +1,142 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_anemia",
+    "chunk_count": 2,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "medlineplus_anemia_chk_0000_96112a61",
+            "source_id": "medlineplus_anemia",
+            "organization_id": "medlineplus",
+            "document_title": "Anemia",
+            "source_url": "https://medlineplus.gov/anemia.html",
+            "official_document_url": "https://medlineplus.gov/anemia.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1999-09-02",
+            "last_updated_date": "2025-06-03",
+            "language": "en",
+            "medical_domains": [
+                "anemia"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_anemia_sec_0000_3e8ae9a3",
+            "heading_path": [
+                "Anemia"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "medlineplus_anemia_blk_0000",
+                "medlineplus_anemia_blk_0001",
+                "medlineplus_anemia_blk_0002",
+                "medlineplus_anemia_blk_0003",
+                "medlineplus_anemia_blk_0004",
+                "medlineplus_anemia_blk_0005",
+                "medlineplus_anemia_blk_0006"
+            ],
+            "original_source_locations": [
+                "html:#mplus-content article .page-info h1",
+                "html:#mplus-content article .page-info .alsocalled",
+                "html:p[1]",
+                "html:p[2]",
+                "html:p[3]",
+                "html:ul[4]",
+                "html:p[5]"
+            ],
+            "chunk_text": "[Anemia]\nAlso called: Iron poor blood\n\nIf you have anemia, your blood does not carry enough oxygen to the rest of your body. The most common cause of anemia is not having enough iron . Your body needs iron to make hemoglobin. Hemoglobin is an iron-rich protein that gives the red color to blood. It carries oxygen from the lungs to the rest of the body.\n\nAnemia has three main causes: blood loss, lack of red blood cell production, and high rates of red blood cell destruction.\n\nConditions that may lead to anemia include:\n- Heavy periods\n- Pregnancy\n- Ulcers\n- Colon polyps or colon cancer\n- Inherited disorders\n- A diet that does not have enough iron, folic acid or vitamin B12\n- Blood disorders such as sickle cell anemia and thalassemia , or cancer\n- Aplastic anemia , a condition that can be inherited or acquired\n- G6PD deficiency , a metabolic disorder\n\nAnemia can make you feel tired, cold, dizzy, and irritable. You may be short of breath or have a headache.",
+            "character_count": 967,
+            "word_count": 176,
+            "estimated_token_count": 239,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [
+                "Also called: Iron poor blood"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "01b55d257755cbd208b453248fcdaf384a2ab107c8f65a2882a87282ead511d9",
+            "extracted_document_sha256": "9cddbf684605e2a257958586db282953b8c1fdf1760ee30d5d7019a30dd1edc5",
+            "chunk_sha256": "cdd6e4cd3a2ac5500ee5aa2fbeb61938aa0516943cc18d896171330c351b0bfb",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_anemia_chk_0001_f852f4d5",
+            "source_id": "medlineplus_anemia",
+            "organization_id": "medlineplus",
+            "document_title": "Anemia",
+            "source_url": "https://medlineplus.gov/anemia.html",
+            "official_document_url": "https://medlineplus.gov/anemia.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1999-09-02",
+            "last_updated_date": "2025-06-03",
+            "language": "en",
+            "medical_domains": [
+                "anemia"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_anemia_sec_0000_3e8ae9a3",
+            "heading_path": [
+                "Anemia"
+            ],
+            "chunk_index": 1,
+            "original_block_ids": [
+                "medlineplus_anemia_blk_0007",
+                "medlineplus_anemia_blk_0008"
+            ],
+            "original_source_locations": [
+                "html:p[6]",
+                "html:p[7]"
+            ],
+            "chunk_text": "[Anemia]\nYou may be short of breath or have a headache.\n\nYour doctor will diagnose anemia with a physical exam and blood tests. Treatment depends on the kind of anemia you have.\n\nNIH: National Heart, Lung, and Blood Institute",
+            "character_count": 225,
+            "word_count": 39,
+            "estimated_token_count": 56,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "medlineplus_anemia_chk_0000_96112a61",
+                "overlap_estimated_tokens": 12,
+                "overlap_preview": "You may be short of breath or have a headache."
+            },
+            "warning_context": [
+                "Also called: Iron poor blood"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "01b55d257755cbd208b453248fcdaf384a2ab107c8f65a2882a87282ead511d9",
+            "extracted_document_sha256": "9cddbf684605e2a257958586db282953b8c1fdf1760ee30d5d7019a30dd1edc5",
+            "chunk_sha256": "7bedad1974acbe55f0ea5481715d753a17560bedec4a3fe6e03e934b61dc7437",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

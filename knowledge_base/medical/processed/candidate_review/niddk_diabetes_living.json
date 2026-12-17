@@ -1,0 +1,1620 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "niddk_diabetes_living",
+    "organization_id": "niddk",
+    "document_title": "Healthy Living with Diabetes",
+    "source_url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
+    "official_document_url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
+    "publication_date": null,
+    "last_updated_date": null,
+    "document_version": null,
+    "language": "en",
+    "medical_domains": [
+        "diabetes",
+        "prediabetes",
+        "general_nutrition"
+    ],
+    "target_audience": "general_public_education",
+    "geographic_scope": "United States",
+    "license_status": "PUBLIC_DOMAIN_VERIFIED",
+    "license_reference": "NIDDK Public Domain (U.S. Government Work)",
+    "attribution_requirements": "Source: National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), NIH.",
+    "usage_restrictions": [
+        "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+        "Exact publication day not specified on page (month/year only: October 2023)."
+    ],
+    "refresh_requirements": null,
+    "raw_file_path": "raw/niddk_diabetes_living.html",
+    "raw_file_sha256": "25672666d20745a1a6fe08838342c6cd72cc4d720fea57647eb990928121c0e1",
+    "extraction_timestamp": "2026-12-17T02:00:39.810539+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "document_format": "html",
+    "content_blocks": [
+        {
+            "block_id": "niddk_diabetes_living_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes"
+            ],
+            "source_location": "html:article.dk-content h1",
+            "original_text": "Healthy Living with Diabetes",
+            "structural_metadata": {
+                "tag": "h1"
+            },
+            "heading_level": 1
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0001",
+            "block_type": "paragraph",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes"
+            ],
+            "source_location": "html:p[3]",
+            "original_text": "Healthy living is a way to manage diabetes . To have a healthy lifestyle, take steps now to plan healthy meals and snacks, do physical activities, get enough sleep, and quit smoking or using tobacco products.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0002",
+            "block_type": "paragraph",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes"
+            ],
+            "source_location": "html:p[4]",
+            "original_text": "Healthy living may help keep your body’s blood pressure , cholesterol , and blood glucose level, also called blood sugar level, in the range your primary health care professional recommends. Your primary health care professional may be a doctor, a physician assistant, or a nurse practitioner. Healthy living may also help prevent or delay health problems from diabetes that can affect your heart, kidneys, eyes, brain, and other parts of your body.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0003",
+            "block_type": "paragraph",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes"
+            ],
+            "source_location": "html:p[5]",
+            "original_text": "Making lifestyle changes can be hard, but starting with small changes and building from there may benefit your health. You may want to get help from family, loved ones, friends, and other trusted people in your community. You can also get information from your health care professionals.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0004",
+            "block_type": "heading",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?"
+            ],
+            "source_location": "html:#eatdrink[6]",
+            "original_text": "How can I plan what to eat or drink when I have diabetes?",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0005",
+            "block_type": "paragraph",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?"
+            ],
+            "source_location": "html:p[7]",
+            "original_text": "What you choose to eat, how much you eat, and when you eat are parts of a meal plan. Having healthy foods and drinks can help keep your blood glucose, blood pressure, and cholesterol levels in the ranges your health care professional recommends. If you have overweight or obesity, a healthy meal plan—along with regular physical activity, getting enough sleep, and other healthy behaviors—may help you reach and maintain a healthy weight. In some cases, health care professionals may also recommend diabetes medicines that may help you lose weight, or weight-loss surgery, also called metabolic and bariatric surgery.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0006",
+            "block_type": "heading",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Choose healthy foods and drinks"
+            ],
+            "source_location": "html:h3[8]",
+            "original_text": "Choose healthy foods and drinks",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0007",
+            "block_type": "paragraph",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Choose healthy foods and drinks"
+            ],
+            "source_location": "html:p[9]",
+            "original_text": "There is no right or wrong way to choose healthy foods and drinks that may help manage your diabetes. Healthy meal plans for people who have diabetes may include",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0008",
+            "block_type": "unordered_list",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Choose healthy foods and drinks"
+            ],
+            "source_location": "html:ul[10]",
+            "original_text": "dairy or plant-based dairy products\nfruits\nnonstarchy vegetables\nprotein foods\nwhole grains",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 5
+            },
+            "items": [
+                "dairy or plant-based dairy products",
+                "fruits",
+                "nonstarchy vegetables",
+                "protein foods",
+                "whole grains"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0009",
+            "block_type": "paragraph",
+            "block_order": 9,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Choose healthy foods and drinks"
+            ],
+            "source_location": "html:p[11]",
+            "original_text": "Try to choose foods that include nutrients such as vitamins, calcium , fiber , and healthy fats . Also try to choose drinks with little or no added sugar , such as tap or bottled water, low-fat or non-fat milk, and unsweetened tea, coffee, or sparkling water.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0010",
+            "block_type": "paragraph",
+            "block_order": 10,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Choose healthy foods and drinks"
+            ],
+            "source_location": "html:p[12]",
+            "original_text": "Try to plan meals and snacks that have fewer",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0011",
+            "block_type": "unordered_list",
+            "block_order": 11,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Choose healthy foods and drinks"
+            ],
+            "source_location": "html:ul[13]",
+            "original_text": "foods high in saturated fat\nfoods high in sodium, a mineral found in salt\nsugary foods , such as cookies and cakes, and sweet drinks, such as soda, juice, flavored coffee, and sports drinks",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 3
+            },
+            "items": [
+                "foods high in saturated fat",
+                "foods high in sodium, a mineral found in salt",
+                "sugary foods , such as cookies and cakes, and sweet drinks, such as soda, juice, flavored coffee, and sports drinks"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0012",
+            "block_type": "paragraph",
+            "block_order": 12,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Choose healthy foods and drinks"
+            ],
+            "source_location": "html:p[14]",
+            "original_text": "Your body turns carbohydrates , or carbs, from food into glucose, which can raise your blood glucose level. Some fruits, beans, and starchy vegetables—such as potatoes and corn—have more carbs than other foods. Keep carbs in mind when planning your meals.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0013",
+            "block_type": "paragraph",
+            "block_order": 13,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Choose healthy foods and drinks"
+            ],
+            "source_location": "html:p[15]",
+            "original_text": "You should also limit how much alcohol you drink. If you take insulin or certain diabetes medicines , drinking alcohol can make your blood glucose level drop too low, which is called hypoglycemia . If you do drink alcohol, be sure to eat food when you drink and remember to check your blood glucose level after drinking. Talk with your health care team about your alcohol-drinking habits.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0014",
+            "block_type": "paragraph",
+            "block_order": 14,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Choose healthy foods and drinks"
+            ],
+            "source_location": "html:p[16]",
+            "original_text": "Try to choose foods that include nutrients such as vitamins, calcium, fiber, and healthy fats.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0015",
+            "block_type": "heading",
+            "block_order": 15,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Find the best times to eat or drink"
+            ],
+            "source_location": "html:h3[17]",
+            "original_text": "Find the best times to eat or drink",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0016",
+            "block_type": "paragraph",
+            "block_order": 16,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Find the best times to eat or drink"
+            ],
+            "source_location": "html:p[18]",
+            "original_text": "Talk with your health care professional or health care team about when you should eat or drink. The best time to have meals and snacks may depend on",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0017",
+            "block_type": "unordered_list",
+            "block_order": 17,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Find the best times to eat or drink"
+            ],
+            "source_location": "html:ul[19]",
+            "original_text": "what medicines you take for diabetes\nwhat your level of physical activity or your work schedule is\nwhether you have other health conditions or diseases",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 3
+            },
+            "items": [
+                "what medicines you take for diabetes",
+                "what your level of physical activity or your work schedule is",
+                "whether you have other health conditions or diseases"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0018",
+            "block_type": "paragraph",
+            "block_order": 18,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Find the best times to eat or drink"
+            ],
+            "source_location": "html:p[20]",
+            "original_text": "Ask your health care team if you should eat before, during, or after physical activity. Some diabetes medicines, such as sulfonylureas or insulin, may make your blood glucose level drop too low during exercise or if you skip or delay a meal.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0019",
+            "block_type": "heading",
+            "block_order": 19,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Plan how much to eat or drink"
+            ],
+            "source_location": "html:h3[21]",
+            "original_text": "Plan how much to eat or drink",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0020",
+            "block_type": "paragraph",
+            "block_order": 20,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Plan how much to eat or drink"
+            ],
+            "source_location": "html:p[22]",
+            "original_text": "You may worry that having diabetes means giving up foods and drinks you enjoy. The good news is you can still have your favorite foods and drinks, but you might need to have them in smaller portions or enjoy them less often.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0021",
+            "block_type": "paragraph",
+            "block_order": 21,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Plan how much to eat or drink"
+            ],
+            "source_location": "html:p[23]",
+            "original_text": "For people who have diabetes, carb counting and the plate method are two common ways to plan how much to eat or drink. Talk with your health care professional or health care team to find a method that works for you.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0022",
+            "block_type": "heading",
+            "block_order": 22,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Plan how much to eat or drink",
+                "Carb counting"
+            ],
+            "source_location": "html:h4[24]",
+            "original_text": "Carb counting",
+            "structural_metadata": {
+                "tag": "h4"
+            },
+            "heading_level": 4
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0023",
+            "block_type": "paragraph",
+            "block_order": 23,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Plan how much to eat or drink",
+                "Carb counting"
+            ],
+            "source_location": "html:p[25]",
+            "original_text": "Carbohydrate counting , or carb counting, means planning and keeping track of the amount of carbs you eat and drink in each meal or snack. Not all people with diabetes need to count carbs. However, if you take insulin, counting carbs can help you know how much insulin to take.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0024",
+            "block_type": "heading",
+            "block_order": 24,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Plan how much to eat or drink",
+                "Plate method"
+            ],
+            "source_location": "html:h4[26]",
+            "original_text": "Plate method",
+            "structural_metadata": {
+                "tag": "h4"
+            },
+            "heading_level": 4
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0025",
+            "block_type": "paragraph",
+            "block_order": 25,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Plan how much to eat or drink",
+                "Plate method"
+            ],
+            "source_location": "html:p[27]",
+            "original_text": "The plate method helps you control portion sizes without counting and measuring. This method divides a 9-inch plate into the following three sections to help you choose the types and amounts of foods to eat for each meal.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0026",
+            "block_type": "unordered_list",
+            "block_order": 26,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Plan how much to eat or drink",
+                "Plate method"
+            ],
+            "source_location": "html:ul[28]",
+            "original_text": "Nonstarchy vegetables—such as leafy greens, peppers, carrots, or green beans—should make up half of your plate.\nCarb foods that are high in fiber—such as brown rice, whole grains, beans, or fruits—should make up one-quarter of your plate.\nProtein foods—such as lean meats, fish, dairy, or tofu or other soy products—should make up one quarter of your plate.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 3
+            },
+            "items": [
+                "Nonstarchy vegetables—such as leafy greens, peppers, carrots, or green beans—should make up half of your plate.",
+                "Carb foods that are high in fiber—such as brown rice, whole grains, beans, or fruits—should make up one-quarter of your plate.",
+                "Protein foods—such as lean meats, fish, dairy, or tofu or other soy products—should make up one quarter of your plate."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0027",
+            "block_type": "paragraph",
+            "block_order": 27,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Plan how much to eat or drink",
+                "Plate method"
+            ],
+            "source_location": "html:p[29]",
+            "original_text": "If you are not taking insulin, you may not need to count carbs when using the plate method.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0028",
+            "block_type": "paragraph",
+            "block_order": 28,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Plan how much to eat or drink",
+                "Plate method"
+            ],
+            "source_location": "html:p[35]",
+            "original_text": "Work with your health care team to create a meal plan that works for you. You may want to have a diabetes educator or a registered dietitian on your team. A registered dietitian can provide medical nutrition therapy , which includes counseling to help you create and follow a meal plan. Your health care team may be able to recommend other resources, such as a healthy lifestyle coach, to help you with making changes. Ask your health care team or your insurance company if your benefits include medical nutrition therapy or other diabetes care resources.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0029",
+            "block_type": "heading",
+            "block_order": 29,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Talk with your health care professional before taking dietary supplements"
+            ],
+            "source_location": "html:h3[36]",
+            "original_text": "Talk with your health care professional before taking dietary supplements",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0030",
+            "block_type": "paragraph",
+            "block_order": 30,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Talk with your health care professional before taking dietary supplements"
+            ],
+            "source_location": "html:p[37]",
+            "original_text": "There is no clear proof that specific foods, herbs, spices, or dietary supplements —such as vitamins or minerals—can help manage diabetes. Your health care professional may ask you to take vitamins or minerals if you can’t get enough from foods. Talk with your health care professional before you take any supplements, because some may cause side effects or affect how well your diabetes medicines work.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0031",
+            "block_type": "heading",
+            "block_order": 31,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?"
+            ],
+            "source_location": "html:#physical[38]",
+            "original_text": "How can physical activity help manage my diabetes?",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0032",
+            "block_type": "paragraph",
+            "block_order": 32,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?"
+            ],
+            "source_location": "html:p[39]",
+            "original_text": "Research shows that regular physical activity helps people manage their diabetes and stay healthy. Benefits of physical activity may include",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0033",
+            "block_type": "unordered_list",
+            "block_order": 33,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?"
+            ],
+            "source_location": "html:ul[40]",
+            "original_text": "lower blood glucose, blood pressure, and cholesterol levels\nbetter heart health\nhealthier weight\nbetter mood and sleep\nbetter balance and memory",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 5
+            },
+            "items": [
+                "lower blood glucose, blood pressure, and cholesterol levels",
+                "better heart health",
+                "healthier weight",
+                "better mood and sleep",
+                "better balance and memory"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0034",
+            "block_type": "paragraph",
+            "block_order": 34,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?"
+            ],
+            "source_location": "html:p[41]",
+            "original_text": "Talk with your health care professional before starting a new physical activity or changing how much physical activity you do. They may suggest types of activities based on your ability, schedule, meal plan, interests, and diabetes medicines. Your health care professional may also tell you the best times of day to be active or what to do if your blood glucose level goes out of the range recommended for you.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0035",
+            "block_type": "paragraph",
+            "block_order": 35,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?"
+            ],
+            "source_location": "html:p[42]",
+            "original_text": "Physical activity may help you manage your diabetes and stay healthy.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0036",
+            "block_type": "heading",
+            "block_order": 36,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Do different types of physical activity"
+            ],
+            "source_location": "html:h3[43]",
+            "original_text": "Do different types of physical activity",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0037",
+            "block_type": "paragraph",
+            "block_order": 37,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Do different types of physical activity"
+            ],
+            "source_location": "html:p[44]",
+            "original_text": "People with diabetes can be active, even if they take insulin or use technology such as insulin pumps .",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0038",
+            "block_type": "paragraph",
+            "block_order": 38,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Do different types of physical activity"
+            ],
+            "source_location": "html:p[45]",
+            "original_text": "Try to do different kinds of activities . While being more active may have more health benefits, any physical activity is better than none. Start slowly with activities you enjoy. You may be able to change your level of effort and try other activities over time. Having a friend or family member join you may help you stick to your routine.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0039",
+            "block_type": "paragraph",
+            "block_order": 39,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Do different types of physical activity"
+            ],
+            "source_location": "html:p[46]",
+            "original_text": "The physical activities you do may need to be different if you are age 65 or older , are pregnant , or have a disability or health condition . Physical activities may also need to be different for children and teens . Ask your health care professional or health care team about activities that are safe for you.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0040",
+            "block_type": "heading",
+            "block_order": 40,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Do different types of physical activity",
+                "Aerobic activities"
+            ],
+            "source_location": "html:h4[47]",
+            "original_text": "Aerobic activities",
+            "structural_metadata": {
+                "tag": "h4"
+            },
+            "heading_level": 4
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0041",
+            "block_type": "paragraph",
+            "block_order": 41,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Do different types of physical activity",
+                "Aerobic activities"
+            ],
+            "source_location": "html:p[48]",
+            "original_text": "Aerobic activities make you breathe harder and make your heart beat faster. You can try walking, dancing, wheelchair rolling, or swimming. Most adults should try to get at least 150 minutes of moderate-intensity physical activity each week. Aim to do 30 minutes a day on most days of the week. You don’t have to do all 30 minutes at one time. You can break up physical activity into small amounts during your day and still get the benefit. 1",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0042",
+            "block_type": "heading",
+            "block_order": 42,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Do different types of physical activity",
+                "Strength training or resistance training"
+            ],
+            "source_location": "html:h4[49]",
+            "original_text": "Strength training or resistance training",
+            "structural_metadata": {
+                "tag": "h4"
+            },
+            "heading_level": 4
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0043",
+            "block_type": "paragraph",
+            "block_order": 43,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Do different types of physical activity",
+                "Strength training or resistance training"
+            ],
+            "source_location": "html:p[50]",
+            "original_text": "Strength training or resistance training may make your muscles and bones stronger. You can try lifting weights or doing other exercises such as wall pushups or arm raises. Try to do this kind of training two times a week. 1",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0044",
+            "block_type": "heading",
+            "block_order": 44,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Do different types of physical activity",
+                "Balance and stretching activities"
+            ],
+            "source_location": "html:h4[51]",
+            "original_text": "Balance and stretching activities",
+            "structural_metadata": {
+                "tag": "h4"
+            },
+            "heading_level": 4
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0045",
+            "block_type": "paragraph",
+            "block_order": 45,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Do different types of physical activity",
+                "Balance and stretching activities"
+            ],
+            "source_location": "html:p[52]",
+            "original_text": "Balance and stretching activities may help you move better and have stronger muscles and bones. You may want to try standing on one leg or stretching your legs when sitting on the floor. Try to do these kinds of activities two or three times a week. 1",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0046",
+            "block_type": "paragraph",
+            "block_order": 46,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Do different types of physical activity",
+                "Balance and stretching activities"
+            ],
+            "source_location": "html:p[53]",
+            "original_text": "Some activities that need balance may be unsafe for people with nerve damage or vision problems caused by diabetes. Ask your health care professional or health care team about activities that are safe for you.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0047",
+            "block_type": "paragraph",
+            "block_order": 47,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Do different types of physical activity",
+                "Balance and stretching activities"
+            ],
+            "source_location": "html:p[54]",
+            "original_text": "If you can, try to do different types of physical activities. Start slowly with activities you enjoy.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0048",
+            "block_type": "heading",
+            "block_order": 48,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Stay safe during physical activity"
+            ],
+            "source_location": "html:h3[55]",
+            "original_text": "Stay safe during physical activity",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0049",
+            "block_type": "paragraph",
+            "block_order": 49,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Stay safe during physical activity"
+            ],
+            "source_location": "html:p[56]",
+            "original_text": "Staying safe during physical activity is important. Here are some tips to keep in mind.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0050",
+            "block_type": "heading",
+            "block_order": 50,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Stay safe during physical activity",
+                "Drink liquids"
+            ],
+            "source_location": "html:h4[57]",
+            "original_text": "Drink liquids",
+            "structural_metadata": {
+                "tag": "h4"
+            },
+            "heading_level": 4
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0051",
+            "block_type": "paragraph",
+            "block_order": 51,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Stay safe during physical activity",
+                "Drink liquids"
+            ],
+            "source_location": "html:p[58]",
+            "original_text": "Drinking liquids helps prevent dehydration , or the loss of too much water in your body. Drinking water is a way to stay hydrated. Sports drinks often have a lot of sugar and calories , and you don’t need them for most moderate physical activities.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0052",
+            "block_type": "heading",
+            "block_order": 52,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Stay safe during physical activity",
+                "Avoid low blood glucose"
+            ],
+            "source_location": "html:h4[59]",
+            "original_text": "Avoid low blood glucose",
+            "structural_metadata": {
+                "tag": "h4"
+            },
+            "heading_level": 4
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0053",
+            "block_type": "paragraph",
+            "block_order": 53,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Stay safe during physical activity",
+                "Avoid low blood glucose"
+            ],
+            "source_location": "html:p[60]",
+            "original_text": "Check your blood glucose level before, during, and right after physical activity. Physical activity often lowers the level of glucose in your blood. Low blood glucose levels may last for hours or days after physical activity. You are most likely to have low blood glucose if you take insulin or some other diabetes medicines, such as sulfonylureas.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0054",
+            "block_type": "paragraph",
+            "block_order": 54,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Stay safe during physical activity",
+                "Avoid low blood glucose"
+            ],
+            "source_location": "html:p[61]",
+            "original_text": "Ask your health care professional if you should take less insulin or eat carbs before, during, or after physical activity. Low blood glucose can be a serious medical emergency that must be treated right away. Take steps to protect yourself. You can learn how to treat low blood glucose , let other people know what to do if you need help, and use a medical alert bracelet.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0055",
+            "block_type": "heading",
+            "block_order": 55,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Stay safe during physical activity",
+                "Avoid high blood glucose and ketoacidosis"
+            ],
+            "source_location": "html:h4[62]",
+            "original_text": "Avoid high blood glucose and ketoacidosis",
+            "structural_metadata": {
+                "tag": "h4"
+            },
+            "heading_level": 4
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0056",
+            "block_type": "paragraph",
+            "block_order": 56,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Stay safe during physical activity",
+                "Avoid high blood glucose and ketoacidosis"
+            ],
+            "source_location": "html:p[63]",
+            "original_text": "Taking less insulin before physical activity may help prevent low blood glucose, but it may also make you more likely to have high blood glucose. If your body does not have enough insulin, it can’t use glucose as a source of energy and will use fat instead. When your body uses fat for energy, your body makes chemicals called ketones .",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0057",
+            "block_type": "paragraph",
+            "block_order": 57,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Stay safe during physical activity",
+                "Avoid high blood glucose and ketoacidosis"
+            ],
+            "source_location": "html:p[64]",
+            "original_text": "High levels of ketones in your blood can lead to a condition called diabetic ketoacidosis (DKA) . DKA is a medical emergency that should be treated right away. DKA is most common in people with type 1 diabetes . Occasionally, DKA may affect people with type 2 diabetes who have lost their ability to produce insulin. Ask your health care professional how much insulin you should take before physical activity, whether you need to test your urine for ketones, and what level of ketones is dangerous for you.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0058",
+            "block_type": "heading",
+            "block_order": 58,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Stay safe during physical activity",
+                "Take care of your feet"
+            ],
+            "source_location": "html:h4[65]",
+            "original_text": "Take care of your feet",
+            "structural_metadata": {
+                "tag": "h4"
+            },
+            "heading_level": 4
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0059",
+            "block_type": "paragraph",
+            "block_order": 59,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Stay safe during physical activity",
+                "Take care of your feet"
+            ],
+            "source_location": "html:p[66]",
+            "original_text": "People with diabetes may have problems with their feet because high blood glucose levels can damage blood vessels and nerves. To help prevent foot problems, wear comfortable and supportive shoes and take care of your feet before, during, and after physical activity.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0060",
+            "block_type": "paragraph",
+            "block_order": 60,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can physical activity help manage my diabetes?",
+                "Stay safe during physical activity",
+                "Take care of your feet"
+            ],
+            "source_location": "html:p[67]",
+            "original_text": "Take care of your feet before, during, and after physical activity.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0061",
+            "block_type": "heading",
+            "block_order": 61,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "What can I do to reach or maintain a healthy weight?"
+            ],
+            "source_location": "html:#reach[68]",
+            "original_text": "What can I do to reach or maintain a healthy weight?",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0062",
+            "block_type": "paragraph",
+            "block_order": 62,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "What can I do to reach or maintain a healthy weight?"
+            ],
+            "source_location": "html:p[69]",
+            "original_text": "If you have diabetes, managing your weight may bring you several health benefits. Ask your health care professional or health care team if you are at a healthy weight or if you should try to lose weight.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0063",
+            "block_type": "paragraph",
+            "block_order": 63,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "What can I do to reach or maintain a healthy weight?"
+            ],
+            "source_location": "html:p[70]",
+            "original_text": "If you are an adult with overweight or obesity, work with your health care team to create a weight-loss plan. Losing 5% to 7% of your current weight may help you prevent or improve some health problems and manage your blood glucose, cholesterol, and blood pressure levels. 2 If you are worried about your child’s weight and they have diabetes, talk with their health care professional before your child starts a new weight-loss plan.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0064",
+            "block_type": "paragraph",
+            "block_order": 64,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "What can I do to reach or maintain a healthy weight?"
+            ],
+            "source_location": "html:p[71]",
+            "original_text": "You may be able to reach and maintain a healthy weight by",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0065",
+            "block_type": "unordered_list",
+            "block_order": 65,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "What can I do to reach or maintain a healthy weight?"
+            ],
+            "source_location": "html:ul[72]",
+            "original_text": "following a healthy meal plan\nconsuming fewer calories\nbeing physically active\ngetting 7 to 8 hours of sleep each night 3",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 4
+            },
+            "items": [
+                "following a healthy meal plan",
+                "consuming fewer calories",
+                "being physically active",
+                "getting 7 to 8 hours of sleep each night 3"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0066",
+            "block_type": "paragraph",
+            "block_order": 66,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "What can I do to reach or maintain a healthy weight?"
+            ],
+            "source_location": "html:p[73]",
+            "original_text": "If you have type 2 diabetes, your health care professional may recommend diabetes medicines that may help you lose weight.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0067",
+            "block_type": "paragraph",
+            "block_order": 67,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "What can I do to reach or maintain a healthy weight?"
+            ],
+            "source_location": "html:p[74]",
+            "original_text": "Online tools such as the Body Weight Planner may help you create eating and physical activity plans. You may want to talk with your health care professional about other options for managing your weight, including joining a weight-loss program that can provide helpful information, support, and behavioral or lifestyle counseling. These options may have a cost, so make sure to check the details of the programs.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0068",
+            "block_type": "paragraph",
+            "block_order": 68,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "What can I do to reach or maintain a healthy weight?"
+            ],
+            "source_location": "html:p[75]",
+            "original_text": "Your health care professional may recommend weight-loss surgery if you aren’t able to reach a healthy weight with meal planning, physical activity, and taking diabetes medicines that help with weight loss.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0069",
+            "block_type": "paragraph",
+            "block_order": 69,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "What can I do to reach or maintain a healthy weight?"
+            ],
+            "source_location": "html:p[76]",
+            "original_text": "If you are pregnant , trying to lose weight may not be healthy. However, you should ask your health care professional whether it makes sense to monitor or limit your weight gain during pregnancy.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0070",
+            "block_type": "heading",
+            "block_order": 70,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "Should I quit smoking?"
+            ],
+            "source_location": "html:#smoking[77]",
+            "original_text": "Should I quit smoking?",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0071",
+            "block_type": "paragraph",
+            "block_order": 71,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "Should I quit smoking?"
+            ],
+            "source_location": "html:p[78]",
+            "original_text": "Both diabetes and smoking —including using tobacco products and e-cigarettes—cause your blood vessels to narrow. Both diabetes and smoking increase your risk of having a heart attack or stroke , nerve damage , kidney disease , eye disease , or amputation . Secondhand smoke can also affect the health of your family or others who live with you.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0072",
+            "block_type": "paragraph",
+            "block_order": 72,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "Should I quit smoking?"
+            ],
+            "source_location": "html:p[79]",
+            "original_text": "If you smoke or use other tobacco products, stop. Ask for help . You don’t have to do it alone.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0073",
+            "block_type": "heading",
+            "block_order": 73,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I take care of my mental health?"
+            ],
+            "source_location": "html:#mentalhealth[80]",
+            "original_text": "How can I take care of my mental health?",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0074",
+            "block_type": "paragraph",
+            "block_order": 74,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I take care of my mental health?"
+            ],
+            "source_location": "html:p[81]",
+            "original_text": "Feeling stressed, sad, or angry can be common for people with diabetes. Managing diabetes or learning to cope with new information about your health can be hard. People with chronic illnesses such as diabetes may develop anxiety or other mental health conditions .",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0075",
+            "block_type": "paragraph",
+            "block_order": 75,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I take care of my mental health?"
+            ],
+            "source_location": "html:p[82]",
+            "original_text": "Learn healthy ways to lower your stress , and ask for help from your health care team or a mental health professional. While it may be uncomfortable to talk about your feelings, finding a health care professional whom you trust and want to talk with may help you",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0076",
+            "block_type": "unordered_list",
+            "block_order": 76,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I take care of my mental health?"
+            ],
+            "source_location": "html:ul[83]",
+            "original_text": "lower your feelings of stress, depression, or anxiety\nmanage problems sleeping or remembering things\nsee how diabetes affects your family, school, work, or financial situation",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 3
+            },
+            "items": [
+                "lower your feelings of stress, depression, or anxiety",
+                "manage problems sleeping or remembering things",
+                "see how diabetes affects your family, school, work, or financial situation"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0077",
+            "block_type": "paragraph",
+            "block_order": 77,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I take care of my mental health?"
+            ],
+            "source_location": "html:p[84]",
+            "original_text": "Ask your health care team for mental health resources for people with diabetes.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0078",
+            "block_type": "paragraph",
+            "block_order": 78,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I take care of my mental health?"
+            ],
+            "source_location": "html:p[85]",
+            "original_text": "Sleeping too much or too little may raise your blood glucose levels. Your sleep habits may also affect your mental health and vice versa. People with diabetes and overweight or obesity can also have other health conditions that affect sleep, such as sleep apnea , which can raise your blood pressure and risk of heart disease.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0079",
+            "block_type": "paragraph",
+            "block_order": 79,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "How can I take care of my mental health?"
+            ],
+            "source_location": "html:p[86]",
+            "original_text": "Having diabetes can be stressful. Talk with your health care professional or health care team if you need help.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0080",
+            "block_type": "heading",
+            "block_order": 80,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "Clinical Trials for Healthy Living with Diabetes"
+            ],
+            "source_location": "html:#clinicaltrials[87]",
+            "original_text": "Clinical Trials for Healthy Living with Diabetes",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0081",
+            "block_type": "paragraph",
+            "block_order": 81,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "Clinical Trials for Healthy Living with Diabetes"
+            ],
+            "source_location": "html:p[88]",
+            "original_text": "NIDDK conducts and supports clinical trials in many diseases and conditions, including diabetes. The trials look to find new ways to prevent, detect, or treat disease and improve quality of life.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0082",
+            "block_type": "heading",
+            "block_order": 82,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "Clinical Trials for Healthy Living with Diabetes",
+                "What are clinical trials for healthy living with diabetes?"
+            ],
+            "source_location": "html:h3[89]",
+            "original_text": "What are clinical trials for healthy living with diabetes?",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0083",
+            "block_type": "paragraph",
+            "block_order": 83,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "Clinical Trials for Healthy Living with Diabetes",
+                "What are clinical trials for healthy living with diabetes?"
+            ],
+            "source_location": "html:p[90]",
+            "original_text": "Clinical trials—and other types of clinical studies —are part of medical research and involve people like you. When you volunteer to take part in a clinical study, you help health care professionals and researchers learn more about disease and improve health care for people in the future.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0084",
+            "block_type": "paragraph",
+            "block_order": 84,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "Clinical Trials for Healthy Living with Diabetes",
+                "What are clinical trials for healthy living with diabetes?"
+            ],
+            "source_location": "html:p[91]",
+            "original_text": "Researchers are studying many aspects of healthy living for people with diabetes, such as",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0085",
+            "block_type": "unordered_list",
+            "block_order": 85,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "Clinical Trials for Healthy Living with Diabetes",
+                "What are clinical trials for healthy living with diabetes?"
+            ],
+            "source_location": "html:ul[92]",
+            "original_text": "how changing when you eat may affect body weight and metabolism\nhow less access to healthy foods may affect diabetes management, other health problems, and risk of dying\nwhether low-carbohydrate meal plans can help lower blood glucose levels\nwhich diabetes medicines are more likely to help people lose weight",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 4
+            },
+            "items": [
+                "how changing when you eat may affect body weight and metabolism",
+                "how less access to healthy foods may affect diabetes management, other health problems, and risk of dying",
+                "whether low-carbohydrate meal plans can help lower blood glucose levels",
+                "which diabetes medicines are more likely to help people lose weight"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0086",
+            "block_type": "paragraph",
+            "block_order": 86,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "Clinical Trials for Healthy Living with Diabetes",
+                "What are clinical trials for healthy living with diabetes?"
+            ],
+            "source_location": "html:p[93]",
+            "original_text": "Find out if clinical trials are right for you .",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0087",
+            "block_type": "paragraph",
+            "block_order": 87,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "Clinical Trials for Healthy Living with Diabetes",
+                "What are clinical trials for healthy living with diabetes?"
+            ],
+            "source_location": "html:p[94]",
+            "original_text": "Watch a video of NIDDK Director Dr. Griffin P. Rodgers explaining the importance of participating in clinical trials.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0088",
+            "block_type": "heading",
+            "block_order": 88,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "Clinical Trials for Healthy Living with Diabetes",
+                "What clinical trials for healthy living with diabetes are looking for participants?"
+            ],
+            "source_location": "html:h3[96]",
+            "original_text": "What clinical trials for healthy living with diabetes are looking for participants?",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0089",
+            "block_type": "paragraph",
+            "block_order": 89,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "Clinical Trials for Healthy Living with Diabetes",
+                "What clinical trials for healthy living with diabetes are looking for participants?"
+            ],
+            "source_location": "html:p[97]",
+            "original_text": "You can view a filtered list of clinical studies on healthy living with diabetes that are federally funded, open, and recruiting at ClinicalTrials.gov . You can expand or narrow the list to include clinical studies from industry, universities, and individuals; however, the National Institutes of Health does not review these studies and cannot ensure they are safe for you. Always talk with your primary health care professional before you participate in a clinical study.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0090",
+            "block_type": "heading",
+            "block_order": 90,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "References"
+            ],
+            "source_location": "html:h2[98]",
+            "original_text": "References",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0091",
+            "block_type": "note",
+            "block_order": 91,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "References"
+            ],
+            "source_location": "html:article.dk-content .dk-review-date",
+            "original_text": "Last Reviewed October 2023",
+            "structural_metadata": {
+                "selector": "article.dk-content .dk-review-date",
+                "note_index": 0
+            },
+            "severity_hint": "provenance_note"
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0092",
+            "block_type": "note",
+            "block_order": 92,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "References"
+            ],
+            "source_location": "html:article.dk-content .disclaimer",
+            "original_text": "This content is provided as a service of the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), part of the National Institutes of Health. NIDDK translates and disseminates research findings to increase knowledge and understanding about health and disease among patients, health professionals, and the public. Content produced by NIDDK is carefully reviewed by NIDDK scientists and other experts. NIDDK would like to thank: Elizabeth M. Venditti, Ph.D., University of Pittsburgh School of Medicine.",
+            "structural_metadata": {
+                "selector": "article.dk-content .disclaimer",
+                "note_index": 1
+            },
+            "severity_hint": "provenance_note"
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0093",
+            "block_type": "reference",
+            "block_order": 93,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "References"
+            ],
+            "source_location": "html:aside[2]",
+            "original_text": "[1] Office of Disease Prevention and Health Promotion, US Department of Health and Human Services. Physical Activity Guidelines for Americans . 2nd ed. US Department of Health and Human Services; 2018. Accessed March 30, 2023. https://health.gov/paguidelines/second-edition/",
+            "structural_metadata": {
+                "selector": "article.dk-content aside.references"
+            },
+            "citation_index": "1"
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0094",
+            "block_type": "reference",
+            "block_order": 94,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "References"
+            ],
+            "source_location": "html:aside[2]",
+            "original_text": "[2] ElSayed NA, Aleppo G, Aroda VR, et al. Facilitating positive health behaviors and well-being to improve health outcomes: standards of care in diabetes—2023. Diabetes Care . 2023;46(suppl 1):S68–S96. doi:10.2337/dc23-S005",
+            "structural_metadata": {
+                "selector": "article.dk-content aside.references"
+            },
+            "citation_index": "2"
+        },
+        {
+            "block_id": "niddk_diabetes_living_blk_0095",
+            "block_type": "reference",
+            "block_order": 95,
+            "heading_hierarchy": [
+                "Healthy Living with Diabetes",
+                "References"
+            ],
+            "source_location": "html:aside[2]",
+            "original_text": "[3] Watson NF, Badr MS, Belenky G, et al. Recommended amount of sleep for a healthy adult: a joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society. Sleep . 2015;38(6):843–844. doi:10.5665/sleep.4716",
+            "structural_metadata": {
+                "selector": "article.dk-content aside.references"
+            },
+            "citation_index": "3"
+        }
+    ],
+    "statistics": {
+        "raw_file_size_bytes": 72002,
+        "extracted_char_count": 18007,
+        "extracted_word_count": 3025,
+        "heading_count": 25,
+        "paragraph_count": 58,
+        "list_count": 8,
+        "table_count": 0,
+        "warning_count": 2,
+        "reference_count": 3,
+        "footnote_count": 0,
+        "content_block_count": 96,
+        "page_count": null,
+        "extraction_duration_seconds": 0.687,
+        "extraction_warning_count": 1
+    },
+    "extraction_quality_status": "REVIEW_REQUIRED",
+    "extraction_warnings": [
+        "Missing exact publication_date and/or document_version in upstream source metadata."
+    ],
+    "limitations": [
+        "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+        "Exact publication day not specified on page (month/year only: October 2023).",
+        "Pending qualified human clinical review; not approved for RAG ingestion or patient use."
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

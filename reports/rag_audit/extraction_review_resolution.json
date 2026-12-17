@@ -1,0 +1,96 @@
+{
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-12-17T02:13:00+00:00",
+    "review_scope": "TECHNICAL_EXTRACTION_REVIEW_RESOLUTION_ONLY",
+    "clinical_review_performed": false,
+    "clinical_approval_granted": false,
+    "original_extraction_files_modified": false,
+    "total_flagged_documents": 4,
+    "technically_resolved_documents": 0,
+    "remaining_review_required_documents": 4,
+    "excluded_from_chunk_generation": [
+        "niddk_diabetes_living",
+        "niddk_masld_nafld",
+        "niddk_ckd_nutrition",
+        "cdc_diabetes_eating"
+    ],
+    "resolutions": [
+        {
+            "source_id": "niddk_diabetes_living",
+            "organization_id": "niddk",
+            "document_title": "Healthy Living with Diabetes",
+            "original_quality_status": "REVIEW_REQUIRED",
+            "actual_issue": "Missing exact upstream publication_date and document_version.",
+            "evidence": [
+                "Raw HTML meta contains only itemprop='lastReviewed' content='2023-10-02T00:58:00.0000000Z-05:00' and visible '.dk-review-date' text 'Last Reviewed October 2023'.",
+                "JSON-LD @type=Article contains headline and description without datePublished or version fields; <time> tags are empty.",
+                "Extracted structured body (96 blocks, 18,007 chars, 25 headings, 58 paragraphs, 8 lists, 3 references) accurately captures the raw article content with zero missing prose sections."
+            ],
+            "remediation_performed": "Verified raw HTML structure and preserved original extracted JSON unchanged; did not fabricate publication_date or document_version.",
+            "new_technical_quality_status": "REVIEW_REQUIRED",
+            "remaining_limitations": [
+                "Exact publication date and version cannot be established from the source page without upstream confirmation.",
+                "Pending qualified human clinical review."
+            ],
+            "chunking_eligible": false,
+            "exclusion_reason": "Remains REVIEW_REQUIRED due to unverifiable upstream publication_date/version metadata; excluded from STEP 12.7 chunk generation per policy."
+        },
+        {
+            "source_id": "niddk_masld_nafld",
+            "organization_id": "niddk",
+            "document_title": "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+            "original_quality_status": "REVIEW_REQUIRED",
+            "actual_issue": "Topic-overview landing hub page with linked sub-articles AND missing upstream publication_date and document_version.",
+            "evidence": [
+                "Raw HTML contains 5 'div.dk-flex-table' summary cards linking to separate uncollected NIDDK subpages (/definition-facts, /symptoms-causes, /diagnosis, /treatment, /eating-diet-nutrition, /clinical-trials).",
+                "Raw HTML provides only itemprop='lastReviewed' ('2021-04-01') / '.dk-review-date' ('Last Reviewed April 2021') without publication_date or version; note also terminology transition to MASLD/NAFLD requires clinical review.",
+                "Extracted 23 blocks (2,659 chars) faithfully reflect the landing page summary without losing card blurbs."
+            ],
+            "remediation_performed": "Verified raw landing-page architecture and preserved original extraction unchanged; did not scrape uncollected subpages or fabricate dates.",
+            "new_technical_quality_status": "REVIEW_REQUIRED",
+            "remaining_limitations": [
+                "Linked subpage 'Eating, Diet, & Nutrition' contains detailed dietary guidance not present in this landing page.",
+                "Last Reviewed April 2021 predates MASLD nomenclature adoption; exact publication_date and version absent."
+            ],
+            "chunking_eligible": false,
+            "exclusion_reason": "Unresolvable without collecting subpages and resolving upstream metadata/review currency; excluded from STEP 12.7 chunk generation."
+        },
+        {
+            "source_id": "niddk_ckd_nutrition",
+            "organization_id": "niddk",
+            "document_title": "Healthy Eating for Adults with Chronic Kidney Disease",
+            "original_quality_status": "REVIEW_REQUIRED",
+            "actual_issue": "Missing exact upstream publication_date and document_version.",
+            "evidence": [
+                "Raw HTML meta provides itemprop='lastReviewed' content='2025-01-01T09:00:00.0000000Z-05:00' and visible '.dk-review-date' text 'Last Reviewed January 2025'; no publication_date or document_version appears in DOM or JSON-LD.",
+                "Extracted content (82 blocks, 16,734 chars, 24 headings, 49 paragraphs, 6 lists, 1 reference, .disclaimer preserved) matches raw HTML structure cleanly."
+            ],
+            "remediation_performed": "Verified raw HTML structure and preserved original extracted JSON unchanged; did not fabricate publication_date or document_version.",
+            "new_technical_quality_status": "REVIEW_REQUIRED",
+            "remaining_limitations": [
+                "Exact publication date and version cannot be established from the source page without upstream confirmation.",
+                "High-acuity CKD dietary restrictions (sodium, potassium, phosphorus, fluids) require strict human clinical verification."
+            ],
+            "chunking_eligible": false,
+            "exclusion_reason": "Remains REVIEW_REQUIRED due to missing upstream publication_date/version metadata; excluded from STEP 12.7 chunk generation per policy."
+        },
+        {
+            "source_id": "cdc_diabetes_eating",
+            "organization_id": "cdc",
+            "document_title": "Healthy Eating",
+            "original_quality_status": "REVIEW_REQUIRED",
+            "actual_issue": "Portal/topic-hub page linking to 15 external CDC sub-articles rather than containing full standalone dietary guidance.",
+            "evidence": [
+                "Raw HTML contains cdc:first_published='May 15, 2024', a 3-item Key Points summary, and 15 '.dfe-curated-link' cards linking to subpages (Diabetes Meal Planning, Carb Counting, Carb Choices, Eating Out, etc.).",
+                "Extracted 20 blocks (2,206 chars) accurately extracted the Key Points plus all 15 card titles/descriptions and agency attribution without HTML chrome."
+            ],
+            "remediation_performed": "Verified curated-card hub layout against raw HTML and preserved original extraction unchanged; did not download sub-articles.",
+            "new_technical_quality_status": "REVIEW_REQUIRED",
+            "remaining_limitations": [
+                "Detailed carbohydrate counting, meal planning, and portion instructions reside on separate CDC subpages not included in STEP 12.5 downloads."
+            ],
+            "chunking_eligible": false,
+            "exclusion_reason": "Topic-hub structure cannot supply standalone clinical nutrition chunks safely; excluded from STEP 12.7 chunk generation."
+        }
+    ]
+}

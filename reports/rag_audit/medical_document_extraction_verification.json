@@ -1,0 +1,146 @@
+{
+  "project": "NutriCare AI Chatbot",
+  "step": "12.6",
+  "timestamp_utc": "2026-12-17T02:06:59.129148+00:00",
+  "overall_status": "PASS",
+  "total_checks": 14,
+  "passed_checks": 14,
+  "failed_checks": 0,
+  "checks": [
+    {
+      "section": "OFFLINE",
+      "name": "Correct Python environment",
+      "status": "PASS",
+      "passed": true,
+      "detail": "Python 3.12.0 (C:\\Users\\welcome\\AndroidStudioProjects\\NutriCare_AI_Chatbot\\.venv312\\Scripts\\python.exe)"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Existing source registry compatibility",
+      "status": "PASS",
+      "passed": true,
+      "detail": "11 orgs, 20 docs, eligible=0"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Extraction configuration & resource limits",
+      "status": "PASS",
+      "passed": true,
+      "detail": "parser=nutricare-extractor/1.0.0, max_bytes=26214400, max_chars=2000000"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Extraction schemas & immutability",
+      "status": "PASS",
+      "passed": true,
+      "detail": "Strict frozen Pydantic extraction schemas verified"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "HTML extractor, numbers, warnings & Tamil Unicode",
+      "status": "PASS",
+      "passed": true,
+      "detail": "HTML extracted 6 blocks cleanly without chrome"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Synthetic PDF parser & page provenance",
+      "status": "PASS",
+      "passed": true,
+      "detail": "Synthetic PDF pages=1, blocks=2"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Synthetic text/Markdown parser & line provenance",
+      "status": "PASS",
+      "passed": true,
+      "detail": "Markdown blocks=3 with line provenance"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "No silent truncation & limit enforcement",
+      "status": "PASS",
+      "passed": true,
+      "detail": "Oversized content refused without silent truncation"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Permission blocking & subprocess timeout enforcement",
+      "status": "PASS",
+      "passed": true,
+      "detail": "unknown_blocked=True, subprocess_timeout_killed=True"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Filesystem containment & path traversal safety",
+      "status": "PASS",
+      "passed": true,
+      "detail": "Traversal rejected and candidate_review/ isolated"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Existing ML safety & isolation restrictions",
+      "status": "PASS",
+      "passed": true,
+      "detail": "ML research disabled locally, clinical_use_allowed=False, 0 network requests"
+    },
+    {
+      "section": "OFFLINE",
+      "name": "Existing production, ML, registry & raw file preservation",
+      "status": "PASS",
+      "passed": true,
+      "detail": "107/107 baseline production, ML, registry, metadata & raw files unchanged"
+    },
+    {
+      "section": "LIVE_ARTIFACTS",
+      "name": "Extraction manifest, provenance, attribution & raw SHA256 integrity",
+      "status": "PASS",
+      "passed": true,
+      "detail": "collected=20, PASS=16, REVIEW_REQUIRED=4, BLOCKED=0, FAILED=0"
+    },
+    {
+      "section": "LIVE_ARTIFACTS",
+      "name": "Candidate-review isolation & zero unauthorized ingestion",
+      "status": "PASS",
+      "passed": true,
+      "detail": "pending=20, approved=0, eligible=0, no chunks/indexes/production ingestion"
+    }
+  ],
+  "extraction_summary": {
+    "total_collected_documents": 20,
+    "documents_permitted_for_extraction": 20,
+    "successfully_extracted_pass": 16,
+    "documents_requiring_technical_review": 4,
+    "blocked_documents": 0,
+    "failed_extractions": 0,
+    "html_documents_extracted": 20,
+    "pdf_documents_extracted": 0,
+    "text_documents_extracted": 0,
+    "total_extracted_characters": 137646,
+    "total_extracted_words": 21928,
+    "total_content_blocks": 709,
+    "total_headings": 180,
+    "total_paragraphs": 406,
+    "total_lists": 94,
+    "total_tables": 1,
+    "total_warning_blocks": 24,
+    "total_reference_blocks": 4,
+    "pending_clinical_reviews": 20,
+    "approved_clinical_reviews": 0,
+    "eligible_for_production_ingestion": 0,
+    "clinical_use_allowed": false,
+    "patient_facing_allowed": false
+  },
+  "safety": {
+    "external_network_requests": 0,
+    "gemini_api_requests": 0,
+    "live_ml_prediction_requests": 0,
+    "embedding_models_downloaded": 0,
+    "embeddings_generated": 0,
+    "vector_indexes_created": 0,
+    "real_patient_data_used": false,
+    "clinical_use_allowed": false,
+    "patient_facing_rag_allowed": false,
+    "existing_ml_models_modified": false
+  }
+}

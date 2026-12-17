@@ -1,0 +1,87 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "niddk_ckd_nutrition",
+    "discovery": {
+        "source_id": "niddk_ckd_nutrition",
+        "organization_id": "niddk",
+        "document_title": "Healthy Eating for Adults with Chronic Kidney Disease",
+        "document_type": "html",
+        "source_url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+        "official_document_url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+        "publication_date": null,
+        "last_updated_date": null,
+        "document_version": null,
+        "language": "en",
+        "medical_domains": [
+            "chronic_kidney_disease",
+            "general_nutrition"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United States",
+        "license_reference": "NIDDK Public Domain (U.S. Government Work)",
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "usage_permission_status": "VERIFIED_ALLOWED",
+        "discovery_date": "2026-12-17",
+        "relevance_notes": "Last Reviewed January 2025 (exact day not stated on page). Covers sodium, protein, potassium, and phosphorus precautions in CKD.",
+        "known_limitations": [
+            "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+            "Exact publication day not specified on page (month/year only: January 2025)."
+        ]
+    },
+    "license_evidence": {
+        "source_id": "niddk_ckd_nutrition",
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "license_reference": "NIDDK Public Domain (U.S. Government Work)",
+        "license_evidence_url": "https://www.niddk.nih.gov/copyright",
+        "verified_date": "2026-12-17",
+        "attribution_text": "Source: National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), NIH.",
+        "commercial_use_allowed": true,
+        "redistribution_allowed": true,
+        "restrictions": [
+            "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+            "Exact publication day not specified on page (month/year only: January 2025)."
+        ],
+        "notes": "Verified directly against https://www.niddk.nih.gov/copyright."
+    },
+    "usage_permission": {
+        "source_id": "niddk_ckd_nutrition",
+        "public_reading_permitted": true,
+        "local_download_permitted": true,
+        "local_storage_permitted": true,
+        "text_extraction_permitted": true,
+        "indexing_embedding_permitted": true,
+        "rag_processing_permitted": true,
+        "quotation_permitted": true,
+        "redistribution_permitted": true,
+        "commercial_use_permitted": true,
+        "download_permission_status": "VERIFIED_ALLOWED",
+        "rag_permission_status": "VERIFIED_ALLOWED",
+        "attribution_required": true,
+        "attribution_text": "Source: National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), NIH.",
+        "missing_permissions": [],
+        "restrictions": [
+            "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+            "Exact publication day not specified on page (month/year only: January 2025)."
+        ]
+    },
+    "download_result": {
+        "source_id": "niddk_ckd_nutrition",
+        "source_url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+        "final_url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+        "status": "DOWNLOADED",
+        "http_status": 200,
+        "content_type": "text/html",
+        "resolved_ip": "2603:1061:14:150::1",
+        "local_file_path": "raw/niddk_ckd_nutrition.html",
+        "file_size_bytes": 64886,
+        "decompressed_size_bytes": 64886,
+        "file_sha256": "9e3550effba5444f3c5d681de551175b01eba7af7d2b0fba89fc808d331d04cb",
+        "redirect_count": 0,
+        "downloaded_at_utc": "2026-12-17T01:01:02.666892+00:00",
+        "error_reason": null
+    },
+    "verified_file_sha256": "9e3550effba5444f3c5d681de551175b01eba7af7d2b0fba89fc808d331d04cb",
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

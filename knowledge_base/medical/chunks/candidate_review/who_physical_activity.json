@@ -1,0 +1,1048 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "who_physical_activity",
+    "chunk_count": 17,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "who_physical_activity_chk_0000_ee86d6c3",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0000_96bb2a92",
+            "heading_path": [
+                "Physical activity"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "who_physical_activity_blk_0000",
+                "who_physical_activity_blk_0001"
+            ],
+            "original_source_locations": [
+                "html:#content h1",
+                "html:.sf-item-header-wrapper .timestamp"
+            ],
+            "chunk_text": "[Physical activity]\n4 November 2026",
+            "character_count": 35,
+            "word_count": 5,
+            "estimated_token_count": 11,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [
+                "4 November 2026"
+            ],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "448767df2f4308e7b1dfca9d3ed4e1445e72896be784448c9f7adb1ecb3d63ec",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0001_e412b7a6",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0001_5efd14a7",
+            "heading_path": [
+                "Physical activity",
+                "Key facts"
+            ],
+            "chunk_index": 1,
+            "original_block_ids": [
+                "who_physical_activity_blk_0002",
+                "who_physical_activity_blk_0003"
+            ],
+            "original_source_locations": [
+                "html:h2[2]",
+                "html:ul[3]"
+            ],
+            "chunk_text": "[Physical activity > Key facts]\n- Regular physical activity provides significant physical and mental health benefits.\n- In adults, physical activity contributes to prevention and management of noncommunicable diseases such as cardiovascular diseases, cancer and diabetes and reduces symptoms of depression and anxiety, enhances brain health, and can improve overall well-being.\n- In children and adolescents, physical activity promotes bone health, encourages healthy growth and development of muscle, and improves motor and cognitive development.\n- Thirty-one percent of adults and 86% of adolescents do not meet the recommended levels of physical activity.\n- The global target is a 15% relative reduction in physical inactivity among adults and adolescents by 2030, compared with 2010 levels.\n- Physical inactivity is projected to cost public health care systems nearly US$ 300 billion between 2020 and 2030, equivalent to about US$ 27 billion every year.",
+            "character_count": 957,
+            "word_count": 141,
+            "estimated_token_count": 248,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "7c921f80eff8a35c55fe1afd0e2a5fbe845c4e6bceb0d64cab3a3433652d0d4a",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0002_d7ebf963",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0002_c6d0fcd6",
+            "heading_path": [
+                "Physical activity",
+                "Overview"
+            ],
+            "chunk_index": 2,
+            "original_block_ids": [
+                "who_physical_activity_blk_0004",
+                "who_physical_activity_blk_0005"
+            ],
+            "original_source_locations": [
+                "html:h2[5]",
+                "html:p[6]"
+            ],
+            "chunk_text": "[Physical activity > Overview]\nWHO defines physical activity as any bodily movement produced by skeletal muscles that requires energy expenditure. Physical activity refers to all movement including during leisure time, for transport to get to and from places, or as part of a person’s work or domestic activities. Both moderate- and vigorous-intensity physical activity improve health. Popular ways to be active include walking, cycling, wheeling, sports, active recreation and play, and can be done at any level of skill and for enjoyment by everybody.",
+            "character_count": 553,
+            "word_count": 84,
+            "estimated_token_count": 145,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "9056ff43a9c9febe6303cb5841ddb637f7dee8de8568f4c1a747bd454890f6a2",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0003_95cb6764",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0002_c6d0fcd6",
+            "heading_path": [
+                "Physical activity",
+                "Overview"
+            ],
+            "chunk_index": 3,
+            "original_block_ids": [
+                "who_physical_activity_blk_0006",
+                "who_physical_activity_blk_0007"
+            ],
+            "original_source_locations": [
+                "html:p[7]",
+                "html:p[8]"
+            ],
+            "chunk_text": "[Physical activity > Overview]\nPhysical activity is beneficial to health and well-being and conversely, physical inactivity increases risk for noncommunicable diseases (NCDs) and other poor health outcomes. Together, physical inactivity and sedentary behaviours are contributing to the rise in NCDs and placing a burden on health-care systems.\n\nImproving levels of physical activity will benefit health and well-being and contribute to attainment of global NCD targets and a number of the Sustainable Development Goals. However, this will require increased commitments and investments by Member States; innovation and contributions from non-State actors; cross sector coordination and collaboration; and ongoing guidance and monitoring from WHO.",
+            "character_count": 745,
+            "word_count": 102,
+            "estimated_token_count": 191,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "678766e2458c16238f1f687d53a94ecf06d55b9ee9bbf81a06246cd4af894a8a",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0004_61b3e9fd",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0003_07f23382",
+            "heading_path": [
+                "Physical activity",
+                "Benefits of physical activity and risks of sedentary behaviour and inactivity"
+            ],
+            "chunk_index": 4,
+            "original_block_ids": [
+                "who_physical_activity_blk_0008",
+                "who_physical_activity_blk_0009",
+                "who_physical_activity_blk_0010"
+            ],
+            "original_source_locations": [
+                "html:h2[9]",
+                "html:p[10]",
+                "html:ul[11]"
+            ],
+            "chunk_text": "[Physical activity > Benefits of physical activity and risks of sedentary behaviour and inactivity]\nPhysical inactivity is one of the leading risk factors for noncommunicable diseases mortality. People who are insufficiently active have a 20–30% increased risk of death compared to people who are sufficiently active. Regular physical activity is associated with:\n- in children and adolescents , improved physical fitness, cardiometabolic health, bone health, cognitive outcomes, mental health and reduced body fat;\n- in adults and older adults , reduced risk of all-cause mortality, risk of cardiovascular disease mortality, incident hypertension, incident site-specific cancers, incident type-2 diabetes, and falls and improved mental health, cognitive health, sleep and measures of body fat; and",
+            "character_count": 798,
+            "word_count": 113,
+            "estimated_token_count": 210,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "235ac1917bb7038771defc3c959af778a1ea5e530270bd0e5c6865c286d8d390",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0005_2979bf5a",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0003_07f23382",
+            "heading_path": [
+                "Physical activity",
+                "Benefits of physical activity and risks of sedentary behaviour and inactivity"
+            ],
+            "chunk_index": 5,
+            "original_block_ids": [
+                "who_physical_activity_blk_0008",
+                "who_physical_activity_blk_0009",
+                "who_physical_activity_blk_0010"
+            ],
+            "original_source_locations": [
+                "html:h2[9]",
+                "html:p[10]",
+                "html:ul[11]"
+            ],
+            "chunk_text": "[Physical activity > Benefits of physical activity and risks of sedentary behaviour and inactivity]\nPhysical inactivity is one of the leading risk factors for noncommunicable diseases mortality. People who are insufficiently active have a 20–30% increased risk of death compared to people who are sufficiently active. Regular physical activity is associated with:\n- for pregnant and post-partum women , decreased risk of pre-eclampsia, gestational hypertension, gestational diabetes, excessive gestational weight gain, delivery complications, postpartum depression and newborn complications. Physical activity has no adverse effects on birthweight or increased risk of stillbirth.",
+            "character_count": 680,
+            "word_count": 91,
+            "estimated_token_count": 184,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "7bf004bfa6a4e45b9e88cc305e1d60653e47b93ddbab1679ce8b86efc7ddd487",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0006_b00c91f9",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0003_07f23382",
+            "heading_path": [
+                "Physical activity",
+                "Benefits of physical activity and risks of sedentary behaviour and inactivity"
+            ],
+            "chunk_index": 6,
+            "original_block_ids": [
+                "who_physical_activity_blk_0011",
+                "who_physical_activity_blk_0012"
+            ],
+            "original_source_locations": [
+                "html:p[12]",
+                "html:ul[13]"
+            ],
+            "chunk_text": "[Physical activity > Benefits of physical activity and risks of sedentary behaviour and inactivity]\nSedentary behaviour is any period of low-energy expenditure while awake such as sitting, reclining or lying. Lives are becoming increasingly sedentary through the use of motorized transport and the increased use of screens for work, education and recreation. Evidence shows higher amounts of sedentary behaviour are associated with the following poor health outcomes:\n- in children and adolescents, increased adiposity, poorer cardiometabolic health, fitness, and behavioural conduct/pro-social behaviour, and reduced sleep duration; and\n- in adults, increased all-cause mortality, cardiovascular disease mortality and cancer mortality and incidence of cardiovascular disease, cancer and type-2 diabetes.",
+            "character_count": 804,
+            "word_count": 108,
+            "estimated_token_count": 220,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "ba05d9b6c11f11e23c942b260dde2bc86801ebb1577414b22b51eb58d705933e",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0007_42f0660d",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0004_81a10552",
+            "heading_path": [
+                "Physical activity",
+                "How much physical activity is recommended?"
+            ],
+            "chunk_index": 7,
+            "original_block_ids": [
+                "who_physical_activity_blk_0013",
+                "who_physical_activity_blk_0014"
+            ],
+            "original_source_locations": [
+                "html:h2[14]",
+                "html:p[15]"
+            ],
+            "chunk_text": "[Physical activity > How much physical activity is recommended?]\nThe WHO Global guidelines on physical activity and sedentary behaviour provide recommendations for children (aged 5 years and up), adolescents, adults, older adults, pregnant and post-partum women, and people living with chronic conditions and disabilities. The recommendations detail the amount of physical activity (frequency, intensity and duration) required to offer significant health benefits and to reduce health risks. The guidelines highlight that any amount of physical activity is better than none; all physical activity counts; all age groups should limit the amount of time being sedentary; and muscle strengthening benefits everyone.",
+            "character_count": 712,
+            "word_count": 100,
+            "estimated_token_count": 177,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "11d4ba0681c21bd6583931dacbb686f3962373a3404ba35bb34fbc448bceaf9c",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0008_e6406b9f",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0004_81a10552",
+            "heading_path": [
+                "Physical activity",
+                "How much physical activity is recommended?"
+            ],
+            "chunk_index": 8,
+            "original_block_ids": [
+                "who_physical_activity_blk_0015",
+                "who_physical_activity_blk_0016"
+            ],
+            "original_source_locations": [
+                "html:p[16]",
+                "html:p[17]"
+            ],
+            "chunk_text": "[Physical activity > How much physical activity is recommended?]\nThe WHO Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age provide recommendations on the amount of time in a 24-hour day that young children, under 5 years of age, should spend being physically active or sleeping for their health and well-being, and the maximum recommended time these children should spend on screen-based sedentary activities or time restrained.\n\nAn infographic summarizes the current WHO guidelines on physical activity and sedentary behaviour for all age groups. WHO develops guidelines through an arduous process of reviewing scientific evidence and expert consultations. Preparations are already underway for the next guidelines, anticipated for publication in 2030.",
+            "character_count": 800,
+            "word_count": 117,
+            "estimated_token_count": 206,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "5605ba182d13d9ed6bbb3520ff6ab515e00c33a96f39506e5b2e8f09d7cedfc7",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0009_518c4572",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0005_65fb1cae",
+            "heading_path": [
+                "Physical activity",
+                "Levels of physical inactivity globally"
+            ],
+            "chunk_index": 9,
+            "original_block_ids": [
+                "who_physical_activity_blk_0017",
+                "who_physical_activity_blk_0018",
+                "who_physical_activity_blk_0019"
+            ],
+            "original_source_locations": [
+                "html:h2[18]",
+                "html:p[19]",
+                "html:p[20]"
+            ],
+            "chunk_text": "[Physical activity > Levels of physical inactivity globally]\nWHO regularly monitors trends in physical inactivity. A recent study (1) found that nearly one third (31%) of the world’s adult population – 1.8 billion adults – are physically inactive. That is, they do not meet the global recommendations of at least 150 minutes of moderate-intensity physical activity per week. This is an increase of five percentage points between 2010 and 2022. If this trend continues, the proportion of adults not meeting recommended levels of physical activity is projected to rise to 35% by 2030.\n\nGlobally, there are notable age and gender differences in levels of physical inactivity.",
+            "character_count": 672,
+            "word_count": 106,
+            "estimated_token_count": 182,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "7194cd9b495abf14dffcfd442e5883a39e42a73c6669cacd4c11195d83c6eeb9",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0010_e2229748",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0005_65fb1cae",
+            "heading_path": [
+                "Physical activity",
+                "Levels of physical inactivity globally"
+            ],
+            "chunk_index": 10,
+            "original_block_ids": [
+                "who_physical_activity_blk_0020"
+            ],
+            "original_source_locations": [
+                "html:ul[21]"
+            ],
+            "chunk_text": "[Physical activity > Levels of physical inactivity globally]\nGlobally, there are notable age and gender differences in levels of physical inactivity.\n\n- Women are less active than men by an average of five percentage points. This has not changed since 2000.\n- After 60 years of age physical inactivity levels increase in both men and women.\n- Globally, one in four adolescents aged 11–17 years reported no active days (defined as days on which they accumulated at least 60 minutes of moderate-to-vigorous physical activity) in the last week – that is 240 million adolescents missing out on the health benefits of regular physical activity (2) . Eighty-six percent of adolescents (aged 11–17 years) had less than seven active days in the last week.\n- Adolescent girls were less active than adolescent boys, with 28% vs. 22%, reporting no active days.",
+            "character_count": 849,
+            "word_count": 140,
+            "estimated_token_count": 225,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "who_physical_activity_chk_0009_518c4572",
+                "overlap_estimated_tokens": 22,
+                "overlap_preview": "Globally, there are notable age and gender differences in levels of physical inactivity."
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "0301ca0b6f89aee3420dba66d5e48485801f7fcdc3464e1c233abdcd87a50182",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0011_607d3c80",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0005_65fb1cae",
+            "heading_path": [
+                "Physical activity",
+                "Levels of physical inactivity globally"
+            ],
+            "chunk_index": 11,
+            "original_block_ids": [
+                "who_physical_activity_blk_0021"
+            ],
+            "original_source_locations": [
+                "html:p[22]"
+            ],
+            "chunk_text": "[Physical activity > Levels of physical inactivity globally]\nMany different factors can determine how active people are and the overall levels of physical activity in different population groups. These factors can be related to the individual or wider social, cultural, environmental and economic determinants that influence access and opportunities to be active in safe and enjoyable ways.",
+            "character_count": 390,
+            "word_count": 57,
+            "estimated_token_count": 99,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "6eb163ff82e4d7b5509b1b83692ce49f5d408bce26b1f23a9df18a792926edee",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0012_6e5d9266",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0006_04419a9b",
+            "heading_path": [
+                "Physical activity",
+                "How Member States can increase levels of physical activity"
+            ],
+            "chunk_index": 12,
+            "original_block_ids": [
+                "who_physical_activity_blk_0022",
+                "who_physical_activity_blk_0023"
+            ],
+            "original_source_locations": [
+                "html:h2[23]",
+                "html:p[24]"
+            ],
+            "chunk_text": "[Physical activity > How Member States can increase levels of physical activity]\nThe WHO Global action plan on physical activity provides policy recommendations for countries and communities to promote physical activity and ensure everyone has more opportunities to be regularly active. Examples of these recommendations include policies that ensure access to walking, cycling and non-motorized transport; that increase physical activity opportunities in schools, workplaces, child-care centres and in health-care service delivery; and that increase accessibility and availability of community sports and public open spaces.",
+            "character_count": 624,
+            "word_count": 84,
+            "estimated_token_count": 155,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "a18448bbc59fe0dc9b1d6ecd407dc0a5f092ddbb98dc76c2071899f49017afd6",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0013_4f58f196",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0006_04419a9b",
+            "heading_path": [
+                "Physical activity",
+                "How Member States can increase levels of physical activity"
+            ],
+            "chunk_index": 13,
+            "original_block_ids": [
+                "who_physical_activity_blk_0024"
+            ],
+            "original_source_locations": [
+                "html:p[25]"
+            ],
+            "chunk_text": "[Physical activity > How Member States can increase levels of physical activity]\nImplementing effective policies to increase levels of physical activity requires a collective effort, coordinated across multiple government departments at all levels, including health, transport, education, employment, sport and recreation, and urban planning. It also demands national and local engagement from nongovernmental organizations, various sectors, stakeholders and disciplines to support the implementation of policies and solutions that are appropriate to a country’s cultural and social environment. Priority should be given to policy actions that address disparities in levels of physical activity, promoting, enabling and encouraging physical activity for all.",
+            "character_count": 758,
+            "word_count": 100,
+            "estimated_token_count": 196,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "4303f0b0df56168a32ca19593a54a5860f7d3b2022dc18628e4bc936a5594e65",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0014_ecd16216",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0007_e06533e4",
+            "heading_path": [
+                "Physical activity",
+                "WHO response"
+            ],
+            "chunk_index": 14,
+            "original_block_ids": [
+                "who_physical_activity_blk_0025",
+                "who_physical_activity_blk_0026",
+                "who_physical_activity_blk_0027"
+            ],
+            "original_source_locations": [
+                "html:h2[26]",
+                "html:p[27]",
+                "html:ul[28]"
+            ],
+            "chunk_text": "[Physical activity > WHO response]\nWHO supports countries and stakeholders to implement the recommended actions by:\n- developing global policies, guidelines and technical guidance based on the best available evidence;\n- supporting countries to strengthen national policies, programmes and multisectoral action to promote physical activity;\n- providing practical tools, training and capacity-building resources to support implementation across settings and populations;\n- convening and coordinating partners across sectors, including health, sport, transport, education and urban planning, to create environments that support active lives; and\n- strengthening surveillance, monitoring progress towards global targets, and advancing the evidence base, including through innovations such as wearable technologies and international research collaborations.",
+            "character_count": 852,
+            "word_count": 107,
+            "estimated_token_count": 228,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "816084c72d7c5b0111d600982d66ee43a1ac3fbdb8c1965bb10d3550911e6ec5",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0015_428fab37",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0007_e06533e4",
+            "heading_path": [
+                "Physical activity",
+                "WHO response"
+            ],
+            "chunk_index": 15,
+            "original_block_ids": [
+                "who_physical_activity_blk_0028",
+                "who_physical_activity_blk_0029"
+            ],
+            "original_source_locations": [
+                "html:p[29]",
+                "html:p[32]"
+            ],
+            "chunk_text": "[Physical activity > WHO response]\nWHO supports countries and stakeholders to implement the recommended actions by developing global policy guidance and guidelines, underpinned by latest evidence and consensus, to help countries develop appropriate policies, investment cases and financing mechanisms.\n\nReferences",
+            "character_count": 313,
+            "word_count": 40,
+            "estimated_token_count": 83,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "09b039d3d7568b53d9f4be009495a6e1f2f91928e5976cbb65a140969a379bbf",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_physical_activity_chk_0016_b50fcecc",
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-11-04",
+            "last_updated_date": "2026-11-04",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_physical_activity_sec_0007_e06533e4",
+            "heading_path": [
+                "Physical activity",
+                "WHO response"
+            ],
+            "chunk_index": 16,
+            "original_block_ids": [
+                "who_physical_activity_blk_0030"
+            ],
+            "original_source_locations": [
+                "html:ol[33]"
+            ],
+            "chunk_text": "[Physical activity > WHO response]\nReferences\n\n1. Strain T, Flaxman S, Guthold R, Semenova E, Cowan M, Riley LM, et al. National, regional and global trends in insufficient physical activity among adults from 2000 to 2022: A pooled analysis of 507 surveys with 5.7 million participants. Lancet Glob Health. 2024; Published online June 25, 2024. https://doi.org/10.1016/S2214-109X(24)00150-5\n2. Strain T, Flaxman SR, Ricardo LIC, Guthold R, Riley LM, Cowan M, et al. National, regional, and global trends in adolescent physical activity from 2010 to 2025: A pooled analysis of 389 surveys with 3.2 million participants from 140 countries. Lancet Global Health. 2026; https://doi.org/10.1016/j.langlo.2026.104099 .",
+            "character_count": 712,
+            "word_count": 103,
+            "estimated_token_count": 221,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "who_physical_activity_chk_0015_428fab37",
+                "overlap_estimated_tokens": 3,
+                "overlap_preview": "References"
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "extracted_document_sha256": "be3a0d43b369f5eaa9a3bcd5992f3e42de6c9bbd9e64193efc4836cc87752552",
+            "chunk_sha256": "34f60f87f17b3e0f390728caa81abb7226dc98fd3a0d932bf6af733362a133d2",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

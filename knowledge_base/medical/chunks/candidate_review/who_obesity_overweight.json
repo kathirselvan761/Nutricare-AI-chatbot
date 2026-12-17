@@ -1,0 +1,1861 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "who_obesity_overweight",
+    "chunk_count": 30,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "who_obesity_overweight_chk_0000_9c4b8372",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0000_3defea68",
+            "heading_path": [
+                "Obesity and overweight"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0000",
+                "who_obesity_overweight_blk_0001",
+                "who_obesity_overweight_blk_0002",
+                "who_obesity_overweight_blk_0003"
+            ],
+            "original_source_locations": [
+                "html:#content h1",
+                "html:.sf-item-header-wrapper .timestamp",
+                "html:p[2]",
+                "html:ul[3]"
+            ],
+            "chunk_text": "[Obesity and overweight]\n7 October 2026\n\nKey facts\n\n- In 2024, 1 in 7 people (1.1 billion) in the world were living with obesity.\n- Worldwide adult obesity has more than doubled since 1990, and adolescent obesity has quadrupled.\n- In 2024, 45% of adults 18 years and over (2.6 billion) were overweight. Of these, 940 million were living with obesity (16% of all adults).\n- In 2024, 35 million children under the age of 5 were overweight.\n- In 2024, 400 million children and adolescents aged 5–19 years were overweight, including 170 million who were living with obesity.",
+            "character_count": 570,
+            "word_count": 99,
+            "estimated_token_count": 165,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [
+                "7 October 2026"
+            ],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "ea1eeb5e239a1bcbbff29f08e356b74f501d108e91ddb5eda4dc265c99b445f3",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0001_9c347b91",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0001_40b39395",
+            "heading_path": [
+                "Obesity and overweight",
+                "Overview"
+            ],
+            "chunk_index": 1,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0004",
+                "who_obesity_overweight_blk_0005",
+                "who_obesity_overweight_blk_0006",
+                "who_obesity_overweight_blk_0007"
+            ],
+            "original_source_locations": [
+                "html:h2[5]",
+                "html:p[6]",
+                "html:p[7]",
+                "html:p[8]"
+            ],
+            "chunk_text": "[Obesity and overweight > Overview]\nObesity is a chronic disease affecting 1.1 billion people worldwide (1) .\n\nIt is driven by complex interactions between environmental, social, biological and behavioural determinants. The global rise of obesity is contributing to the increasing burden of type 2 diabetes, cardiovascular disease, liver and kidney disease, and several cancers (3) .\n\nObesity affects people in all regions of the world and has risen alongside improvements in food security, socioeconomic development and major changes in diets, physical activity patterns, and broader social and behavioural norms. Together, these shifts have created environments that promote unhealthy weight gain and make prevention and treatment more difficult. As a result, obesity has become a major global public health challenge.",
+            "character_count": 820,
+            "word_count": 119,
+            "estimated_token_count": 213,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "6d0781a0d89b99cc2fc310e76b24eb3220d8ec5f6562dadfe572b725b7a1b109",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0002_cb477497",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0001_40b39395",
+            "heading_path": [
+                "Obesity and overweight",
+                "Overview"
+            ],
+            "chunk_index": 2,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0008",
+                "who_obesity_overweight_blk_0009"
+            ],
+            "original_source_locations": [
+                "html:p[9]",
+                "html:p[10]"
+            ],
+            "chunk_text": "[Obesity and overweight > Overview]\nAs a result, obesity has become a major global public health challenge.\n\nA diagnosis of overweight or obesity is made by measuring a person’s weight and height and by calculating their body mass index (BMI): weight (kg)/height² (m²). Other measures, such as waist circumference, can also be used to identify overweight or obesity.\n\nThe BMI categories for defining overweight and obesity vary by age and sex for adults, adolescents, children and infants.",
+            "character_count": 489,
+            "word_count": 77,
+            "estimated_token_count": 136,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "who_obesity_overweight_chk_0001_9c347b91",
+                "overlap_estimated_tokens": 17,
+                "overlap_preview": "As a result, obesity has become a major global public health challenge."
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "83501bb511a1d6e8c03cd2ed2e0a0519ae14062b3eb62239ac429226d77c3ceb",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0003_0cea79f7",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0002_58f7b2bd",
+            "heading_path": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity"
+            ],
+            "chunk_index": 3,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0010",
+                "who_obesity_overweight_blk_0011"
+            ],
+            "original_source_locations": [
+                "html:h2[11]",
+                "html:p[12]"
+            ],
+            "chunk_text": "[Obesity and overweight > Definition of overweight and obesity]\nWHO defines overweight and obesity as outlined below.",
+            "character_count": 117,
+            "word_count": 17,
+            "estimated_token_count": 33,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "6807b6e17fa6d8dadf8b355fa53e7dacab6d4697b2346870ae073aab021bde65",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0004_dff6c872",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0003_20bd738b",
+            "heading_path": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Adults"
+            ],
+            "chunk_index": 4,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0012",
+                "who_obesity_overweight_blk_0013"
+            ],
+            "original_source_locations": [
+                "html:h3[13]",
+                "html:ul[14]"
+            ],
+            "chunk_text": "[Obesity and overweight > Definition of overweight and obesity > Adults]\n- overweight is a BMI greater than or equal to 25; and\n- obesity is a BMI greater than or equal to 30.",
+            "character_count": 175,
+            "word_count": 34,
+            "estimated_token_count": 51,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "9f6d939adb60007faa744f5ae9743f4c0dcc2150cd06844a7942bfdb74abb109",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0005_2f243552",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0004_d5446c65",
+            "heading_path": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Children"
+            ],
+            "chunk_index": 5,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0014",
+                "who_obesity_overweight_blk_0015"
+            ],
+            "original_source_locations": [
+                "html:h3[15]",
+                "html:p[16]"
+            ],
+            "chunk_text": "[Obesity and overweight > Definition of overweight and obesity > Children]\nFor children, age needs to be considered when defining overweight and obesity.",
+            "character_count": 153,
+            "word_count": 23,
+            "estimated_token_count": 43,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "592361dde1db22af52800bbf3570599c7da5191ea5a7b92eb5f75c5bac2d0271",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0006_1aad46ad",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0005_15fc5577",
+            "heading_path": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Children and adolescents aged 5–19 years"
+            ],
+            "chunk_index": 6,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0016",
+                "who_obesity_overweight_blk_0017",
+                "who_obesity_overweight_blk_0018"
+            ],
+            "original_source_locations": [
+                "html:h3[18]",
+                "html:ul[19]",
+                "html:p[20]"
+            ],
+            "chunk_text": "[Obesity and overweight > Definition of overweight and obesity > Children and adolescents aged 5–19 years]\n- overweight is BMI-for-age greater than 1 standard deviation above the WHO Growth Reference median; and\n- obesity is greater than 2 standard deviations above the WHO Growth Reference median.\n\nCharts and tables: WHO growth reference for children aged between 5–19 years",
+            "character_count": 376,
+            "word_count": 58,
+            "estimated_token_count": 103,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "04acc227abedc71976bd7b59c4cfcead9693c92ce5d7b4019d38977242b88f76",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0007_d9a9b8d6",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0006_f6861b7e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Children under 5 years of age"
+            ],
+            "chunk_index": 7,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0019",
+                "who_obesity_overweight_blk_0020",
+                "who_obesity_overweight_blk_0021"
+            ],
+            "original_source_locations": [
+                "html:h3[21]",
+                "html:ul[22]",
+                "html:p[23]"
+            ],
+            "chunk_text": "[Obesity and overweight > Definition of overweight and obesity > Children under 5 years of age]\n- overweight is weight-for-height greater than 2 standard deviations above WHO Child Growth Standards median; and\n- obesity is weight-for-height greater than 3 standard deviations above the WHO Child Growth Standards median.\n\nCharts and tables: WHO child growth standards for children aged under 5 years",
+            "character_count": 399,
+            "word_count": 61,
+            "estimated_token_count": 101,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "be102abe3d5070bb271347886d7b4a66af34f2654b5c3932db829f1395753a0d",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0008_552ae2b3",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0007_c0f7ae6a",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "chunk_index": 8,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0022",
+                "who_obesity_overweight_blk_0023",
+                "who_obesity_overweight_blk_0024"
+            ],
+            "original_source_locations": [
+                "html:h2[24]",
+                "html:p[25]",
+                "html:p[26]"
+            ],
+            "chunk_text": "[Obesity and overweight > Prevalence of overweight and obesity]\nIn 2024, 2.6 billion adults aged 18 years and older were overweight, including 940 million adults who were living with obesity (1) . This corresponds to 45% of adults aged 18 years and over (44% of men and 45% of women) who were overweight; this is an increase from 1990, when 25% of adults aged 18 years and over were overweight. Prevalence of overweight varied by region, from 32% in the WHO South-East Asia Region and the African Region to 68% in the Region of the Americas.\n\nAbout 16% of adults aged 18 years and older worldwide were living with obesity in 2024. The worldwide prevalence of obesity more than doubled between 1990 and 2024.",
+            "character_count": 707,
+            "word_count": 124,
+            "estimated_token_count": 191,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "e408c236c8080d6cf75d881cb50d3dc73acd9d108bf65a7fa66f3483ec125e03",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0009_127f2b46",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0007_c0f7ae6a",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "chunk_index": 9,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0025"
+            ],
+            "original_source_locations": [
+                "html:p[27]"
+            ],
+            "chunk_text": "[Obesity and overweight > Prevalence of overweight and obesity]\nThe worldwide prevalence of obesity more than doubled between 1990 and 2024.\n\nIn 2024, an estimated 35 million children under the age of 5 years were overweight (2) . Once considered a high-income country problem, overweight is on the rise in low- and middle-income countries. In Africa, the number of overweight children under 5 years has increased by nearly 12% since 2000. Almost half of the children under 5 years who were overweight in 2024 lived in Asia.",
+            "character_count": 524,
+            "word_count": 87,
+            "estimated_token_count": 146,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "who_obesity_overweight_chk_0008_552ae2b3",
+                "overlap_estimated_tokens": 22,
+                "overlap_preview": "The worldwide prevalence of obesity more than doubled between 1990 and 2024."
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "313f34c8cdb7b6e1df8a0ae9be9ea214cb19543a625985a55b9792e85b6b69bc",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0010_bbc79685",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0007_c0f7ae6a",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "chunk_index": 10,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0026",
+                "who_obesity_overweight_blk_0027"
+            ],
+            "original_source_locations": [
+                "html:p[28]",
+                "html:p[29]"
+            ],
+            "chunk_text": "[Obesity and overweight > Prevalence of overweight and obesity]\nAlmost half of the children under 5 years who were overweight in 2024 lived in Asia.\n\nIn 2024, 400 million children and adolescents aged 5–19 years were overweight. The prevalence of overweight (including obesity) among children and adolescents aged 5–19 has risen dramatically from just 8% in 1990 to 20% in 2024. The rise has occurred similarly among both boys and girls: in 2024, 19% of girls and 21% of boys were overweight.\n\nWhile just 2% of children and adolescents aged 5–19 were living with obesity in 1990 (31 million young people), by 2024, 8% of children and adolescents were living with obesity (170 million young people).",
+            "character_count": 698,
+            "word_count": 116,
+            "estimated_token_count": 200,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "who_obesity_overweight_chk_0009_127f2b46",
+                "overlap_estimated_tokens": 21,
+                "overlap_preview": "Almost half of the children under 5 years who were overweight in 2024 lived in Asia."
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "4e4a1e6aac3a6ac006de46529971cfba564bb8347dd71fd688c38dd31ab4394d",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0011_985406e9",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0007_c0f7ae6a",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "chunk_index": 11,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0028"
+            ],
+            "original_source_locations": [
+                "html:p[30]"
+            ],
+            "chunk_text": "[Obesity and overweight > Prevalence of overweight and obesity]\nObesity prevalence is currently increasing faster in low- and middle-income countries and in many rural populations worldwide than in the urban populations and high-income countries it was once associated with.",
+            "character_count": 274,
+            "word_count": 39,
+            "estimated_token_count": 74,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "d3cc18c0f016bdfc6c57b3d1303bd8d30595a07afdf01135f205a0021caae4b0",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0012_90cfcffe",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0008_0af4b4aa",
+            "heading_path": [
+                "Obesity and overweight",
+                "Causes of overweight and obesity"
+            ],
+            "chunk_index": 12,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0029",
+                "who_obesity_overweight_blk_0030"
+            ],
+            "original_source_locations": [
+                "html:h2[31]",
+                "html:p[32]"
+            ],
+            "chunk_text": "[Obesity and overweight > Causes of overweight and obesity]\nObesity is a chronic disease resulting from complex interactions between environmental and psychosocial influences and biological susceptibility.",
+            "character_count": 205,
+            "word_count": 26,
+            "estimated_token_count": 56,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "81cc315e11eb6d0e5bab111b58b8e8a84255f1427e651b72bbcfc05a439b94b4",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0013_f9814cee",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0008_0af4b4aa",
+            "heading_path": [
+                "Obesity and overweight",
+                "Causes of overweight and obesity"
+            ],
+            "chunk_index": 13,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0031"
+            ],
+            "original_source_locations": [
+                "html:p[33]"
+            ],
+            "chunk_text": "[Obesity and overweight > Causes of overweight and obesity]\nThe global health challenge of obesity is driven by increasingly obesogenic environments that limit access to healthy, affordable and sustainably produced foods; constrain opportunities for safe physical activity; and are shaped by market forces and inadequate legal and regulatory frameworks. These drivers are compounded by insufficient health system capacity to prevent, identify and manage obesity early. Addressing the challenge requires coordinated action across food systems, the built environment, regulatory and fiscal policies, and health systems to strengthen prevention, early diagnosis and multimodal chronic care including treatment, care and ongoing support.",
+            "character_count": 733,
+            "word_count": 99,
+            "estimated_token_count": 185,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "b57dc842dda41dd59fa8bd0d714be4acb0adc5063f25dde6a8384cbca0011ecb",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0014_af8f1aa7",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0008_0af4b4aa",
+            "heading_path": [
+                "Obesity and overweight",
+                "Causes of overweight and obesity"
+            ],
+            "chunk_index": 14,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0032"
+            ],
+            "original_source_locations": [
+                "html:p[34]"
+            ],
+            "chunk_text": "[Obesity and overweight > Causes of overweight and obesity]\nObesity is characterized by dysregulation of neurobiological and metabolic pathways involved in appetite, energy balance and adipose tissue function, with genetic variation influencing individual susceptibility.",
+            "character_count": 271,
+            "word_count": 34,
+            "estimated_token_count": 73,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "542fe17822844140f1aa324806282062418f86a0bf7cd1b4d18f23127b9e5616",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0015_ee490ef7",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0009_7b892f5b",
+            "heading_path": [
+                "Obesity and overweight",
+                "Health and economic consequences"
+            ],
+            "chunk_index": 15,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0033",
+                "who_obesity_overweight_blk_0034",
+                "who_obesity_overweight_blk_0035"
+            ],
+            "original_source_locations": [
+                "html:h2[35]",
+                "html:p[36]",
+                "html:p[37]"
+            ],
+            "chunk_text": "[Obesity and overweight > Health and economic consequences]\nThe health risks caused by overweight and obesity are increasingly well documented and understood.\n\nIn 2023, higher-than-optimal BMI caused an estimated 3.7 million deaths by increasing the number of deaths from diseases such as cardiovascular diseases, diabetes and cancers (3) .",
+            "character_count": 340,
+            "word_count": 49,
+            "estimated_token_count": 89,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "853128732c5919e26f7b5eebf8bd9e887377c19348cf7a92d66c73fbaaefc56f",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0016_e13a05b2",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0009_7b892f5b",
+            "heading_path": [
+                "Obesity and overweight",
+                "Health and economic consequences"
+            ],
+            "chunk_index": 16,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0036"
+            ],
+            "original_source_locations": [
+                "html:p[38]"
+            ],
+            "chunk_text": "[Obesity and overweight > Health and economic consequences]\nOverweight and obesity in childhood and adolescence adversely affect physical, mental and social well-being and should be identified and addressed as early as possible. They are associated with stigma, discrimination, bullying, poorer quality of life and impaired school performance. Without timely intervention, obesity often persists into adulthood, increasing the risk and accelerating the onset of noncommunicable diseases (NCDs), including type 2 diabetes and cardiovascular disease. Early prevention and effective treatment can reduce these long-term health risks and improve outcomes across the life course.",
+            "character_count": 674,
+            "word_count": 91,
+            "estimated_token_count": 171,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "0aeda63370f3faaefbaddea3e678a79490aeabfdd018acfa0312ee8779d69495",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0017_481196f1",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0010_bb3fb075",
+            "heading_path": [
+                "Obesity and overweight",
+                "Facing a double burden of malnutrition"
+            ],
+            "chunk_index": 17,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0037",
+                "who_obesity_overweight_blk_0038",
+                "who_obesity_overweight_blk_0039",
+                "who_obesity_overweight_blk_0040"
+            ],
+            "original_source_locations": [
+                "html:h2[40]",
+                "html:p[41]",
+                "html:p[42]",
+                "html:p[43]"
+            ],
+            "chunk_text": "[Obesity and overweight > Facing a double burden of malnutrition]\nMany low- and middle-income countries face a so-called double burden of malnutrition.\n\nWhile these countries continue to deal with the problems of infectious diseases and undernutrition, they are also experiencing a rapid upsurge in noncommunicable disease risk factors such as obesity and overweight.\n\nChildren in low- and middle-income countries are more vulnerable to inadequate pre-natal, infant and young child nutrition. At the same time, the children are exposed to high-fat, high-sugar, high-salt, energy-dense and micronutrient-poor foods, which tend to be lower in cost but also lower in nutrient quality. These dietary patterns, in conjunction with lower levels of physical activity, result in sharp increases in childhood obesity while undernutrition issues remain unsolved.",
+            "character_count": 852,
+            "word_count": 122,
+            "estimated_token_count": 219,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "ccaa813115a3fdf533f5a01c439dec41b9096a7915d4b0a7ec56dc0d27d4a058",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0018_da15946b",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0011_321a4f2e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "chunk_index": 18,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0041",
+                "who_obesity_overweight_blk_0042"
+            ],
+            "original_source_locations": [
+                "html:h2[44]",
+                "html:p[45]"
+            ],
+            "chunk_text": "[Obesity and overweight > Prevention and management]\nOverweight and obesity, as well as their related noncommunicable diseases, are largely preventable and manageable.",
+            "character_count": 167,
+            "word_count": 22,
+            "estimated_token_count": 47,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "96f4993f5699869282ffcbc6e91009415c5bce8436c9d1f942bf7fcef910b039",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0019_360c15fb",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0011_321a4f2e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "chunk_index": 19,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0043",
+                "who_obesity_overweight_blk_0044"
+            ],
+            "original_source_locations": [
+                "html:p[46]",
+                "html:ul[47]"
+            ],
+            "chunk_text": "[Obesity and overweight > Prevention and management]\nAt the individual level, the risk of overweight and obesity can be reduced through preventive actions taken throughout the life course, from before conception through older age. These include:\n- achieving a healthy weight before pregnancy and ensuring appropriate weight gain during pregnancy;\n- practising exclusive breastfeeding for the first 6 months of life and continuing breastfeeding up to 2 years of age or beyond;\n- supporting healthy eating, physical activity, good sleep, and limiting sedentary behaviour and screen time throughout childhood and adolescence;\n- limiting the consumption of sugar-sweetened beverages and energy-dense, nutrient-poor foods;\n- eating a healthy diet rich in fruits, vegetables, legumes, whole grains, and nuts, while limiting foods high in fats, sugars, and salt;\n- engaging in regular physical activity throughout life;",
+            "character_count": 912,
+            "word_count": 133,
+            "estimated_token_count": 242,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "47fccace3fbe8945c96f133e2de48e7c497eb190a7acdee8a98aa281e6074946",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0020_44b3af2a",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0011_321a4f2e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "chunk_index": 20,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0043",
+                "who_obesity_overweight_blk_0044"
+            ],
+            "original_source_locations": [
+                "html:p[46]",
+                "html:ul[47]"
+            ],
+            "chunk_text": "[Obesity and overweight > Prevention and management]\nAt the individual level, the risk of overweight and obesity can be reduced through preventive actions taken throughout the life course, from before conception through older age. These include:\n- getting adequate sleep and supporting emotional well-being; and\n- avoiding tobacco use and the harmful use of alcohol.",
+            "character_count": 366,
+            "word_count": 55,
+            "estimated_token_count": 98,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "45409c124fec13addf1d7fc8d66711ce6b29e6bacec32f541557b68f2d37c7ec",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0021_8724e0f4",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0011_321a4f2e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "chunk_index": 21,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0045",
+                "who_obesity_overweight_blk_0046"
+            ],
+            "original_source_locations": [
+                "html:p[48]",
+                "html:ul[49]"
+            ],
+            "chunk_text": "[Obesity and overweight > Prevention and management]\nHealth practitioners need to:\n- routinely assess weight status and identify overweight and obesity early;\n- provide evidence-based counselling on healthy diet, physical activity, sleep and other healthy behaviours to all;\n- assess obesity-related complications, comorbidities, hypertension, diabetes, disability, mental health and other NCD risk factors;\n- deliver or refer people with obesity to comprehensive, person-centred multimodal chronic care, including behavioural interventions, nutritional counselling, psychological support, pharmacological treatment, and metabolic and bariatric surgery, as appropriate;\n- develop individualized, long-term care plans with regular follow-up to improve cardiometabolic health, support sustained weight management, reduce obesity-related complications, and improve quality of life; and",
+            "character_count": 882,
+            "word_count": 108,
+            "estimated_token_count": 243,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "9d09644332b8b42df90285967a6158b6d23820e98aa148ea6e7fa12287724261",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0022_d26e26a6",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0011_321a4f2e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "chunk_index": 22,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0045",
+                "who_obesity_overweight_blk_0046"
+            ],
+            "original_source_locations": [
+                "html:p[48]",
+                "html:ul[49]"
+            ],
+            "chunk_text": "[Obesity and overweight > Prevention and management]\nHealth practitioners need to:\n- monitor treatment response, service coverage, quality of care and long-term health outcomes of treatment.",
+            "character_count": 190,
+            "word_count": 26,
+            "estimated_token_count": 54,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "c9f6a87880b2e3733ce4b1854440a76b902a5afc0ba30ea7703a0b1ea50c68a9",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0023_710c7acb",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0011_321a4f2e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "chunk_index": 23,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0047",
+                "who_obesity_overweight_blk_0048"
+            ],
+            "original_source_locations": [
+                "html:p[53]",
+                "html:ul[54]"
+            ],
+            "chunk_text": "[Obesity and overweight > Prevention and management]\nKey policy actions include:\n- structural, fiscal and regulatory measures to create healthy food environments that make healthier food options available, affordable and desirable;\n- actions across food systems, education, urban planning, transport and social protection to address the wider determinants of health and promote healthy eating and physical activity throughout the life course; and\n- health system responses that strengthen primary health care to identify risk, prevent, diagnose, treat and manage obesity and NCD through integrated, person-centred multimodal chronic care programmes.",
+            "character_count": 649,
+            "word_count": 89,
+            "estimated_token_count": 168,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "107aec90ff84689af0b0642ade865e73391b96664ca748c3b4cb4ce9c8da54d5",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0024_75d53f59",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0011_321a4f2e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "chunk_index": 24,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0049",
+                "who_obesity_overweight_blk_0050"
+            ],
+            "original_source_locations": [
+                "html:p[55]",
+                "html:ul[56]"
+            ],
+            "chunk_text": "[Obesity and overweight > Prevention and management]\nThe food industry can play a significant role in promoting healthy diets by:\n- reducing the fat, sugar and salt content of processed foods;\n- ensuring that healthy and nutritious choices are available and affordable to all consumers;\n- restricting marketing of foods high in sugars, salt and fats, especially those foods aimed at children and teenagers; and\n- ensuring the availability of healthy food choices and supporting regular physical activity practice in the workplace.",
+            "character_count": 530,
+            "word_count": 82,
+            "estimated_token_count": 142,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "de14cf9cd06577307342e5842d61176ea1fa703d7866c3109edb553c9e282831",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0025_ec86c412",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0012_c4f9a5ce",
+            "heading_path": [
+                "Obesity and overweight",
+                "WHO response"
+            ],
+            "chunk_index": 25,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0051",
+                "who_obesity_overweight_blk_0052",
+                "who_obesity_overweight_blk_0053",
+                "who_obesity_overweight_blk_0054"
+            ],
+            "original_source_locations": [
+                "html:h2[57]",
+                "html:p[58]",
+                "html:p[59]",
+                "html:p[60]"
+            ],
+            "chunk_text": "[Obesity and overweight > WHO response]\nWHO has recognized the urgent need to tackle the global health obesity challenge. WHO Member States have called for accelerated global action to address the double burden of malnutrition, including through effective prevention and management of obesity.\n\nWHO has developed a series of best buys for NCD prevention and management that are feasible, evidence-based and cost effective. The economic return on investment of healthy diet-related best buys is estimated at 14 times for every unit of currency invested.\n\nAlmost 9 out of 10 countries have adopted policy goals towards obesity reduction. Higher-income countries more often have adopted specific healthy diet-related best buys policies, and on a mandatory basis, than lower-income countries.",
+            "character_count": 788,
+            "word_count": 117,
+            "estimated_token_count": 200,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "79a16426a86021431c2bcbfa8c39e791351a3e5760202365800fd9a589e5fd58",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0026_2eb06ec8",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0012_c4f9a5ce",
+            "heading_path": [
+                "Obesity and overweight",
+                "WHO response"
+            ],
+            "chunk_index": 26,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0055"
+            ],
+            "original_source_locations": [
+                "html:p[61]"
+            ],
+            "chunk_text": "[Obesity and overweight > WHO response]\nIn 2022, Member States endorsed the WHO Acceleration Plan to Stop Obesity . It supports countries in transforming food and urban environments, creating knowledge, motivation and skills among the general population and people living with obesity, and strengthening health systems to expand equitable access to obesity prevention and treatment services. It has expanded to 34 frontrunner countries, representing 1.3 billion people and one third of the global population living with obesity.",
+            "character_count": 528,
+            "word_count": 77,
+            "estimated_token_count": 134,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "8e29fa7ef78dada8b99f5be96dbb046e9bece8af51fddf9f0ff8add4425cdb12",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0027_730aa008",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0012_c4f9a5ce",
+            "heading_path": [
+                "Obesity and overweight",
+                "WHO response"
+            ],
+            "chunk_index": 27,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0056",
+                "who_obesity_overweight_blk_0057"
+            ],
+            "original_source_locations": [
+                "html:p[62]",
+                "html:p[63]"
+            ],
+            "chunk_text": "[Obesity and overweight > WHO response]\nIn December 2025, WHO published the guideline on the use of glucagon-like peptide-1 (GLP-1) therapies for the treatment of obesity in adults . It supports their safe, equitable and appropriate inclusion as one component of multimodal chronic obesity care, alongside behavioural, nutritional, psychological and other evidence-based interventions.\n\nWHO is working alongside countries to prepare health systems to scale up comprehensive obesity chronic care programmes and support monitoring of service coverage, quality of care and health outcomes.",
+            "character_count": 586,
+            "word_count": 82,
+            "estimated_token_count": 166,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "ee4745af8cb7daf8e61292f22a55f3d28c71b7f37eb4cb61b6073a65c8b8572e",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0028_7482b09c",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0013_7675515e",
+            "heading_path": [
+                "Obesity and overweight",
+                "WHO response",
+                "References"
+            ],
+            "chunk_index": 28,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0058",
+                "who_obesity_overweight_blk_0059",
+                "who_obesity_overweight_blk_0060"
+            ],
+            "original_source_locations": [
+                "html:h3[65]",
+                "html:p[66]",
+                "html:p[67]"
+            ],
+            "chunk_text": "[Obesity and overweight > WHO response > References]\n1. NCD Risk Factor Collaboration (NCD-RisC). Obesity rise plateaus in developed nations and accelerates in developing nations. Nature 653, 510–518 (2026). https://doi.org/10.1038/s41586-026-10383-0\n\n2. United Nations Children’s Fund (UNICEF), World Health Organization, International Bank for Reconstruction and Development/The World Bank. Levels and trends in child malnutrition: Key Findings of the 2025 Edition of the Joint Child Malnutrition Estimates. Geneva: World Health Organization; 2025",
+            "character_count": 549,
+            "word_count": 70,
+            "estimated_token_count": 166,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "1dfd936f465db70721fc3681a38b57ad55e93c4f95e2c71a3c74d816711aabfd",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0029_8810a9c7",
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-10-07",
+            "last_updated_date": "2026-10-07",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_obesity_overweight_sec_0013_7675515e",
+            "heading_path": [
+                "Obesity and overweight",
+                "WHO response",
+                "References"
+            ],
+            "chunk_index": 29,
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0061",
+                "who_obesity_overweight_blk_0062"
+            ],
+            "original_source_locations": [
+                "html:p[68]",
+                "html:p[69]"
+            ],
+            "chunk_text": "[Obesity and overweight > WHO response > References]\nGeneva: World Health Organization; 2025\n\n3. GBD 2023 Disease and Injury and Risk Factor Collaborators. “Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023”. Lancet. 2025; 406:10513 1873.\n\n4. Okunogbe et al., “ Economic Impacts of Overweight and Obesity .” 2nd Edition with Estimates for 161 Countries. World Obesity Federation, 2022.",
+            "character_count": 593,
+            "word_count": 87,
+            "estimated_token_count": 180,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "who_obesity_overweight_chk_0028_7482b09c",
+                "overlap_estimated_tokens": 10,
+                "overlap_preview": "Geneva: World Health Organization; 2025"
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+            "chunk_sha256": "30be9d35ce8f746de93e345aeba43f8bcada1b00cbcec094993b92b8be1f83a0",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

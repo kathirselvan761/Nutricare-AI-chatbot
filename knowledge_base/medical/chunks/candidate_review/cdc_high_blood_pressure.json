@@ -1,0 +1,901 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "cdc_high_blood_pressure",
+    "chunk_count": 14,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0000_f2a889cc",
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_high_blood_pressure_sec_0000_76063d65",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Key points"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0000",
+                "cdc_high_blood_pressure_blk_0001",
+                "cdc_high_blood_pressure_blk_0002"
+            ],
+            "original_source_locations": [
+                "html:main h1",
+                "html:#heading-a5bipdqdow[2]",
+                "html:ul[4]"
+            ],
+            "chunk_text": "[About High Blood Pressure > Key points]\n- Blood pressure is the force of your blood pushing against the walls of your arteries as your heart pumps. High blood pressure is when that force is consistently too high.\n- Most people with high blood pressure, also called hypertension, have no signs or symptoms.\n- Measuring your blood pressure is the only way to know if you have high blood pressure.\n- High blood pressure can be managed through healthy lifestyle habits and taking medication as prescribed.",
+            "character_count": 502,
+            "word_count": 86,
+            "estimated_token_count": 121,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+            "chunk_sha256": "e732497206a45bc3b9ed99ffea0743c6e8c50a73dffb9340aebea798065d3fbf",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0001_21f71919",
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_high_blood_pressure_sec_0001_a3530834",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Overview"
+            ],
+            "chunk_index": 1,
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0003",
+                "cdc_high_blood_pressure_blk_0004"
+            ],
+            "original_source_locations": [
+                "html:#heading-hrkuy6jtks[10]",
+                "html:p[11]"
+            ],
+            "chunk_text": "[About High Blood Pressure > Overview]\nYour blood pressure changes throughout the day based on your activities. Normal blood pressure is less than 120/80 mm Hg. High blood pressure is consistently at or above 130/80 mm Hg. Having blood pressure consistently above normal may result in a diagnosis of high blood pressure.",
+            "character_count": 320,
+            "word_count": 52,
+            "estimated_token_count": 80,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+            "chunk_sha256": "070e34333ae46bda88e4d1a543303c36da535faa88ef899a2fc9a56993a519b8",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0002_5c44a946",
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_high_blood_pressure_sec_0002_590a5469",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Signs and symptoms"
+            ],
+            "chunk_index": 2,
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0005",
+                "cdc_high_blood_pressure_blk_0006"
+            ],
+            "original_source_locations": [
+                "html:#heading-ryvhiiq-pj[19]",
+                "html:p[20]"
+            ],
+            "chunk_text": "[About High Blood Pressure > Signs and symptoms]\nHigh blood pressure usually has no signs or symptoms, so many people do not know they have it. The only way to know if you have high blood pressure is to measure your blood pressure regularly.",
+            "character_count": 241,
+            "word_count": 44,
+            "estimated_token_count": 59,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+            "chunk_sha256": "dbcab09bbd1cf273ba1c325d2d974e163b9bf472a0427c85a7c188b8281982bf",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0003_4b767305",
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_high_blood_pressure_sec_0003_fa4a68fd",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Complications"
+            ],
+            "chunk_index": 3,
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0007",
+                "cdc_high_blood_pressure_blk_0008"
+            ],
+            "original_source_locations": [
+                "html:#heading-_pxx5elqbu[23]",
+                "html:p[24]"
+            ],
+            "chunk_text": "[About High Blood Pressure > Complications]\nHigh blood pressure can damage your health over time, especially if it is not treated. It can harm your heart, brain, and kidneys. Managing your blood pressure can help lower your risk for these serious health conditions:",
+            "character_count": 265,
+            "word_count": 43,
+            "estimated_token_count": 65,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+            "chunk_sha256": "b290ced691e5b67ed2fa64a33a3e8d34e4a37226fdfed97b89b91a65e26493d3",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0004_32dd366d",
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_high_blood_pressure_sec_0004_ac49c885",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Complications",
+                "Heart and blood vessel disease"
+            ],
+            "chunk_index": 4,
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0009",
+                "cdc_high_blood_pressure_blk_0010"
+            ],
+            "original_source_locations": [
+                "html:#heading-tkp-zmypaw[25]",
+                "html:p[26]"
+            ],
+            "chunk_text": "[About High Blood Pressure > Complications > Heart and blood vessel disease]\nHigh blood pressure can damage your heart and blood vessels, which increases your risk for heart disease , including heart attack , heart failure , and chest pain (angina). It can also increase your risk for heart valve disease .",
+            "character_count": 306,
+            "word_count": 52,
+            "estimated_token_count": 73,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+            "chunk_sha256": "b89c1c9e52bedf554c1b4be42e4cc09ddf81d2ab7a010b725a209e3a87e0fd00",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0005_bf94bff8",
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_high_blood_pressure_sec_0005_0209c31d",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Complications",
+                "Stroke and brain health"
+            ],
+            "chunk_index": 5,
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0011",
+                "cdc_high_blood_pressure_blk_0012"
+            ],
+            "original_source_locations": [
+                "html:#heading-b25tyhyvjr[27]",
+                "html:p[28]"
+            ],
+            "chunk_text": "[About High Blood Pressure > Complications > Stroke and brain health]\nHigh blood pressure increases your risk for stroke . It is also linked to poorer cognitive function and a higher risk of dementia later in life, especially when high blood pressure develops during midlife.",
+            "character_count": 275,
+            "word_count": 45,
+            "estimated_token_count": 65,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+            "chunk_sha256": "f7ea4ff84d7af6c81de55b3707f32d45fcfa24b44e7134cea6aae36f5299a004",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0006_14094cf4",
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_high_blood_pressure_sec_0006_9f5920cd",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Complications",
+                "Resource"
+            ],
+            "chunk_index": 6,
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0013",
+                "cdc_high_blood_pressure_blk_0014"
+            ],
+            "original_source_locations": [
+                "html:h3[30]",
+                "html:div[31]"
+            ],
+            "chunk_text": "[About High Blood Pressure > Complications > Resource]\nThe National Institutes of Health's Mind Your Risks® campaign provides more information about the link between high blood pressure and dementia.",
+            "character_count": 199,
+            "word_count": 29,
+            "estimated_token_count": 51,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [
+                "The National Institutes of Health's Mind Your Risks® campaign provides more information about the link between high blood pressure and dementia."
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+            "chunk_sha256": "469aebdfd107353951f042dcc83752fbe72f5957da40250b5fef64641806837e",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0007_a6dfe783",
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_high_blood_pressure_sec_0007_1c4400cd",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Complications",
+                "Kidney disease"
+            ],
+            "chunk_index": 7,
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0015",
+                "cdc_high_blood_pressure_blk_0016"
+            ],
+            "original_source_locations": [
+                "html:#heading-u7gqz3lggi[32]",
+                "html:p[33]"
+            ],
+            "chunk_text": "[About High Blood Pressure > Complications > Kidney disease]\nHigh blood pressure can damage your kidneys and is a leading cause of chronic kidney disease.",
+            "character_count": 154,
+            "word_count": 25,
+            "estimated_token_count": 38,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+            "chunk_sha256": "e59a96f23a37cbb32103547604b0a960941696df3cdceb2ba8546284515c7fc3",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0008_1dfee698",
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_high_blood_pressure_sec_0008_de7bb63a",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Risk factors"
+            ],
+            "chunk_index": 8,
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0017",
+                "cdc_high_blood_pressure_blk_0018",
+                "cdc_high_blood_pressure_blk_0019",
+                "cdc_high_blood_pressure_blk_0020",
+                "cdc_high_blood_pressure_blk_0021",
+                "cdc_high_blood_pressure_blk_0022",
+                "cdc_high_blood_pressure_blk_0023",
+                "cdc_high_blood_pressure_blk_0024"
+            ],
+            "original_source_locations": [
+                "html:#heading-si4mzyox0q[36]",
+                "html:p[37]",
+                "html:p[38]",
+                "html:ul[39]",
+                "html:p[40]",
+                "html:ul[41]",
+                "html:p[42]",
+                "html:ul[43]"
+            ],
+            "chunk_text": "[About High Blood Pressure > Risk factors]\nMany factors can increase your risk for developing high blood pressure, including lifestyle behaviors, health conditions, and family history.\n\nBehaviors that can increase risk\n\n- Eating a diet high in sodium and low in potassium.\n- Not getting enough physical activity.\n- Drinking too much alcohol.\n- Using tobacco products, including smoking, vaping, and nicotine pouches.\n\nConditions that can increase risk\n\n- Elevated blood pressure (120–129/<80 mm Hg)\n- Diabetes\n- Overweight and obesity\n- Pregnancy\n\nOther factors that can increase risk\n\n- Age\n- Family history and genetics\n- Race and ethnicity\n- Long-term stress and certain mental health conditions\n- Certain medications",
+            "character_count": 720,
+            "word_count": 111,
+            "estimated_token_count": 190,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+            "chunk_sha256": "26a1e8bb36995daa99787cbe3f0fe190fc0090f182d79b3f2b56a73e9a2cf343",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0009_1b6e97e7",
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_high_blood_pressure_sec_0009_3405dd88",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Prevention"
+            ],
+            "chunk_index": 9,
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0025",
+                "cdc_high_blood_pressure_blk_0026",
+                "cdc_high_blood_pressure_blk_0027",
+                "cdc_high_blood_pressure_blk_0028",
+                "cdc_high_blood_pressure_blk_0029",
+                "cdc_high_blood_pressure_blk_0030",
+                "cdc_high_blood_pressure_blk_0031"
+            ],
+            "original_source_locations": [
+                "html:#heading-wmafmzmqn1[46]",
+                "html:p[47]",
+                "html:p[48]",
+                "html:ul[49]",
+                "html:p[53]",
+                "html:p[54]",
+                "html:ul[55]"
+            ],
+            "chunk_text": "[About High Blood Pressure > Prevention]\nNo matter your age, you can take steps each day to keep your blood pressure in a healthy range .\n\nMany people with high blood pressure can lower their blood pressure into a healthy range or keep their numbers in a healthy range by making lifestyle changes . Talk with your health care team about:\n- Physical activity each week (about 30 minutes a day, 5 days a week)\n- Not smoking\n- Eating a healthy diet, including limiting sodium (salt) and alcohol\n- Keeping a healthy weight\n- Managing stress\n\nIn addition to making positive lifestyle changes, some people with high blood pressure need to take medicine to manage their blood pressure.\n\nTalk with your health care team right away if:\n- You think you have high blood pressure.\n- If you've been told you have high blood pressure but do not have it under control.",
+            "character_count": 853,
+            "word_count": 153,
+            "estimated_token_count": 206,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+            "chunk_sha256": "388dda50137d9afaebe1c46b904193fa0afb849c8b4b9bccb902398606146dd5",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0010_b10919b9",
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_high_blood_pressure_sec_0009_3405dd88",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Prevention"
+            ],
+            "chunk_index": 10,
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0032"
+            ],
+            "original_source_locations": [
+                "html:p[56]"
+            ],
+            "chunk_text": "[About High Blood Pressure > Prevention]\nBy taking action to lower your blood pressure, you can help protect yourself against heart disease and stroke, also called cardiovascular disease (CVD).",
+            "character_count": 193,
+            "word_count": 29,
+            "estimated_token_count": 48,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+            "chunk_sha256": "a218584e1c40e751d50ad4ca90052c42d540d8c16d72d438a559a34fa32b6adc",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0011_2634f9d3",
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_high_blood_pressure_sec_0010_8dc617f5",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Diagnosis"
+            ],
+            "chunk_index": 11,
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0033",
+                "cdc_high_blood_pressure_blk_0034",
+                "cdc_high_blood_pressure_blk_0035"
+            ],
+            "original_source_locations": [
+                "html:#heading-l7kcsqbfy5[62]",
+                "html:p[63]",
+                "html:p[64]"
+            ],
+            "chunk_text": "[About High Blood Pressure > Diagnosis]\nYour health care team can diagnose high blood pressure by measuring your blood pressure. Because blood pressure naturally changes throughout the day, your health care provider may take multiple readings over more than one visit. They may also recommend you monitor your blood pressure with a validated monitor at home to help confirm the diagnosis.\n\nHealth care professionals may use these guidelines from the American College of Cardiology (ACC) and the American Heart Association (AHA) to diagnose high blood pressure:",
+            "character_count": 560,
+            "word_count": 86,
+            "estimated_token_count": 139,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+            "chunk_sha256": "9b27f1b91b7424f196291e9050d8f5549e87c0b60a30055e30e68b2286f26bf9",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0012_08076ed5",
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_high_blood_pressure_sec_0011_00477051",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Diagnosis",
+                "Blood pressure categories"
+            ],
+            "chunk_index": 12,
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0036",
+                "cdc_high_blood_pressure_blk_0037",
+                "cdc_high_blood_pressure_blk_0038"
+            ],
+            "original_source_locations": [
+                "html:#heading-hjy5gheksc[65]",
+                "html:table[70]",
+                "html:p[72]"
+            ],
+            "chunk_text": "[About High Blood Pressure > Diagnosis > Blood pressure categories]\nBlood Pressure Category | Systolic mm Hg (top/upper number) | Relationship | Diastolic mm Hg (bottom/lower number)\nNormal | Less than 120 | and | Less than 80\nElevated | 120–129 | and | Less than 80\nStage 1 Hypertension (High Blood Pressure) | 130–139 | or | 80–89\nStage 2 Hypertension (High Blood Pressure) | 140 or higher | or | 90 or higher\nSevere Hypertension (If you don't have symptoms*, call your healthcare professional) | Higher than 180 | and/or | Higher than 120\nHypertensive Emergency (If you have any of these symptoms*, call 911) | Higher than 180 | and/or | Higher than 120\n\n* Symptoms: chest pain, shortness of breath, back pain, numbness, weakness,\nchange in vision or difficulty speaking.",
+            "character_count": 774,
+            "word_count": 134,
+            "estimated_token_count": 218,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+            "chunk_sha256": "00e08a6c32feed33da94f57e684fbb1d2e814bca61eb58f3064a02a1d9aaca1c",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_high_blood_pressure_chk_0013_2761045a",
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "official_document_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-10-13",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_high_blood_pressure_sec_0012_52568df7",
+            "heading_path": [
+                "About High Blood Pressure",
+                "Treatment"
+            ],
+            "chunk_index": 13,
+            "original_block_ids": [
+                "cdc_high_blood_pressure_blk_0039",
+                "cdc_high_blood_pressure_blk_0040",
+                "cdc_high_blood_pressure_blk_0041",
+                "cdc_high_blood_pressure_blk_0042"
+            ],
+            "original_source_locations": [
+                "html:#heading-3hbr2hes7m[75]",
+                "html:p[76]",
+                "html:p[77]",
+                "html:#content .callout-content-source"
+            ],
+            "chunk_text": "[About High Blood Pressure > Treatment]\nIn addition to practicing healthy lifestyle habits, many people may also need medicine to help control their blood pressure.\n\nIf you have high blood pressure, talk with your health care team about a treatment plan that's right for you\n\nContent Source National Center for Chronic Disease Prevention and Health Promotion ; About the Division for Heart Disease and Stroke Prevention About This Page Published: May 15, 2024 Updated: October 13, 2026 This page was last updated on this date. Updates may include minor edits, image changes, or other modifications to page content. Reviewed: October 13, 2026 The information on this page was last reviewed by subject matter experts to ensure accuracy.",
+            "character_count": 734,
+            "word_count": 117,
+            "estimated_token_count": 185,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+            "chunk_sha256": "e922e47c862f0a11bb34272de26da4fbbca070bff194034d44231e3be0a3d507",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

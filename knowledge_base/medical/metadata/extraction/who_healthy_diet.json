@@ -1,0 +1,96 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "who_healthy_diet",
+    "organization_id": "who",
+    "raw_file_path": "raw/who_healthy_diet.html",
+    "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+    "candidate_review_output_path": "processed/candidate_review/who_healthy_diet.json",
+    "extracted_content_blocks_sha256": "2301ac7f942c3bcc7cbe3eb86806ecb7a7375a3e64777f6b1f6be90a7dc5c976",
+    "extraction_timestamp": "2026-12-17T02:00:36.843280+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "quality_result": {
+        "source_id": "who_healthy_diet",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "extraction_permission_verified",
+                true
+            ],
+            [
+                "clinical_safety_preserved",
+                true
+            ],
+            [
+                "attribution_preserved",
+                true
+            ],
+            [
+                "usage_restrictions_preserved",
+                true
+            ],
+            [
+                "format_and_mime_valid",
+                true
+            ],
+            [
+                "language_supported",
+                true
+            ],
+            [
+                "sha256_integrity_matches",
+                true
+            ],
+            [
+                "title_present",
+                true
+            ],
+            [
+                "body_content_nonempty",
+                true
+            ],
+            [
+                "content_block_structure_valid",
+                true
+            ],
+            [
+                "resource_limits_respected",
+                true
+            ],
+            [
+                "no_excessive_boilerplate",
+                true
+            ],
+            [
+                "source_warnings_preserved",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "statistics": {
+            "raw_file_size_bytes": 236923,
+            "extracted_char_count": 19952,
+            "extracted_word_count": 3002,
+            "heading_count": 14,
+            "paragraph_count": 23,
+            "list_count": 13,
+            "table_count": 0,
+            "warning_count": 1,
+            "reference_count": 0,
+            "footnote_count": 0,
+            "content_block_count": 51,
+            "page_count": null,
+            "extraction_duration_seconds": 0.969,
+            "extraction_warning_count": 0
+        },
+        "is_technically_valid": true,
+        "requires_technical_review": false,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

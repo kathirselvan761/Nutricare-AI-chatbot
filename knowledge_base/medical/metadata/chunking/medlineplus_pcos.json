@@ -1,0 +1,325 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_pcos",
+    "provenance": {
+        "source_id": "medlineplus_pcos",
+        "organization_id": "medlineplus",
+        "document_title": "Polycystic Ovary Syndrome",
+        "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+        "official_document_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+        "document_version": "official-web-edition",
+        "publication_date": "2011-11-02",
+        "last_updated_date": "2026-09-22",
+        "language": "en",
+        "medical_domains": [
+            "pcos"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United States",
+        "raw_file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+        "extracted_document_sha256": "880f98a3cc0fb1898c4cd04d91a55352daa519da4d65f5f23e9e824139a7e327"
+    },
+    "permissions": {
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+        "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+        "usage_restrictions": [
+            "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+        ],
+        "refresh_requirements": null,
+        "freshness_status": "FRESH",
+        "cleaning_permitted": true,
+        "chunking_permitted": true,
+        "candidate_review_storage_permitted": true,
+        "rag_processing_permitted": true,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false,
+        "clinical_use_allowed": false
+    },
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "chunking_version": "nutricare-section-chunker/1.0.0",
+    "token_estimator_version": "nutricare-offline-token-estimator/1.0.0",
+    "exact_embedding_tokenizer_verified": false,
+    "cleaned_candidate_review_path": "processed/cleaned_candidate_review/medlineplus_pcos.json",
+    "chunks_candidate_review_path": "chunks/candidate_review/medlineplus_pcos.json",
+    "section_count": 7,
+    "chunk_count": 12,
+    "quality_result": {
+        "source_id": "medlineplus_pcos",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "nonempty_chunks_generated",
+                true
+            ],
+            [
+                "unique_deterministic_chunk_ids",
+                true
+            ],
+            [
+                "chunk_sha256_integrity",
+                true
+            ],
+            [
+                "source_provenance_consistent",
+                true
+            ],
+            [
+                "original_block_references_valid",
+                true
+            ],
+            [
+                "source_content_coverage_complete",
+                true
+            ],
+            [
+                "numerical_values_preserved",
+                true
+            ],
+            [
+                "medical_negations_preserved",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "tables_and_lists_preserved",
+                true
+            ],
+            [
+                "overlap_constraints_valid",
+                true
+            ],
+            [
+                "license_and_attribution_inherited",
+                true
+            ],
+            [
+                "clinical_and_ingestion_safety",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "total_chunks": 12,
+        "unique_chunks": 12,
+        "duplicate_chunks": 0,
+        "oversized_chunks": 0,
+        "original_block_count": 27,
+        "covered_block_count": 27,
+        "excluded_block_ids": [],
+        "source_coverage_ratio": 1.0,
+        "is_technically_valid": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "chunk_index_map": [
+        {
+            "chunk_id": "medlineplus_pcos_chk_0000_f2405827",
+            "chunk_index": 0,
+            "section_id": "medlineplus_pcos_sec_0000_b9c63b10",
+            "heading_path": [
+                "Polycystic Ovary Syndrome"
+            ],
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0000",
+                "medlineplus_pcos_blk_0001"
+            ],
+            "estimated_token_count": 20,
+            "chunk_sha256": "d9140dc8063c53b4faa10ead02b8de3269e35d637649741c9869408bfb99b2de",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0001_155a2266",
+            "chunk_index": 1,
+            "section_id": "medlineplus_pcos_sec_0001_f544a7cf",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What is polycystic ovary syndrome (PCOS)?"
+            ],
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0002",
+                "medlineplus_pcos_blk_0003"
+            ],
+            "estimated_token_count": 75,
+            "chunk_sha256": "fe571f1c8208f175b9a1424717a5e3ef7b3e0592fa8679329831a2b0740b0046",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0002_5b9aadd3",
+            "chunk_index": 2,
+            "section_id": "medlineplus_pcos_sec_0001_f544a7cf",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What is polycystic ovary syndrome (PCOS)?"
+            ],
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0004",
+                "medlineplus_pcos_blk_0005"
+            ],
+            "estimated_token_count": 245,
+            "chunk_sha256": "4f21149c32c5344be287bbfc983b7c6c514ca9b3d3f89f48db8eaeb3f2a2d7c3",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0003_023dff44",
+            "chunk_index": 3,
+            "section_id": "medlineplus_pcos_sec_0001_f544a7cf",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What is polycystic ovary syndrome (PCOS)?"
+            ],
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0006"
+            ],
+            "estimated_token_count": 75,
+            "chunk_sha256": "1ca8a029af36bf643b22d7306d26736d7ae9db672784ed99e3d4c4b08566b394",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0004_049dae24",
+            "chunk_index": 4,
+            "section_id": "medlineplus_pcos_sec_0002_46bab4ef",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What causes polycystic ovary syndrome (PCOS)?"
+            ],
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0007",
+                "medlineplus_pcos_blk_0008",
+                "medlineplus_pcos_blk_0009"
+            ],
+            "estimated_token_count": 136,
+            "chunk_sha256": "b677adc1e45c7347a59fd639f5cdfcca61c3cc76d261cc3dd7cb8b63a0667f06",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0005_52f92f3d",
+            "chunk_index": 5,
+            "section_id": "medlineplus_pcos_sec_0003_e43ff34a",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What are the symptoms of polycystic ovary syndrome (PCOS)?"
+            ],
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0010",
+                "medlineplus_pcos_blk_0011",
+                "medlineplus_pcos_blk_0012",
+                "medlineplus_pcos_blk_0013",
+                "medlineplus_pcos_blk_0014"
+            ],
+            "estimated_token_count": 212,
+            "chunk_sha256": "f29fc9d4dcc54bc31554a1f603a7283e9d6357452803cfb1a18c3d064b6a0a44",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0006_234ef076",
+            "chunk_index": 6,
+            "section_id": "medlineplus_pcos_sec_0004_2e50184a",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What other health problems are linked to polycystic ovary syndrome (PCOS)?"
+            ],
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0015",
+                "medlineplus_pcos_blk_0016",
+                "medlineplus_pcos_blk_0017"
+            ],
+            "estimated_token_count": 198,
+            "chunk_sha256": "73031bb1997074d98538b0ce797328b7f22c00f74627fe26b24b134045d93ede",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0007_7b084abf",
+            "chunk_index": 7,
+            "section_id": "medlineplus_pcos_sec_0004_2e50184a",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What other health problems are linked to polycystic ovary syndrome (PCOS)?"
+            ],
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0018",
+                "medlineplus_pcos_blk_0019",
+                "medlineplus_pcos_blk_0020"
+            ],
+            "estimated_token_count": 128,
+            "chunk_sha256": "b0dbddc531c03a6059f044c4db1454aa657772df15763ce271d0340aaf6186b6",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0008_6ba13b7f",
+            "chunk_index": 8,
+            "section_id": "medlineplus_pcos_sec_0005_0b33fdf9",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "How is polycystic ovary syndrome (PCOS) diagnosed?"
+            ],
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0021",
+                "medlineplus_pcos_blk_0022",
+                "medlineplus_pcos_blk_0023"
+            ],
+            "estimated_token_count": 167,
+            "chunk_sha256": "c88d25094f8eacc5565b8be6163e5b53c31c1c505985c9f54697714329274e1f",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0009_2c4ff50f",
+            "chunk_index": 9,
+            "section_id": "medlineplus_pcos_sec_0006_e74401fa",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What are the treatments for polycystic ovary syndrome (PCOS)?"
+            ],
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0024",
+                "medlineplus_pcos_blk_0025",
+                "medlineplus_pcos_blk_0026"
+            ],
+            "estimated_token_count": 169,
+            "chunk_sha256": "b53a02cdcd69b262cbe4ca949a0ebb8d5beeb783d8b31845b25e5f742b2556cf",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0010_344c01bb",
+            "chunk_index": 10,
+            "section_id": "medlineplus_pcos_sec_0006_e74401fa",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What are the treatments for polycystic ovary syndrome (PCOS)?"
+            ],
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0024",
+                "medlineplus_pcos_blk_0025",
+                "medlineplus_pcos_blk_0026"
+            ],
+            "estimated_token_count": 238,
+            "chunk_sha256": "b1db8f27bcaf27bb4b815d3e3113707c64b8dfc0593228f4627a38b1fc53b092",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0011_dd53fbf2",
+            "chunk_index": 11,
+            "section_id": "medlineplus_pcos_sec_0006_e74401fa",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What are the treatments for polycystic ovary syndrome (PCOS)?"
+            ],
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0024",
+                "medlineplus_pcos_blk_0025",
+                "medlineplus_pcos_blk_0026"
+            ],
+            "estimated_token_count": 134,
+            "chunk_sha256": "685e16be94c1de2404a125585cb818372c4812280c6e67661ff7c575875330cd",
+            "quality_status": "PASS"
+        }
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

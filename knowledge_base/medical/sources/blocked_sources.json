@@ -1,0 +1,88 @@
+{
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-12-17T01:00:52.036320+00:00",
+    "total_blocked": 5,
+    "blocked_sources": [
+        {
+            "source_id": "nin_dietary_guidelines_2024",
+            "organization_id": "nin",
+            "document_title": "Dietary Guidelines for Indians (2024 Booklet)",
+            "source_url": "https://www.nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf",
+            "reason_category": "UNRESOLVED_LICENSE",
+            "reasons": [
+                "License status 'PERMISSION_REQUIRED' is not approved for local download/RAG.",
+                "Required attribution_text is missing.",
+                "local_download_permitted is not True.",
+                "local_storage_permitted is not True.",
+                "download_permission_status is 'PENDING'.",
+                "Missing permission: Written permission from ICMR-NIN for electronic storage and RAG processing.",
+                "Missing permission: File size (34.88 MB) exceeds conservative 25 MB prototype document limit."
+            ],
+            "blocked_at_utc": "2026-12-17T01:00:52.036320+00:00"
+        },
+        {
+            "source_id": "nin_my_plate_day",
+            "organization_id": "nin",
+            "document_title": "My Plate for the Day",
+            "source_url": "https://www.nin.res.in/downloads/My_Plate_for_the_day_J24.pdf",
+            "reason_category": "UNRESOLVED_LICENSE",
+            "reasons": [
+                "License status 'ALL_RIGHTS_RESERVED' is not approved for local download/RAG.",
+                "Required attribution_text is missing.",
+                "local_download_permitted is not True.",
+                "local_storage_permitted is not True.",
+                "download_permission_status is 'DENIED'.",
+                "Missing permission: Explicit open license or written ICMR-NIN permission for storage and RAG processing."
+            ],
+            "blocked_at_utc": "2026-12-17T01:00:52.036320+00:00"
+        },
+        {
+            "source_id": "nin_sampada_anaemia_2026",
+            "organization_id": "nin",
+            "document_title": "SAMPADA Fact Sheets: Anaemia and Micronutrient Deficiencies Across the Life Course in India",
+            "source_url": "https://www.nin.res.in/ebooks/Sampada_Anaemia_BM_Factsheet.pdf",
+            "reason_category": "UNRESOLVED_LICENSE",
+            "reasons": [
+                "License status 'PERMISSION_REQUIRED' is not approved for local download/RAG.",
+                "Required attribution_text is missing.",
+                "local_download_permitted is not True.",
+                "local_storage_permitted is not True.",
+                "download_permission_status is 'PENDING'.",
+                "Missing permission: Explicit open-access license or written ICMR-NIN permission."
+            ],
+            "blocked_at_utc": "2026-12-17T01:00:52.036320+00:00"
+        },
+        {
+            "source_id": "ada_eating_healthy",
+            "organization_id": "ada",
+            "document_title": "Eating Well & Managing Diabetes",
+            "source_url": "https://diabetes.org/food-nutrition/eating-healthy",
+            "reason_category": "UNRESOLVED_LICENSE",
+            "reasons": [
+                "License status 'PERMISSION_REQUIRED' is not approved for local download/RAG.",
+                "Required attribution_text is missing.",
+                "local_download_permitted is not True.",
+                "local_storage_permitted is not True.",
+                "download_permission_status is 'PENDING'.",
+                "Missing permission: Written permission from American Diabetes Association (permissions@diabetes.org)."
+            ],
+            "blocked_at_utc": "2026-12-17T01:00:52.036320+00:00"
+        },
+        {
+            "source_id": "aha_diet_lifestyle",
+            "organization_id": "aha",
+            "document_title": "The American Heart Association Diet and Lifestyle Recommendations",
+            "source_url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/aha-diet-and-lifestyle-recommendations",
+            "reason_category": "UNRESOLVED_LICENSE",
+            "reasons": [
+                "License status 'ALL_RIGHTS_RESERVED' is not approved for local download/RAG.",
+                "Required attribution_text is missing.",
+                "local_download_permitted is not True.",
+                "local_storage_permitted is not True.",
+                "download_permission_status is 'DENIED'.",
+                "Missing permission: Written Legal Department permission from American Heart Association."
+            ],
+            "blocked_at_utc": "2026-12-17T01:00:52.036320+00:00"
+        }
+    ]
+}

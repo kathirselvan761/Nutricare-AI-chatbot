@@ -1,0 +1,65 @@
+{
+    "project": "NutriCare AI",
+    "step": 47,
+    "generated_at": "2026-12-15T05:12:16.914136+00:00",
+    "environment": {
+        "python": "3.15.0",
+        "scikit_learn": "1.10.0",
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "joblib": "1.6.0"
+    },
+    "total_models": 3,
+    "models_passed": 3,
+    "models_failed": 0,
+    "total_input_features": 50,
+    "expected_total_input_features": 50,
+    "model_results": {
+        "food_recommendation": {
+            "status": "SUCCESS",
+            "feature_count": 28,
+            "estimator": "LGBMClassifier",
+            "embedded_preprocessing_detected": true,
+            "imputer_count": 1,
+            "scaler_count": 0,
+            "encoder_count": 1,
+            "other_transformer_count": 0,
+            "model_file_unchanged": true,
+            "report": "food_preprocessing.json"
+        },
+        "dietary_compliance": {
+            "status": "SUCCESS",
+            "feature_count": 8,
+            "estimator": "LGBMRegressor",
+            "embedded_preprocessing_detected": true,
+            "imputer_count": 1,
+            "scaler_count": 0,
+            "encoder_count": 0,
+            "other_transformer_count": 0,
+            "model_file_unchanged": true,
+            "report": "compliance_preprocessing.json"
+        },
+        "health_trend": {
+            "status": "SUCCESS",
+            "feature_count": 14,
+            "estimator": "XGBClassifier",
+            "embedded_preprocessing_detected": true,
+            "imputer_count": 1,
+            "scaler_count": 0,
+            "encoder_count": 1,
+            "other_transformer_count": 0,
+            "model_file_unchanged": true,
+            "report": "health_preprocessing.json"
+        }
+    },
+    "model_retraining": false,
+    "prediction_test_performed": false,
+    "patient_data_used": false,
+    "clinical_use_allowed": false,
+    "preprocessing_extraction_status": "SUCCESS",
+    "external_feature_engineering_status": "PENDING",
+    "numeric_feature_statistics_status": "PENDING",
+    "output_label_verification_status": "PENDING",
+    "health_target_leakage_audit_status": "PENDING",
+    "clinical_validation_status": "PENDING"
+}

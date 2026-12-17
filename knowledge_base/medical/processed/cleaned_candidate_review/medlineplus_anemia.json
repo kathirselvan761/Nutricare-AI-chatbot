@@ -1,0 +1,442 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_anemia",
+    "organization_id": "medlineplus",
+    "document_title": "Anemia",
+    "raw_file_sha256": "01b55d257755cbd208b453248fcdaf384a2ab107c8f65a2882a87282ead511d9",
+    "extracted_document_sha256": "9cddbf684605e2a257958586db282953b8c1fdf1760ee30d5d7019a30dd1edc5",
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "cleaned_timestamp": "2026-12-17T02:24:04.142654+00:00",
+    "cleaned_blocks": [
+        {
+            "block_id": "medlineplus_anemia_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:#mplus-content article .page-info h1",
+            "original_text": "Anemia",
+            "cleaned_text": "Anemia",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 1,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_anemia_blk_0000",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 6,
+                    "chars_after": 6,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0001",
+            "block_type": "note",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:#mplus-content article .page-info .alsocalled",
+            "original_text": "Also called: Iron poor blood",
+            "cleaned_text": "Also called: Iron poor blood",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": "provenance_note",
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_anemia_blk_0001",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 28,
+                    "chars_after": 28,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0002",
+            "block_type": "paragraph",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:p[1]",
+            "original_text": "If you have anemia, your blood does not carry enough oxygen to the rest of your body. The most common cause of anemia is not having enough iron . Your body needs iron to make hemoglobin. Hemoglobin is an iron-rich protein that gives the red color to blood. It carries oxygen from the lungs to the rest of the body.",
+            "cleaned_text": "If you have anemia, your blood does not carry enough oxygen to the rest of your body. The most common cause of anemia is not having enough iron . Your body needs iron to make hemoglobin. Hemoglobin is an iron-rich protein that gives the red color to blood. It carries oxygen from the lungs to the rest of the body.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_anemia_blk_0002",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 314,
+                    "chars_after": 314,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0003",
+            "block_type": "paragraph",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:p[2]",
+            "original_text": "Anemia has three main causes: blood loss, lack of red blood cell production, and high rates of red blood cell destruction.",
+            "cleaned_text": "Anemia has three main causes: blood loss, lack of red blood cell production, and high rates of red blood cell destruction.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_anemia_blk_0003",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 122,
+                    "chars_after": 122,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:p[3]",
+            "original_text": "Conditions that may lead to anemia include:",
+            "cleaned_text": "Conditions that may lead to anemia include:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_anemia_blk_0004",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 43,
+                    "chars_after": 43,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0005",
+            "block_type": "unordered_list",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:ul[4]",
+            "original_text": "Heavy periods\nPregnancy\nUlcers\nColon polyps or colon cancer\nInherited disorders\nA diet that does not have enough iron, folic acid or vitamin B12\nBlood disorders such as sickle cell anemia and thalassemia , or cancer\nAplastic anemia , a condition that can be inherited or acquired\nG6PD deficiency , a metabolic disorder",
+            "cleaned_text": "Heavy periods\nPregnancy\nUlcers\nColon polyps or colon cancer\nInherited disorders\nA diet that does not have enough iron, folic acid or vitamin B12\nBlood disorders such as sickle cell anemia and thalassemia , or cancer\nAplastic anemia , a condition that can be inherited or acquired\nG6PD deficiency , a metabolic disorder",
+            "cleaned_items": [
+                "Heavy periods",
+                "Pregnancy",
+                "Ulcers",
+                "Colon polyps or colon cancer",
+                "Inherited disorders",
+                "A diet that does not have enough iron, folic acid or vitamin B12",
+                "Blood disorders such as sickle cell anemia and thalassemia , or cancer",
+                "Aplastic anemia , a condition that can be inherited or acquired",
+                "G6PD deficiency , a metabolic disorder"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_anemia_blk_0005",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 318,
+                    "chars_after": 318,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:p[5]",
+            "original_text": "Anemia can make you feel tired, cold, dizzy, and irritable. You may be short of breath or have a headache.",
+            "cleaned_text": "Anemia can make you feel tired, cold, dizzy, and irritable. You may be short of breath or have a headache.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_anemia_blk_0006",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 106,
+                    "chars_after": 106,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0007",
+            "block_type": "paragraph",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:p[6]",
+            "original_text": "Your doctor will diagnose anemia with a physical exam and blood tests. Treatment depends on the kind of anemia you have.",
+            "cleaned_text": "Your doctor will diagnose anemia with a physical exam and blood tests. Treatment depends on the kind of anemia you have.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_anemia_blk_0007",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 120,
+                    "chars_after": 120,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0008",
+            "block_type": "paragraph",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:p[7]",
+            "original_text": "NIH: National Heart, Lung, and Blood Institute",
+            "cleaned_text": "NIH: National Heart, Lung, and Blood Institute",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_anemia_blk_0008",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 46,
+                    "chars_after": 46,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        }
+    ],
+    "operations": [
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_anemia_blk_0000",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 6,
+            "chars_after": 6,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_anemia_blk_0001",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 28,
+            "chars_after": 28,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_anemia_blk_0002",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 314,
+            "chars_after": 314,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_anemia_blk_0003",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 122,
+            "chars_after": 122,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_anemia_blk_0004",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 43,
+            "chars_after": 43,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_anemia_blk_0005",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 318,
+            "chars_after": 318,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_anemia_blk_0006",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 106,
+            "chars_after": 106,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_anemia_blk_0007",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 120,
+            "chars_after": 120,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_anemia_blk_0008",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 46,
+            "chars_after": 46,
+            "changed": false
+        }
+    ],
+    "preservation_result": {
+        "source_id": "medlineplus_anemia",
+        "passed": true,
+        "checks": [
+            [
+                "block_alignment",
+                true
+            ],
+            [
+                "numbers_ranges_decimals",
+                true
+            ],
+            [
+                "inequality_symbols",
+                true
+            ],
+            [
+                "measurement_units",
+                true
+            ],
+            [
+                "medical_negations",
+                true
+            ],
+            [
+                "tamil_unicode",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "lists_preserved",
+                true
+            ],
+            [
+                "tables_preserved",
+                true
+            ],
+            [
+                "references_and_footnotes",
+                true
+            ]
+        ],
+        "flags": [],
+        "missing_numbers_or_units": [],
+        "missing_negations": [],
+        "missing_warnings": [],
+        "tamil_script_preserved": true,
+        "block_count_matched": true
+    },
+    "requires_review": false,
+    "cleaning_warnings": [],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

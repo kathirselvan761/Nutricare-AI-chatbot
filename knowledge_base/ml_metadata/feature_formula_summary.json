@@ -1,0 +1,77 @@
+{
+    "project": "NutriCare AI",
+    "step": 51,
+    "generated_at": "2026-12-15T07:30:58.850331+00:00",
+    "status": "FEATURE_COVERAGE_PASS_UPSTREAM_FORMULAS_PENDING",
+    "models_verified": 3,
+    "total_features": 50,
+    "numeric_features": 38,
+    "categorical_features": 12,
+    "feature_coverage": "PASS",
+    "verification_status_counts": {
+        "SOURCE_FIELD_MAPPING_VERIFIED": 10,
+        "SOURCE_TRANSFORMATION_VERIFIED": 32,
+        "TRANSFORMATION_VERIFIED_UPSTREAM_PENDING": 1,
+        "UPSTREAM_FORMULA_UNAVAILABLE": 7
+    },
+    "unresolved_upstream_count": 8,
+    "unresolved_upstream_features": [
+        {
+            "model": "dietary_compliance",
+            "feature": "health_compliance_rate",
+            "status": "TRANSFORMATION_VERIFIED_UPSTREAM_PENDING",
+            "reason": "The original score-generation formula is not present in the supplied weekly preparation scripts."
+        },
+        {
+            "model": "health_trend",
+            "feature": "current_bmi",
+            "status": "UPSTREAM_FORMULA_UNAVAILABLE",
+            "reason": "Original dataset-generation formula is unavailable in the supplied preparation code."
+        },
+        {
+            "model": "health_trend",
+            "feature": "bmi_change",
+            "status": "UPSTREAM_FORMULA_UNAVAILABLE",
+            "reason": "Original dataset-generation formula is unavailable in the supplied preparation code."
+        },
+        {
+            "model": "health_trend",
+            "feature": "condition_severity_change",
+            "status": "UPSTREAM_FORMULA_UNAVAILABLE",
+            "reason": "Original dataset-generation formula is unavailable in the supplied preparation code."
+        },
+        {
+            "model": "health_trend",
+            "feature": "nutritional_gap_score",
+            "status": "UPSTREAM_FORMULA_UNAVAILABLE",
+            "reason": "Original dataset-generation formula is unavailable in the supplied preparation code."
+        },
+        {
+            "model": "health_trend",
+            "feature": "compliance_rate",
+            "status": "UPSTREAM_FORMULA_UNAVAILABLE",
+            "reason": "Original dataset-generation formula is unavailable in the supplied preparation code."
+        },
+        {
+            "model": "health_trend",
+            "feature": "compliance_improvement",
+            "status": "UPSTREAM_FORMULA_UNAVAILABLE",
+            "reason": "Original dataset-generation formula is unavailable in the supplied preparation code."
+        },
+        {
+            "model": "health_trend",
+            "feature": "health_trend",
+            "status": "UPSTREAM_FORMULA_UNAVAILABLE",
+            "reason": "Allowed labels: declining, improving, stable. Original label-generation criteria are unavailable."
+        }
+    ],
+    "all_upstream_formulas_verified": false,
+    "all_production_features_available": false,
+    "full_leakage_clearance": false,
+    "protected_files_unchanged": true,
+    "validation_dataset_read": false,
+    "test_dataset_read": false,
+    "model_retraining": false,
+    "predictions_performed": false,
+    "clinical_use_allowed": false
+}

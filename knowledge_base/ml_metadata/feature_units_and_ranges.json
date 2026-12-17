@@ -1,0 +1,668 @@
+{
+    "models": {
+        "food_recommendation": {
+            "age": {
+                "unit": "years",
+                "feature_type": "numeric",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "minimum": 18.0,
+                    "maximum": 80.0,
+                    "median": 37.0,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "calculated_bmi": {
+                "unit": "kg/m^2",
+                "feature_type": "numeric",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "minimum": 15.0,
+                    "maximum": 40.91,
+                    "median": 24.99,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "recorded_condition_count": {
+                "unit": "count",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    11
+                ],
+                "observed_training_statistics": {
+                    "minimum": 1.0,
+                    "maximum": 7.0,
+                    "median": 2.0,
+                    "missing_count": 44932
+                },
+                "clinical_range_verified": false
+            },
+            "condition_status_unknown": {
+                "unit": "binary",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.0,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "has_hypertension": {
+                "unit": "binary",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.0,
+                    "missing_count": 44932
+                },
+                "clinical_range_verified": false
+            },
+            "has_type2_diabetes": {
+                "unit": "binary",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.0,
+                    "missing_count": 44932
+                },
+                "clinical_range_verified": false
+            },
+            "has_high_cholesterol": {
+                "unit": "binary",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.0,
+                    "missing_count": 44932
+                },
+                "clinical_range_verified": false
+            },
+            "has_prediabetes": {
+                "unit": "binary",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.0,
+                    "missing_count": 44932
+                },
+                "clinical_range_verified": false
+            },
+            "has_anemia": {
+                "unit": "binary",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.0,
+                    "missing_count": 44932
+                },
+                "clinical_range_verified": false
+            },
+            "has_obesity": {
+                "unit": "binary",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.0,
+                    "missing_count": 44932
+                },
+                "clinical_range_verified": false
+            },
+            "has_lactose_intolerance": {
+                "unit": "binary",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.0,
+                    "missing_count": 44932
+                },
+                "clinical_range_verified": false
+            },
+            "has_pcos": {
+                "unit": "binary",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.0,
+                    "missing_count": 44932
+                },
+                "clinical_range_verified": false
+            },
+            "has_ibs": {
+                "unit": "binary",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.0,
+                    "missing_count": 44932
+                },
+                "clinical_range_verified": false
+            },
+            "has_thyroid": {
+                "unit": "binary",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.0,
+                    "missing_count": 44932
+                },
+                "clinical_range_verified": false
+            },
+            "has_gluten_intolerance": {
+                "unit": "binary",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.0,
+                    "missing_count": 44932
+                },
+                "clinical_range_verified": false
+            },
+            "hour_sin": {
+                "unit": "dimensionless",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    -1,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": -1.0,
+                    "maximum": 0.9659258262890683,
+                    "median": -0.4999999999999997,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "hour_cos": {
+                "unit": "dimensionless",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    -1,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": -1.0,
+                    "maximum": 0.9659258262890681,
+                    "median": -0.4999999999999998,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "gender": {
+                "unit": "categorical",
+                "feature_type": "categorical",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "observed_unique_count": 3,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "activity_level": {
+                "unit": "categorical",
+                "feature_type": "categorical",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "observed_unique_count": 4,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "fitness_goal": {
+                "unit": "categorical",
+                "feature_type": "categorical",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "observed_unique_count": 5,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "dietary_restrictions": {
+                "unit": "categorical",
+                "feature_type": "categorical",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "observed_unique_count": 116,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "allergies": {
+                "unit": "categorical",
+                "feature_type": "categorical",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "observed_unique_count": 39,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "cuisine_preferences": {
+                "unit": "categorical",
+                "feature_type": "categorical",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "observed_unique_count": 3451,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "dish_name": {
+                "unit": "categorical",
+                "feature_type": "categorical",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "observed_unique_count": 58,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "cuisine_type": {
+                "unit": "categorical",
+                "feature_type": "categorical",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "observed_unique_count": 12,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "context_time_of_day": {
+                "unit": "categorical",
+                "feature_type": "categorical",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "observed_unique_count": 17,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "context_day": {
+                "unit": "categorical",
+                "feature_type": "categorical",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "observed_unique_count": 7,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "context_season": {
+                "unit": "categorical",
+                "feature_type": "categorical",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "observed_unique_count": 8,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            }
+        },
+        "dietary_compliance": {
+            "health_compliance_rate": {
+                "unit": "fraction",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.783,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "previous_week_compliance": {
+                "unit": "fraction",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.783,
+                    "missing_count": 3500
+                },
+                "clinical_range_verified": false
+            },
+            "weekly_compliance_change": {
+                "unit": "fraction difference",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    -1,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": -0.783,
+                    "maximum": 0.955,
+                    "median": 0.0,
+                    "missing_count": 3500
+                },
+                "clinical_range_verified": false
+            },
+            "compliance_rolling_3weeks": {
+                "unit": "fraction",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.14866666666666664,
+                    "maximum": 1.0,
+                    "median": 0.775,
+                    "missing_count": 7000
+                },
+                "clinical_range_verified": false
+            },
+            "compliance_rolling_4weeks": {
+                "unit": "fraction",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.191,
+                    "maximum": 1.0,
+                    "median": 0.7765,
+                    "missing_count": 10500
+                },
+                "clinical_range_verified": false
+            },
+            "compliance_std_4weeks": {
+                "unit": "fraction",
+                "feature_type": "numeric",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 0.4277658043057361,
+                    "median": 0.08843959802663123,
+                    "missing_count": 10500
+                },
+                "clinical_range_verified": false
+            },
+            "month": {
+                "unit": "calendar month",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    1,
+                    12
+                ],
+                "observed_training_statistics": {
+                    "minimum": 1.0,
+                    "maximum": 12.0,
+                    "median": 6.0,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "week_of_year": {
+                "unit": "ISO week",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    1,
+                    53
+                ],
+                "observed_training_statistics": {
+                    "minimum": 1.0,
+                    "maximum": 52.0,
+                    "median": 22.0,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            }
+        },
+        "health_trend": {
+            "current_bmi": {
+                "unit": "kg/m^2 (semantic unit)",
+                "feature_type": "numeric",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "minimum": 14.0,
+                    "maximum": 37.9,
+                    "median": 18.9,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "bmi_change": {
+                "unit": "BMI change; exact basis unverified",
+                "feature_type": "numeric",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "minimum": -3.0,
+                    "maximum": 1.54,
+                    "median": -3.0,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "condition_severity_change": {
+                "unit": "score difference",
+                "feature_type": "numeric",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "minimum": -0.2,
+                    "maximum": 0.15,
+                    "median": 0.0,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "nutritional_gap_score": {
+                "unit": "dataset score",
+                "feature_type": "numeric",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 3.0,
+                    "median": 3.0,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "compliance_rate": {
+                "unit": "fraction",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.781,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "compliance_improvement": {
+                "unit": "compliance change; exact basis unverified",
+                "feature_type": "numeric",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "minimum": -0.52,
+                    "maximum": 0.923,
+                    "median": 0.031,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "previous_quarter_bmi": {
+                "unit": "kg/m^2",
+                "feature_type": "numeric",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "minimum": 14.0,
+                    "maximum": 37.3,
+                    "median": 19.8,
+                    "missing_count": 3300
+                },
+                "clinical_range_verified": false
+            },
+            "previous_quarter_compliance": {
+                "unit": "fraction",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.0,
+                    "maximum": 1.0,
+                    "median": 0.775,
+                    "missing_count": 3300
+                },
+                "clinical_range_verified": false
+            },
+            "quarterly_bmi_difference": {
+                "unit": "kg/m^2 difference",
+                "feature_type": "numeric",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "minimum": -3.0000000000000036,
+                    "maximum": 1.5,
+                    "median": -2.6999999999999993,
+                    "missing_count": 3300
+                },
+                "clinical_range_verified": false
+            },
+            "quarterly_compliance_difference": {
+                "unit": "fraction difference",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    -1,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": -0.479,
+                    "maximum": 0.921,
+                    "median": 0.0050000000000000044,
+                    "missing_count": 3300
+                },
+                "clinical_range_verified": false
+            },
+            "bmi_rolling_2quarters": {
+                "unit": "kg/m^2",
+                "feature_type": "numeric",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "minimum": 14.0,
+                    "maximum": 35.8,
+                    "median": 18.5,
+                    "missing_count": 3300
+                },
+                "clinical_range_verified": false
+            },
+            "compliance_rolling_2quarters": {
+                "unit": "fraction",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    0,
+                    1
+                ],
+                "observed_training_statistics": {
+                    "minimum": 0.236,
+                    "maximum": 0.984,
+                    "median": 0.7865,
+                    "missing_count": 3300
+                },
+                "clinical_range_verified": false
+            },
+            "quarter": {
+                "unit": "calendar quarter",
+                "feature_type": "numeric",
+                "source_supported_range": [
+                    1,
+                    4
+                ],
+                "observed_training_statistics": {
+                    "minimum": 1.0,
+                    "maximum": 4.0,
+                    "median": 3.0,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            },
+            "health_trend": {
+                "unit": "categorical",
+                "feature_type": "categorical",
+                "source_supported_range": null,
+                "observed_training_statistics": {
+                    "observed_unique_count": 3,
+                    "missing_count": 0
+                },
+                "clinical_range_verified": false
+            }
+        }
+    },
+    "observed_ranges_are_clinical_limits": false
+}

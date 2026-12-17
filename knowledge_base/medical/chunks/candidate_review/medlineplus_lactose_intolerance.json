@@ -1,0 +1,81 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_lactose_intolerance",
+    "chunk_count": 1,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "medlineplus_lactose_intolerance_chk_0000_492053d3",
+            "source_id": "medlineplus_lactose_intolerance",
+            "organization_id": "medlineplus",
+            "document_title": "Lactose Intolerance",
+            "source_url": "https://medlineplus.gov/lactoseintolerance.html",
+            "official_document_url": "https://medlineplus.gov/lactoseintolerance.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1999-11-23",
+            "last_updated_date": "2024-12-03",
+            "language": "en",
+            "medical_domains": [
+                "food_intolerances"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_lactose_intolerance_sec_0000_207b4cab",
+            "heading_path": [
+                "Lactose Intolerance"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "medlineplus_lactose_intolerance_blk_0000",
+                "medlineplus_lactose_intolerance_blk_0001",
+                "medlineplus_lactose_intolerance_blk_0002",
+                "medlineplus_lactose_intolerance_blk_0003",
+                "medlineplus_lactose_intolerance_blk_0004",
+                "medlineplus_lactose_intolerance_blk_0005",
+                "medlineplus_lactose_intolerance_blk_0006"
+            ],
+            "original_source_locations": [
+                "html:#mplus-content article .page-info h1",
+                "html:#mplus-content article .page-info .alsocalled",
+                "html:p[1]",
+                "html:ul[2]",
+                "html:p[3]",
+                "html:p[4]",
+                "html:p[5]"
+            ],
+            "chunk_text": "[Lactose Intolerance]\nAlso called: Dairy product intolerance, Lactase deficiency, Milk intolerance\n\nLactose intolerance means that you cannot digest foods with lactose in them. Lactose is the sugar found in milk and foods made with milk. After eating foods with lactose in them, you may feel sick to your stomach. You may also have:\n- Gas\n- Diarrhea\n- Swelling in your stomach\n\nYour doctor may do a blood, breath or stool test to find out if your problems are due to lactose intolerance.\n\nLactose intolerance is not serious. Eating less food with lactose, or using pills or drops to help you digest lactose usually helps. You may need to take a calcium supplement if you don't get enough of it from your diet, since milk and foods made with milk are the most common source of calcium for most people.\n\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+            "character_count": 871,
+            "word_count": 150,
+            "estimated_token_count": 213,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [
+                "Also called: Dairy product intolerance, Lactase deficiency, Milk intolerance"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "f633da5cf58d1ac8c7f4664d0d49363a7e31bb8f415e382737eed2e4dc01b6f5",
+            "extracted_document_sha256": "38464871ae0b67545f456c894db2a19358c18513fbb7055c6194c930a453086f",
+            "chunk_sha256": "bac28fb7ac006a862deb240504d2a5689d1d862aa9e4c20680af0393a09cfc3f",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

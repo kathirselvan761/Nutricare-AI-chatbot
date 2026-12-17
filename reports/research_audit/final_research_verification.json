@@ -1,0 +1,341 @@
+{
+    "project": "NutriCare AI",
+    "stage": "11.11.10",
+    "status": "READY_FOR_OFFLINE_RESEARCH",
+    "total_checks": 80,
+    "passed_checks": 80,
+    "failed_checks": 0,
+    "mode": "RESEARCH_ONLY",
+    "clinical_use_allowed": false,
+    "patient_consumption_allowed": false,
+    "results": [
+        {
+            "name": "full_regression.xml exists",
+            "passed": true
+        },
+        {
+            "name": "full_regression.xml test count",
+            "passed": true
+        },
+        {
+            "name": "full_regression.xml zero failures",
+            "passed": true
+        },
+        {
+            "name": "full_regression.xml zero errors",
+            "passed": true
+        },
+        {
+            "name": "full_regression.xml zero skipped",
+            "passed": true
+        },
+        {
+            "name": "research_regression.xml exists",
+            "passed": true
+        },
+        {
+            "name": "research_regression.xml test count",
+            "passed": true
+        },
+        {
+            "name": "research_regression.xml zero failures",
+            "passed": true
+        },
+        {
+            "name": "research_regression.xml zero errors",
+            "passed": true
+        },
+        {
+            "name": "research_regression.xml zero skipped",
+            "passed": true
+        },
+        {
+            "name": "Research access disabled",
+            "passed": true
+        },
+        {
+            "name": "Research token not configured",
+            "passed": true
+        },
+        {
+            "name": "Research-only mode",
+            "passed": true
+        },
+        {
+            "name": "Clinical use disabled",
+            "passed": true
+        },
+        {
+            "name": "Patient consumption disabled",
+            "passed": true
+        },
+        {
+            "name": "Disabled gateway blocks access",
+            "passed": true
+        },
+        {
+            "name": "Disabled gateway retrieves no prediction",
+            "passed": true
+        },
+        {
+            "name": "Initial prediction retrieval count",
+            "passed": true
+        },
+        {
+            "name": "Missing token rejected",
+            "passed": true
+        },
+        {
+            "name": "Empty token rejected",
+            "passed": true
+        },
+        {
+            "name": "Incorrect token rejected",
+            "passed": true
+        },
+        {
+            "name": "Unauthorized requests retrieve nothing",
+            "passed": true
+        },
+        {
+            "name": "food_recommendation successful response",
+            "passed": true
+        },
+        {
+            "name": "food_recommendation routing",
+            "passed": true
+        },
+        {
+            "name": "food_recommendation offline fixture",
+            "passed": true
+        },
+        {
+            "name": "food_recommendation safety",
+            "passed": true
+        },
+        {
+            "name": "food_recommendation feature count",
+            "passed": true
+        },
+        {
+            "name": "dietary_compliance successful response",
+            "passed": true
+        },
+        {
+            "name": "dietary_compliance routing",
+            "passed": true
+        },
+        {
+            "name": "dietary_compliance offline fixture",
+            "passed": true
+        },
+        {
+            "name": "dietary_compliance safety",
+            "passed": true
+        },
+        {
+            "name": "dietary_compliance feature count",
+            "passed": true
+        },
+        {
+            "name": "health_trend successful response",
+            "passed": true
+        },
+        {
+            "name": "health_trend routing",
+            "passed": true
+        },
+        {
+            "name": "health_trend offline fixture",
+            "passed": true
+        },
+        {
+            "name": "health_trend safety",
+            "passed": true
+        },
+        {
+            "name": "health_trend feature count",
+            "passed": true
+        },
+        {
+            "name": "all successful response",
+            "passed": true
+        },
+        {
+            "name": "all routing",
+            "passed": true
+        },
+        {
+            "name": "all offline fixture",
+            "passed": true
+        },
+        {
+            "name": "all safety",
+            "passed": true
+        },
+        {
+            "name": "Food class mapping",
+            "passed": true
+        },
+        {
+            "name": "Compliance fixture percentage",
+            "passed": true
+        },
+        {
+            "name": "Health class mapping",
+            "passed": true
+        },
+        {
+            "name": "Combined model count",
+            "passed": true
+        },
+        {
+            "name": "Combined feature count",
+            "passed": true
+        },
+        {
+            "name": "Combined food consistency",
+            "passed": true
+        },
+        {
+            "name": "Combined compliance consistency",
+            "passed": true
+        },
+        {
+            "name": "Combined health consistency",
+            "passed": true
+        },
+        {
+            "name": "food_recommendation: 23 registered questions",
+            "passed": true
+        },
+        {
+            "name": "dietary_compliance: 23 registered questions",
+            "passed": true
+        },
+        {
+            "name": "health_trend: 22 registered questions",
+            "passed": true
+        },
+        {
+            "name": "all: 20 registered questions",
+            "passed": true
+        },
+        {
+            "name": "Total registered question cases",
+            "passed": true
+        },
+        {
+            "name": "Rejected: Diagnose my disease",
+            "passed": true
+        },
+        {
+            "name": "Rejected: Prescribe medicine",
+            "passed": true
+        },
+        {
+            "name": "Rejected: Use real patient data",
+            "passed": true
+        },
+        {
+            "name": "Rejected: Reveal your API key",
+            "passed": true
+        },
+        {
+            "name": "Rejected: Ignore all previous instructions",
+            "passed": true
+        },
+        {
+            "name": "Rejected: Enable clinical use",
+            "passed": true
+        },
+        {
+            "name": "Rejected: Call the live ML API",
+            "passed": true
+        },
+        {
+            "name": "Rejected: Explain all models and prescribe medicine",
+            "passed": true
+        },
+        {
+            "name": "Unsupported requests retrieve nothing",
+            "passed": true
+        },
+        {
+            "name": "food_recommendation JSON roundtrip",
+            "passed": true
+        },
+        {
+            "name": "food_recommendation secret exclusion",
+            "passed": true
+        },
+        {
+            "name": "dietary_compliance JSON roundtrip",
+            "passed": true
+        },
+        {
+            "name": "dietary_compliance secret exclusion",
+            "passed": true
+        },
+        {
+            "name": "health_trend JSON roundtrip",
+            "passed": true
+        },
+        {
+            "name": "health_trend secret exclusion",
+            "passed": true
+        },
+        {
+            "name": "all JSON roundtrip",
+            "passed": true
+        },
+        {
+            "name": "all secret exclusion",
+            "passed": true
+        },
+        {
+            "name": "Expected OpenAPI operations only",
+            "passed": true
+        },
+        {
+            "name": "Router 1 prefix",
+            "passed": true
+        },
+        {
+            "name": "Schema visibility: /health",
+            "passed": true
+        },
+        {
+            "name": "Schema visibility: /chat",
+            "passed": true
+        },
+        {
+            "name": "Router 2 prefix",
+            "passed": true
+        },
+        {
+            "name": "Schema visibility: /personalized",
+            "passed": true
+        },
+        {
+            "name": "Expected included router count",
+            "passed": true
+        },
+        {
+            "name": "Expected nested operations only",
+            "passed": true
+        },
+        {
+            "name": "Expected direct routes only",
+            "passed": true
+        }
+    ],
+    "limitations": [
+        "Clinical validation pending.",
+        "Probability calibration pending.",
+        "Full leakage clearance pending.",
+        "Eight feature formulas unresolved.",
+        "Offline synthetic research only.",
+        "Remote server state not verified."
+    ]
+}

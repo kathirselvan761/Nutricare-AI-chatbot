@@ -1,0 +1,3010 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "nhs_balanced_diet",
+    "organization_id": "nhs",
+    "document_title": "Eating a balanced diet",
+    "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+    "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555",
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "cleaned_timestamp": "2026-12-17T02:24:04.333788+00:00",
+    "cleaned_blocks": [
+        {
+            "block_id": "nhs_balanced_diet_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Eating a balanced diet"
+            ],
+            "source_location": "html:main#maincontent h1",
+            "original_text": "Eating a balanced diet",
+            "cleaned_text": "Eating a balanced diet",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 1,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0000",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 22,
+                    "chars_after": 22,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0001",
+            "block_type": "paragraph",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Eating a balanced diet"
+            ],
+            "source_location": "html:p[3]",
+            "original_text": "Eating a healthy, balanced diet is an important part of maintaining good health and can help you feel your best.",
+            "cleaned_text": "Eating a healthy, balanced diet is an important part of maintaining good health and can help you feel your best.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0001",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 112,
+                    "chars_after": 112,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0002",
+            "block_type": "paragraph",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Eating a balanced diet"
+            ],
+            "source_location": "html:p[4]",
+            "original_text": "This means eating a wide variety of foods in the right proportions, and consuming the right amount of food and drink to achieve and maintain a healthy body weight.",
+            "cleaned_text": "This means eating a wide variety of foods in the right proportions, and consuming the right amount of food and drink to achieve and maintain a healthy body weight.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0002",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 163,
+                    "chars_after": 163,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0003",
+            "block_type": "paragraph",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Eating a balanced diet"
+            ],
+            "source_location": "html:p[5]",
+            "original_text": "This page covers healthy eating advice for the general population.",
+            "cleaned_text": "This page covers healthy eating advice for the general population.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0003",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 66,
+                    "chars_after": 66,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Eating a balanced diet"
+            ],
+            "source_location": "html:p[6]",
+            "original_text": "People with special dietary needs or a medical condition should ask their doctor or a registered dietitian for advice.",
+            "cleaned_text": "People with special dietary needs or a medical condition should ask their doctor or a registered dietitian for advice.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0004",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 118,
+                    "chars_after": 118,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0005",
+            "block_type": "heading",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Food groups in your diet"
+            ],
+            "source_location": "html:h2[8]",
+            "original_text": "Food groups in your diet",
+            "cleaned_text": "Food groups in your diet",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0005",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 24,
+                    "chars_after": 24,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Food groups in your diet"
+            ],
+            "source_location": "html:p[9]",
+            "original_text": "The Eatwell Guide shows that to have a healthy, balanced diet, people should try to:",
+            "cleaned_text": "The Eatwell Guide shows that to have a healthy, balanced diet, people should try to:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0006",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 84,
+                    "chars_after": 84,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0007",
+            "block_type": "unordered_list",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Food groups in your diet"
+            ],
+            "source_location": "html:ul[10]",
+            "original_text": "eat at least 5 portions of a variety of fruit and vegetables every day (see 5 A Day )\nbase meals on higher-fibre starchy foods like potatoes, bread, rice or pasta\nhave some dairy or dairy alternatives (such as soya drinks)\neat some beans, pulses, fish, eggs, meat and other protein\nchoose unsaturated oils and spreads, and eat them in small amounts\ndrink at least 6 to 8 glasses of fluids a day – this can include tap and bottled water, tea, coffee and fruit juice",
+            "cleaned_text": "eat at least 5 portions of a variety of fruit and vegetables every day (see 5 A Day )\nbase meals on higher-fibre starchy foods like potatoes, bread, rice or pasta\nhave some dairy or dairy alternatives (such as soya drinks)\neat some beans, pulses, fish, eggs, meat and other protein\nchoose unsaturated oils and spreads, and eat them in small amounts\ndrink at least 6 to 8 glasses of fluids a day – this can include tap and bottled water, tea, coffee and fruit juice",
+            "cleaned_items": [
+                "eat at least 5 portions of a variety of fruit and vegetables every day (see 5 A Day )",
+                "base meals on higher-fibre starchy foods like potatoes, bread, rice or pasta",
+                "have some dairy or dairy alternatives (such as soya drinks)",
+                "eat some beans, pulses, fish, eggs, meat and other protein",
+                "choose unsaturated oils and spreads, and eat them in small amounts",
+                "drink at least 6 to 8 glasses of fluids a day – this can include tap and bottled water, tea, coffee and fruit juice"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0007",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 464,
+                    "chars_after": 464,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0008",
+            "block_type": "paragraph",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Food groups in your diet"
+            ],
+            "source_location": "html:p[11]",
+            "original_text": "If you're having foods and drinks that are high in fat, salt and sugar, have these less often and in small amounts.",
+            "cleaned_text": "If you're having foods and drinks that are high in fat, salt and sugar, have these less often and in small amounts.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0008",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 115,
+                    "chars_after": 115,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0009",
+            "block_type": "paragraph",
+            "block_order": 9,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Food groups in your diet"
+            ],
+            "source_location": "html:p[12]",
+            "original_text": "Try to choose a variety of different foods from the 5 main food groups to get a wide range of nutrients.",
+            "cleaned_text": "Try to choose a variety of different foods from the 5 main food groups to get a wide range of nutrients.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0009",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 104,
+                    "chars_after": 104,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0010",
+            "block_type": "paragraph",
+            "block_order": 10,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Food groups in your diet"
+            ],
+            "source_location": "html:p[13]",
+            "original_text": "Most people in the UK eat and drink too many calories, too much saturated fat, sugar and salt, and not enough fruit, vegetables, oily fish or fibre .",
+            "cleaned_text": "Most people in the UK eat and drink too many calories, too much saturated fat, sugar and salt, and not enough fruit, vegetables, oily fish or fibre .",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0010",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 149,
+                    "chars_after": 149,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0011",
+            "block_type": "paragraph",
+            "block_order": 11,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Food groups in your diet"
+            ],
+            "source_location": "html:p[14]",
+            "original_text": "The Eatwell Guide does not apply to children under the age of 2 because they have different nutritional needs.",
+            "cleaned_text": "The Eatwell Guide does not apply to children under the age of 2 because they have different nutritional needs.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0011",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 110,
+                    "chars_after": 110,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0012",
+            "block_type": "paragraph",
+            "block_order": 12,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Food groups in your diet"
+            ],
+            "source_location": "html:p[15]",
+            "original_text": "After the age of 2 years, children should move to eating the same foods as the rest of the family in the proportions shown in the Eatwell Guide.",
+            "cleaned_text": "After the age of 2 years, children should move to eating the same foods as the rest of the family in the proportions shown in the Eatwell Guide.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0012",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 144,
+                    "chars_after": 144,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0013",
+            "block_type": "heading",
+            "block_order": 13,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "source_location": "html:h2[17]",
+            "original_text": "Fruit and vegetables: are you getting your 5 A Day?",
+            "cleaned_text": "Fruit and vegetables: are you getting your 5 A Day?",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0013",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 51,
+                    "chars_after": 51,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0014",
+            "block_type": "paragraph",
+            "block_order": 14,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "source_location": "html:p[18]",
+            "original_text": "Fruit and vegetables are a good source of vitamins and minerals and fibre, and should make up just over a third of the food you eat each day.",
+            "cleaned_text": "Fruit and vegetables are a good source of vitamins and minerals and fibre, and should make up just over a third of the food you eat each day.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0014",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 141,
+                    "chars_after": 141,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0015",
+            "block_type": "paragraph",
+            "block_order": 15,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "source_location": "html:p[19]",
+            "original_text": "It's recommended that you eat at least 5 portions of a variety of fruit and vegetables every day. They can be fresh, frozen, canned, dried or juiced.",
+            "cleaned_text": "It's recommended that you eat at least 5 portions of a variety of fruit and vegetables every day. They can be fresh, frozen, canned, dried or juiced.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0015",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 149,
+                    "chars_after": 149,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0016",
+            "block_type": "paragraph",
+            "block_order": 16,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "source_location": "html:p[20]",
+            "original_text": "There's evidence that people who eat at least 5 portions of fruit and vegetables a day can have a lower risk of heart disease, stroke and some cancers.",
+            "cleaned_text": "There's evidence that people who eat at least 5 portions of fruit and vegetables a day can have a lower risk of heart disease, stroke and some cancers.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0016",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 151,
+                    "chars_after": 151,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0017",
+            "block_type": "paragraph",
+            "block_order": 17,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "source_location": "html:p[21]",
+            "original_text": "Eating 5 portions is not as hard as it sounds.",
+            "cleaned_text": "Eating 5 portions is not as hard as it sounds.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0017",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 46,
+                    "chars_after": 46,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0018",
+            "block_type": "paragraph",
+            "block_order": 18,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "source_location": "html:p[22]",
+            "original_text": "A portion is:",
+            "cleaned_text": "A portion is:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0018",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 13,
+                    "chars_after": 13,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0019",
+            "block_type": "unordered_list",
+            "block_order": 19,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "source_location": "html:ul[23]",
+            "original_text": "80g of fresh, canned or frozen fruit and vegetables\n80g of beans (kidney, soy and butter beans) and pulses (lentils and chickpeas)\n30g of dried fruit – which should be kept to mealtimes\n150ml glass of fruit juice or smoothie – but do not have more than 1 portion a day as these drinks are sugary and can damage teeth",
+            "cleaned_text": "80g of fresh, canned or frozen fruit and vegetables\n80g of beans (kidney, soy and butter beans) and pulses (lentils and chickpeas)\n30g of dried fruit – which should be kept to mealtimes\n150ml glass of fruit juice or smoothie – but do not have more than 1 portion a day as these drinks are sugary and can damage teeth",
+            "cleaned_items": [
+                "80g of fresh, canned or frozen fruit and vegetables",
+                "80g of beans (kidney, soy and butter beans) and pulses (lentils and chickpeas)",
+                "30g of dried fruit – which should be kept to mealtimes",
+                "150ml glass of fruit juice or smoothie – but do not have more than 1 portion a day as these drinks are sugary and can damage teeth"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0019",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 316,
+                    "chars_after": 316,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0020",
+            "block_type": "paragraph",
+            "block_order": 20,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "source_location": "html:p[24]",
+            "original_text": "Just 1 apple, banana, pear or similar-sized fruit is 1 portion each.",
+            "cleaned_text": "Just 1 apple, banana, pear or similar-sized fruit is 1 portion each.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0020",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 68,
+                    "chars_after": 68,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0021",
+            "block_type": "paragraph",
+            "block_order": 21,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "source_location": "html:p[25]",
+            "original_text": "A slice of pineapple or melon is also 1 portion, and 3 heaped tablespoons of vegetables is another portion.",
+            "cleaned_text": "A slice of pineapple or melon is also 1 portion, and 3 heaped tablespoons of vegetables is another portion.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0021",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 107,
+                    "chars_after": 107,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0022",
+            "block_type": "paragraph",
+            "block_order": 22,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "source_location": "html:p[26]",
+            "original_text": "Adding a tablespoon of dried fruit, such as raisins, to your morning cereal is an easy way to get 1 portion.",
+            "cleaned_text": "Adding a tablespoon of dried fruit, such as raisins, to your morning cereal is an easy way to get 1 portion.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0022",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 108,
+                    "chars_after": 108,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0023",
+            "block_type": "paragraph",
+            "block_order": 23,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "source_location": "html:p[27]",
+            "original_text": "You could also swap your mid-morning biscuit for a banana and add a side salad to your lunch.",
+            "cleaned_text": "You could also swap your mid-morning biscuit for a banana and add a side salad to your lunch.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0023",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 93,
+                    "chars_after": 93,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0024",
+            "block_type": "paragraph",
+            "block_order": 24,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "source_location": "html:p[28]",
+            "original_text": "In the evening, have a portion of vegetables with dinner and fresh fruit with plain, lower-fat yoghurt for dessert to reach your 5 A Day.",
+            "cleaned_text": "In the evening, have a portion of vegetables with dinner and fresh fruit with plain, lower-fat yoghurt for dessert to reach your 5 A Day.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0024",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 137,
+                    "chars_after": 137,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0025",
+            "block_type": "paragraph",
+            "block_order": 25,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "source_location": "html:p[29]",
+            "original_text": "Find out more about what counts towards your 5 A Day",
+            "cleaned_text": "Find out more about what counts towards your 5 A Day",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0025",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 52,
+                    "chars_after": 52,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0026",
+            "block_type": "heading",
+            "block_order": 26,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Starchy foods in your diet"
+            ],
+            "source_location": "html:h2[31]",
+            "original_text": "Starchy foods in your diet",
+            "cleaned_text": "Starchy foods in your diet",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0026",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 26,
+                    "chars_after": 26,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0027",
+            "block_type": "paragraph",
+            "block_order": 27,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Starchy foods in your diet"
+            ],
+            "source_location": "html:p[32]",
+            "original_text": "Starchy foods should make up just over a third of everything you eat. This means your meals should be based on these foods.",
+            "cleaned_text": "Starchy foods should make up just over a third of everything you eat. This means your meals should be based on these foods.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0027",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 123,
+                    "chars_after": 123,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0028",
+            "block_type": "paragraph",
+            "block_order": 28,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Starchy foods in your diet"
+            ],
+            "source_location": "html:p[33]",
+            "original_text": "Choose wholegrain or wholemeal varieties of starchy foods, such as brown rice, wholewheat pasta, and brown, wholemeal or higher-fibre white bread.",
+            "cleaned_text": "Choose wholegrain or wholemeal varieties of starchy foods, such as brown rice, wholewheat pasta, and brown, wholemeal or higher-fibre white bread.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0028",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 146,
+                    "chars_after": 146,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0029",
+            "block_type": "paragraph",
+            "block_order": 29,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Starchy foods in your diet"
+            ],
+            "source_location": "html:p[34]",
+            "original_text": "They contain more fibre, and usually more vitamins and minerals, than white varieties.",
+            "cleaned_text": "They contain more fibre, and usually more vitamins and minerals, than white varieties.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0029",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 86,
+                    "chars_after": 86,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0030",
+            "block_type": "paragraph",
+            "block_order": 30,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Starchy foods in your diet"
+            ],
+            "source_location": "html:p[35]",
+            "original_text": "Potatoes with the skins on are a great source of fibre and vitamins. For example, when having boiled potatoes or a jacket potato, eat the skin too.",
+            "cleaned_text": "Potatoes with the skins on are a great source of fibre and vitamins. For example, when having boiled potatoes or a jacket potato, eat the skin too.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0030",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 147,
+                    "chars_after": 147,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0031",
+            "block_type": "paragraph",
+            "block_order": 31,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Starchy foods in your diet"
+            ],
+            "source_location": "html:p[36]",
+            "original_text": "Find out more about starchy foods",
+            "cleaned_text": "Find out more about starchy foods",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0031",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 33,
+                    "chars_after": 33,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0032",
+            "block_type": "heading",
+            "block_order": 32,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Milk and dairy foods (and alternatives)"
+            ],
+            "source_location": "html:h2[38]",
+            "original_text": "Milk and dairy foods (and alternatives)",
+            "cleaned_text": "Milk and dairy foods (and alternatives)",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0032",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 39,
+                    "chars_after": 39,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0033",
+            "block_type": "paragraph",
+            "block_order": 33,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Milk and dairy foods (and alternatives)"
+            ],
+            "source_location": "html:p[39]",
+            "original_text": "Milk and dairy foods, such as cheese and yoghurt, are good sources of protein. They also contain calcium, which helps keep your bones healthy.",
+            "cleaned_text": "Milk and dairy foods, such as cheese and yoghurt, are good sources of protein. They also contain calcium, which helps keep your bones healthy.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0033",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 142,
+                    "chars_after": 142,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0034",
+            "block_type": "paragraph",
+            "block_order": 34,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Milk and dairy foods (and alternatives)"
+            ],
+            "source_location": "html:p[40]",
+            "original_text": "Go for lower-fat and lower-sugar products where possible.",
+            "cleaned_text": "Go for lower-fat and lower-sugar products where possible.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0034",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 57,
+                    "chars_after": 57,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0035",
+            "block_type": "paragraph",
+            "block_order": 35,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Milk and dairy foods (and alternatives)"
+            ],
+            "source_location": "html:p[41]",
+            "original_text": "Choose semi-skimmed, 1% fat or skimmed milk, as well as lower-fat hard cheeses or cottage cheese, and lower-fat, lower-sugar yoghurt.",
+            "cleaned_text": "Choose semi-skimmed, 1% fat or skimmed milk, as well as lower-fat hard cheeses or cottage cheese, and lower-fat, lower-sugar yoghurt.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0035",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 133,
+                    "chars_after": 133,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0036",
+            "block_type": "paragraph",
+            "block_order": 36,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Milk and dairy foods (and alternatives)"
+            ],
+            "source_location": "html:p[42]",
+            "original_text": "Dairy alternatives, such as soya drinks, are also included in this food group.",
+            "cleaned_text": "Dairy alternatives, such as soya drinks, are also included in this food group.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0036",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 78,
+                    "chars_after": 78,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0037",
+            "block_type": "paragraph",
+            "block_order": 37,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Milk and dairy foods (and alternatives)"
+            ],
+            "source_location": "html:p[43]",
+            "original_text": "When buying alternatives, choose unsweetened versions that are fortified with vitamins and minerals, such as vitamin D and calcium.",
+            "cleaned_text": "When buying alternatives, choose unsweetened versions that are fortified with vitamins and minerals, such as vitamin D and calcium.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0037",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 131,
+                    "chars_after": 131,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0038",
+            "block_type": "paragraph",
+            "block_order": 38,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Milk and dairy foods (and alternatives)"
+            ],
+            "source_location": "html:p[44]",
+            "original_text": "Find out more about milk and dairy foods",
+            "cleaned_text": "Find out more about milk and dairy foods",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0038",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 40,
+                    "chars_after": 40,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0039",
+            "block_type": "heading",
+            "block_order": 39,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "source_location": "html:h2[46]",
+            "original_text": "Beans, pulses, fish, eggs, meat and other proteins",
+            "cleaned_text": "Beans, pulses, fish, eggs, meat and other proteins",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0039",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 50,
+                    "chars_after": 50,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0040",
+            "block_type": "paragraph",
+            "block_order": 40,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "source_location": "html:p[47]",
+            "original_text": "These foods are all good sources of protein, which is essential for the body to grow and repair itself.",
+            "cleaned_text": "These foods are all good sources of protein, which is essential for the body to grow and repair itself.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0040",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 103,
+                    "chars_after": 103,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0041",
+            "block_type": "paragraph",
+            "block_order": 41,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "source_location": "html:p[48]",
+            "original_text": "They're also good sources of a range of vitamins and minerals.",
+            "cleaned_text": "They're also good sources of a range of vitamins and minerals.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0041",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 62,
+                    "chars_after": 62,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0042",
+            "block_type": "paragraph",
+            "block_order": 42,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "source_location": "html:p[49]",
+            "original_text": "Meat is a good source of protein, vitamins and minerals, including iron, zinc and B vitamins. It's also one of the main sources of vitamin B12.",
+            "cleaned_text": "Meat is a good source of protein, vitamins and minerals, including iron, zinc and B vitamins. It's also one of the main sources of vitamin B12.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0042",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 143,
+                    "chars_after": 143,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0043",
+            "block_type": "paragraph",
+            "block_order": 43,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "source_location": "html:p[50]",
+            "original_text": "Choose lean cuts of meat and skinless poultry whenever possible to cut down on fat. Always cook meat thoroughly.",
+            "cleaned_text": "Choose lean cuts of meat and skinless poultry whenever possible to cut down on fat. Always cook meat thoroughly.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0043",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 112,
+                    "chars_after": 112,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0044",
+            "block_type": "paragraph",
+            "block_order": 44,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "source_location": "html:p[51]",
+            "original_text": "Try to eat less red and processed meat like bacon, ham and sausages as this may help reduce your risk of getting certain cancers, such as bowel cancer.",
+            "cleaned_text": "Try to eat less red and processed meat like bacon, ham and sausages as this may help reduce your risk of getting certain cancers, such as bowel cancer.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0044",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 151,
+                    "chars_after": 151,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0045",
+            "block_type": "paragraph",
+            "block_order": 45,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "source_location": "html:p[52]",
+            "original_text": "You should limit the amount of red and processed meat you eat each week. Try to eat no more than 70g a day.",
+            "cleaned_text": "You should limit the amount of red and processed meat you eat each week. Try to eat no more than 70g a day.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0045",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 107,
+                    "chars_after": 107,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0046",
+            "block_type": "paragraph",
+            "block_order": 46,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "source_location": "html:p[53]",
+            "original_text": "Find out more about including meat in your diet",
+            "cleaned_text": "Find out more about including meat in your diet",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0046",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 47,
+                    "chars_after": 47,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0047",
+            "block_type": "paragraph",
+            "block_order": 47,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "source_location": "html:p[54]",
+            "original_text": "Eggs and fish are also good sources of protein, and contain many vitamins and minerals. Oily fish is particularly rich in omega-3 fatty acids.",
+            "cleaned_text": "Eggs and fish are also good sources of protein, and contain many vitamins and minerals. Oily fish is particularly rich in omega-3 fatty acids.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0047",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 142,
+                    "chars_after": 142,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0048",
+            "block_type": "paragraph",
+            "block_order": 48,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "source_location": "html:p[55]",
+            "original_text": "Aim to eat at least 2 portions of fish a week, including 1 portion of oily fish.",
+            "cleaned_text": "Aim to eat at least 2 portions of fish a week, including 1 portion of oily fish.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0048",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 80,
+                    "chars_after": 80,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0049",
+            "block_type": "paragraph",
+            "block_order": 49,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "source_location": "html:p[56]",
+            "original_text": "You can choose from fresh, frozen or canned, but remember that canned and smoked fish can often be high in salt.",
+            "cleaned_text": "You can choose from fresh, frozen or canned, but remember that canned and smoked fish can often be high in salt.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0049",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 112,
+                    "chars_after": 112,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0050",
+            "block_type": "paragraph",
+            "block_order": 50,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "source_location": "html:p[57]",
+            "original_text": "Pulses, including beans, peas and lentils, are naturally very low in fat and high in fibre, protein, vitamins and minerals.",
+            "cleaned_text": "Pulses, including beans, peas and lentils, are naturally very low in fat and high in fibre, protein, vitamins and minerals.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0050",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 123,
+                    "chars_after": 123,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0051",
+            "block_type": "paragraph",
+            "block_order": 51,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "source_location": "html:p[58]",
+            "original_text": "Nuts are high in fibre, and unsalted nuts make a good snack. But they do still contain high levels of fat, so eat them in moderation.",
+            "cleaned_text": "Nuts are high in fibre, and unsalted nuts make a good snack. But they do still contain high levels of fat, so eat them in moderation.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0051",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 133,
+                    "chars_after": 133,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0052",
+            "block_type": "heading",
+            "block_order": 52,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Oils and spreads"
+            ],
+            "source_location": "html:h2[60]",
+            "original_text": "Oils and spreads",
+            "cleaned_text": "Oils and spreads",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0052",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 16,
+                    "chars_after": 16,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0053",
+            "block_type": "paragraph",
+            "block_order": 53,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Oils and spreads"
+            ],
+            "source_location": "html:p[61]",
+            "original_text": "Some fat in the diet is essential, but on average people in the UK eat too much saturated fat.",
+            "cleaned_text": "Some fat in the diet is essential, but on average people in the UK eat too much saturated fat.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0053",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 94,
+                    "chars_after": 94,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0054",
+            "block_type": "paragraph",
+            "block_order": 54,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Oils and spreads"
+            ],
+            "source_location": "html:p[62]",
+            "original_text": "It's important to get most of your fat from unsaturated oils and spreads.",
+            "cleaned_text": "It's important to get most of your fat from unsaturated oils and spreads.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0054",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 73,
+                    "chars_after": 73,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0055",
+            "block_type": "paragraph",
+            "block_order": 55,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Oils and spreads"
+            ],
+            "source_location": "html:p[63]",
+            "original_text": "Swapping to unsaturated fats can help lower cholesterol .",
+            "cleaned_text": "Swapping to unsaturated fats can help lower cholesterol .",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0055",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 57,
+                    "chars_after": 57,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0056",
+            "block_type": "paragraph",
+            "block_order": 56,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Oils and spreads"
+            ],
+            "source_location": "html:p[64]",
+            "original_text": "Remember that all types of fat are high in energy and should be eaten in small amounts.",
+            "cleaned_text": "Remember that all types of fat are high in energy and should be eaten in small amounts.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0056",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 87,
+                    "chars_after": 87,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0057",
+            "block_type": "paragraph",
+            "block_order": 57,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Oils and spreads"
+            ],
+            "source_location": "html:p[65]",
+            "original_text": "Find out more about the different types of fats",
+            "cleaned_text": "Find out more about the different types of fats",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0057",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 47,
+                    "chars_after": 47,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0058",
+            "block_type": "heading",
+            "block_order": 58,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Eat less saturated fat, sugar and salt"
+            ],
+            "source_location": "html:h2[67]",
+            "original_text": "Eat less saturated fat, sugar and salt",
+            "cleaned_text": "Eat less saturated fat, sugar and salt",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0058",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 38,
+                    "chars_after": 38,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0059",
+            "block_type": "paragraph",
+            "block_order": 59,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Eat less saturated fat, sugar and salt"
+            ],
+            "source_location": "html:p[68]",
+            "original_text": "Too much saturated fat can increase the amount of cholesterol in the blood, which increases your risk of developing heart disease .",
+            "cleaned_text": "Too much saturated fat can increase the amount of cholesterol in the blood, which increases your risk of developing heart disease .",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0059",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 131,
+                    "chars_after": 131,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0060",
+            "block_type": "paragraph",
+            "block_order": 60,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Eat less saturated fat, sugar and salt"
+            ],
+            "source_location": "html:p[69]",
+            "original_text": "Regularly consuming foods and drinks high in sugar increases your risk of obesity and tooth decay .",
+            "cleaned_text": "Regularly consuming foods and drinks high in sugar increases your risk of obesity and tooth decay .",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0060",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 99,
+                    "chars_after": 99,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0061",
+            "block_type": "paragraph",
+            "block_order": 61,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Eat less saturated fat, sugar and salt"
+            ],
+            "source_location": "html:p[70]",
+            "original_text": "Eating too much salt can raise your blood pressure, which increases your risk of getting heart disease or having a stroke.",
+            "cleaned_text": "Eating too much salt can raise your blood pressure, which increases your risk of getting heart disease or having a stroke.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0061",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 122,
+                    "chars_after": 122,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0062",
+            "block_type": "paragraph",
+            "block_order": 62,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Eat less saturated fat, sugar and salt"
+            ],
+            "source_location": "html:p[71]",
+            "original_text": "See 8 tips for healthy eating to find out more about why you need to cut down on saturated fat, sugar and salt, which foods they're found in and how to make healthier choices.",
+            "cleaned_text": "See 8 tips for healthy eating to find out more about why you need to cut down on saturated fat, sugar and salt, which foods they're found in and how to make healthier choices.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0062",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 175,
+                    "chars_after": 175,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0063",
+            "block_type": "paragraph",
+            "block_order": 63,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Eat less saturated fat, sugar and salt"
+            ],
+            "source_location": "html:p[72]",
+            "original_text": "Find out more about how to eat less saturated fat",
+            "cleaned_text": "Find out more about how to eat less saturated fat",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0063",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 49,
+                    "chars_after": 49,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0064",
+            "block_type": "heading",
+            "block_order": 64,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Need to lose weight?"
+            ],
+            "source_location": "html:h2[74]",
+            "original_text": "Need to lose weight?",
+            "cleaned_text": "Need to lose weight?",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0064",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 20,
+                    "chars_after": 20,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0065",
+            "block_type": "paragraph",
+            "block_order": 65,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Need to lose weight?"
+            ],
+            "source_location": "html:p[75]",
+            "original_text": "Most adults in England are overweight or obese. Check whether you're a healthy weight using the BMI calculator .",
+            "cleaned_text": "Most adults in England are overweight or obese. Check whether you're a healthy weight using the BMI calculator .",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0065",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 112,
+                    "chars_after": 112,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0066",
+            "block_type": "paragraph",
+            "block_order": 66,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Need to lose weight?"
+            ],
+            "source_location": "html:p[76]",
+            "original_text": "If you need to lose weight, you can use the NHS weight loss plan . It's a free 12-week diet and exercise plan to help you lose weight and develop healthier habits.",
+            "cleaned_text": "If you need to lose weight, you can use the NHS weight loss plan . It's a free 12-week diet and exercise plan to help you lose weight and develop healthier habits.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0066",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 163,
+                    "chars_after": 163,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0067",
+            "block_type": "heading",
+            "block_order": 67,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Take the Healthy Choices quiz"
+            ],
+            "source_location": "html:h2[78]",
+            "original_text": "Take the Healthy Choices quiz",
+            "cleaned_text": "Take the Healthy Choices quiz",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0067",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 29,
+                    "chars_after": 29,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0068",
+            "block_type": "paragraph",
+            "block_order": 68,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Take the Healthy Choices quiz"
+            ],
+            "source_location": "html:p[79]",
+            "original_text": "If you want to improve your health and wellbeing but are not sure where to start, the Healthy Choices quiz on the NHS Better Health website can give you personalised advice about how to live a healthier life.",
+            "cleaned_text": "If you want to improve your health and wellbeing but are not sure where to start, the Healthy Choices quiz on the NHS Better Health website can give you personalised advice about how to live a healthier life.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0068",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 208,
+                    "chars_after": 208,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0069",
+            "block_type": "heading",
+            "block_order": 69,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Video: Eating well on a budget"
+            ],
+            "source_location": "html:h2[82]",
+            "original_text": "Video: Eating well on a budget",
+            "cleaned_text": "Video: Eating well on a budget",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0069",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 30,
+                    "chars_after": 30,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0070",
+            "block_type": "paragraph",
+            "block_order": 70,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Video: Eating well on a budget"
+            ],
+            "source_location": "html:p[83]",
+            "original_text": "In this video, a dietitian gives advice on how to eat healthily on a budget",
+            "cleaned_text": "In this video, a dietitian gives advice on how to eat healthily on a budget",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0070",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 75,
+                    "chars_after": 75,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0071",
+            "block_type": "note",
+            "block_order": 71,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Video: Eating well on a budget"
+            ],
+            "source_location": "html:main#maincontent .nhsuk-u-secondary-text-color",
+            "original_text": "Page last reviewed: 30 June 2026",
+            "cleaned_text": "Page last reviewed: 30 June 2026",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": "provenance_note",
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0071",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 32,
+                    "chars_after": 32,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "nhs_balanced_diet_blk_0072",
+            "block_type": "note",
+            "block_order": 72,
+            "heading_hierarchy": [
+                "Eating a balanced diet",
+                "Video: Eating well on a budget"
+            ],
+            "source_location": "html:main#maincontent .nhsuk-u-secondary-text-color",
+            "original_text": "Next review due: 30 June 2029",
+            "cleaned_text": "Next review due: 30 June 2029",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": "provenance_note",
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "nhs_balanced_diet_blk_0072",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 29,
+                    "chars_after": 29,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        }
+    ],
+    "operations": [
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0000",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 22,
+            "chars_after": 22,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0001",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 112,
+            "chars_after": 112,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0002",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 163,
+            "chars_after": 163,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0003",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 66,
+            "chars_after": 66,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0004",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 118,
+            "chars_after": 118,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0005",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 24,
+            "chars_after": 24,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0006",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 84,
+            "chars_after": 84,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0007",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 464,
+            "chars_after": 464,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0008",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 115,
+            "chars_after": 115,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0009",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 104,
+            "chars_after": 104,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0010",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 149,
+            "chars_after": 149,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0011",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 110,
+            "chars_after": 110,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0012",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 144,
+            "chars_after": 144,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0013",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 51,
+            "chars_after": 51,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0014",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 141,
+            "chars_after": 141,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0015",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 149,
+            "chars_after": 149,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0016",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 151,
+            "chars_after": 151,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0017",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 46,
+            "chars_after": 46,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0018",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 13,
+            "chars_after": 13,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0019",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 316,
+            "chars_after": 316,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0020",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 68,
+            "chars_after": 68,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0021",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 107,
+            "chars_after": 107,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0022",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 108,
+            "chars_after": 108,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0023",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 93,
+            "chars_after": 93,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0024",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 137,
+            "chars_after": 137,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0025",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 52,
+            "chars_after": 52,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0026",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 26,
+            "chars_after": 26,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0027",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 123,
+            "chars_after": 123,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0028",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 146,
+            "chars_after": 146,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0029",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 86,
+            "chars_after": 86,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0030",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 147,
+            "chars_after": 147,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0031",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 33,
+            "chars_after": 33,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0032",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 39,
+            "chars_after": 39,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0033",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 142,
+            "chars_after": 142,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0034",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 57,
+            "chars_after": 57,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0035",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 133,
+            "chars_after": 133,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0036",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 78,
+            "chars_after": 78,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0037",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 131,
+            "chars_after": 131,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0038",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 40,
+            "chars_after": 40,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0039",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 50,
+            "chars_after": 50,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0040",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 103,
+            "chars_after": 103,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0041",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 62,
+            "chars_after": 62,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0042",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 143,
+            "chars_after": 143,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0043",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 112,
+            "chars_after": 112,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0044",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 151,
+            "chars_after": 151,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0045",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 107,
+            "chars_after": 107,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0046",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 47,
+            "chars_after": 47,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0047",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 142,
+            "chars_after": 142,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0048",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 80,
+            "chars_after": 80,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0049",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 112,
+            "chars_after": 112,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0050",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 123,
+            "chars_after": 123,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0051",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 133,
+            "chars_after": 133,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0052",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 16,
+            "chars_after": 16,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0053",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 94,
+            "chars_after": 94,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0054",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 73,
+            "chars_after": 73,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0055",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 57,
+            "chars_after": 57,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0056",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 87,
+            "chars_after": 87,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0057",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 47,
+            "chars_after": 47,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0058",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 38,
+            "chars_after": 38,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0059",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 131,
+            "chars_after": 131,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0060",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 99,
+            "chars_after": 99,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0061",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 122,
+            "chars_after": 122,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0062",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 175,
+            "chars_after": 175,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0063",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 49,
+            "chars_after": 49,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0064",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 20,
+            "chars_after": 20,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0065",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 112,
+            "chars_after": 112,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0066",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 163,
+            "chars_after": 163,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0067",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 29,
+            "chars_after": 29,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0068",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 208,
+            "chars_after": 208,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0069",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 30,
+            "chars_after": 30,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0070",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 75,
+            "chars_after": 75,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0071",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 32,
+            "chars_after": 32,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "nhs_balanced_diet_blk_0072",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 29,
+            "chars_after": 29,
+            "changed": false
+        }
+    ],
+    "preservation_result": {
+        "source_id": "nhs_balanced_diet",
+        "passed": true,
+        "checks": [
+            [
+                "block_alignment",
+                true
+            ],
+            [
+                "numbers_ranges_decimals",
+                true
+            ],
+            [
+                "inequality_symbols",
+                true
+            ],
+            [
+                "measurement_units",
+                true
+            ],
+            [
+                "medical_negations",
+                true
+            ],
+            [
+                "tamil_unicode",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "lists_preserved",
+                true
+            ],
+            [
+                "tables_preserved",
+                true
+            ],
+            [
+                "references_and_footnotes",
+                true
+            ]
+        ],
+        "flags": [],
+        "missing_numbers_or_units": [],
+        "missing_negations": [],
+        "missing_warnings": [],
+        "tamil_script_preserved": true,
+        "block_count_matched": true
+    },
+    "requires_review": false,
+    "cleaning_warnings": [],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

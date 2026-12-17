@@ -1,0 +1,749 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_pcos",
+    "chunk_count": 12,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "medlineplus_pcos_chk_0000_f2405827",
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "official_document_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2011-11-02",
+            "last_updated_date": "2026-09-22",
+            "language": "en",
+            "medical_domains": [
+                "pcos"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_pcos_sec_0000_b9c63b10",
+            "heading_path": [
+                "Polycystic Ovary Syndrome"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0000",
+                "medlineplus_pcos_blk_0001"
+            ],
+            "original_source_locations": [
+                "html:#mplus-content article .page-info h1",
+                "html:#mplus-content article .page-info .alsocalled"
+            ],
+            "chunk_text": "[Polycystic Ovary Syndrome]\nAlso called: PCOS, Stein-Leventhal Syndrome",
+            "character_count": 71,
+            "word_count": 8,
+            "estimated_token_count": 20,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [
+                "Also called: PCOS, Stein-Leventhal Syndrome"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+            "extracted_document_sha256": "880f98a3cc0fb1898c4cd04d91a55352daa519da4d65f5f23e9e824139a7e327",
+            "chunk_sha256": "d9140dc8063c53b4faa10ead02b8de3269e35d637649741c9869408bfb99b2de",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0001_155a2266",
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "official_document_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2011-11-02",
+            "last_updated_date": "2026-09-22",
+            "language": "en",
+            "medical_domains": [
+                "pcos"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_pcos_sec_0001_f544a7cf",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What is polycystic ovary syndrome (PCOS)?"
+            ],
+            "chunk_index": 1,
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0002",
+                "medlineplus_pcos_blk_0003"
+            ],
+            "original_source_locations": [
+                "html:h3[1]",
+                "html:p[2]"
+            ],
+            "chunk_text": "[Polycystic Ovary Syndrome > What is polycystic ovary syndrome (PCOS)?]\nPolycystic ovary syndrome (PCOS), also known as polyendocrine metabolic ovary syndrome (PMOS), is the name of a hormonal disorder . PCOS affects the ovaries, as well as many other parts of the body.",
+            "character_count": 270,
+            "word_count": 43,
+            "estimated_token_count": 75,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+            "extracted_document_sha256": "880f98a3cc0fb1898c4cd04d91a55352daa519da4d65f5f23e9e824139a7e327",
+            "chunk_sha256": "fe571f1c8208f175b9a1424717a5e3ef7b3e0592fa8679329831a2b0740b0046",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0002_5b9aadd3",
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "official_document_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2011-11-02",
+            "last_updated_date": "2026-09-22",
+            "language": "en",
+            "medical_domains": [
+                "pcos"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_pcos_sec_0001_f544a7cf",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What is polycystic ovary syndrome (PCOS)?"
+            ],
+            "chunk_index": 2,
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0004",
+                "medlineplus_pcos_blk_0005"
+            ],
+            "original_source_locations": [
+                "html:p[3]",
+                "html:ul[4]"
+            ],
+            "chunk_text": "[Polycystic Ovary Syndrome > What is polycystic ovary syndrome (PCOS)?]\nPCOS affects the ovaries, as well as many other parts of the body.\n\nIf you have PCOS, you usually have at least two of these problems:\n- Not ovulating. Normally, your ovaries make the egg that is released each month as part of a healthy menstrual cycle . This is called ovulation. But with PCOS, the egg may not develop as it should, or it may not be released during ovulation. Your periods may be irregular, or you may not have them at all.\n- High levels of androgens. Androgens are hormones that are important for normal male sexual development. Women normally make smaller amounts of androgens. Having higher levels of androgens can cause you to have extra body or facial hair (called hirsutism).\n- Growths in one or both ovaries . These growths are often clumps of ovarian follicles that have stopped developing. They may appear as cysts , which are small fluid-filled sacs",
+            "character_count": 949,
+            "word_count": 165,
+            "estimated_token_count": 245,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "medlineplus_pcos_chk_0001_155a2266",
+                "overlap_estimated_tokens": 17,
+                "overlap_preview": "PCOS affects the ovaries, as well as many other parts of the body."
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+            "extracted_document_sha256": "880f98a3cc0fb1898c4cd04d91a55352daa519da4d65f5f23e9e824139a7e327",
+            "chunk_sha256": "4f21149c32c5344be287bbfc983b7c6c514ca9b3d3f89f48db8eaeb3f2a2d7c3",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0003_023dff44",
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "official_document_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2011-11-02",
+            "last_updated_date": "2026-09-22",
+            "language": "en",
+            "medical_domains": [
+                "pcos"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_pcos_sec_0001_f544a7cf",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What is polycystic ovary syndrome (PCOS)?"
+            ],
+            "chunk_index": 3,
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0006"
+            ],
+            "original_source_locations": [
+                "html:p[5]"
+            ],
+            "chunk_text": "[Polycystic Ovary Syndrome > What is polycystic ovary syndrome (PCOS)?]\nThey may appear as cysts , which are small fluid-filled sacs\n\nAlthough it's less common, you may not have growths in your ovaries. You may only have symptoms of PCOS, not ovulate, and have high levels of androgens.",
+            "character_count": 286,
+            "word_count": 48,
+            "estimated_token_count": 75,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "medlineplus_pcos_chk_0002_5b9aadd3",
+                "overlap_estimated_tokens": 13,
+                "overlap_preview": "They may appear as cysts , which are small fluid-filled sacs"
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+            "extracted_document_sha256": "880f98a3cc0fb1898c4cd04d91a55352daa519da4d65f5f23e9e824139a7e327",
+            "chunk_sha256": "1ca8a029af36bf643b22d7306d26736d7ae9db672784ed99e3d4c4b08566b394",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0004_049dae24",
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "official_document_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2011-11-02",
+            "last_updated_date": "2026-09-22",
+            "language": "en",
+            "medical_domains": [
+                "pcos"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_pcos_sec_0002_46bab4ef",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What causes polycystic ovary syndrome (PCOS)?"
+            ],
+            "chunk_index": 4,
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0007",
+                "medlineplus_pcos_blk_0008",
+                "medlineplus_pcos_blk_0009"
+            ],
+            "original_source_locations": [
+                "html:h3[6]",
+                "html:p[7]",
+                "html:ul[8]"
+            ],
+            "chunk_text": "[Polycystic Ovary Syndrome > What causes polycystic ovary syndrome (PCOS)?]\nThe exact cause of PCOS is unknown. Research has shown that different factors may play a role, including:\n- Genetics . PCOS tends to run in families.\n- Imbalances in androgen levels.\n- Insulin resistance. This is a condition in which your body can't use insulin properly. Insulin is a hormone that helps move blood glucose (also called blood sugar) into your cells to give them energy. Insulin resistance can lead to high blood glucose levels.",
+            "character_count": 519,
+            "word_count": 86,
+            "estimated_token_count": 136,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+            "extracted_document_sha256": "880f98a3cc0fb1898c4cd04d91a55352daa519da4d65f5f23e9e824139a7e327",
+            "chunk_sha256": "b677adc1e45c7347a59fd639f5cdfcca61c3cc76d261cc3dd7cb8b63a0667f06",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0005_52f92f3d",
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "official_document_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2011-11-02",
+            "last_updated_date": "2026-09-22",
+            "language": "en",
+            "medical_domains": [
+                "pcos"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_pcos_sec_0003_e43ff34a",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What are the symptoms of polycystic ovary syndrome (PCOS)?"
+            ],
+            "chunk_index": 5,
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0010",
+                "medlineplus_pcos_blk_0011",
+                "medlineplus_pcos_blk_0012",
+                "medlineplus_pcos_blk_0013",
+                "medlineplus_pcos_blk_0014"
+            ],
+            "original_source_locations": [
+                "html:h3[9]",
+                "html:p[10]",
+                "html:p[11]",
+                "html:p[12]",
+                "html:ul[13]"
+            ],
+            "chunk_text": "[Polycystic Ovary Syndrome > What are the symptoms of polycystic ovary syndrome (PCOS)?]\nPCOS often develops as young as age 11 or 12, around the time of your first period. But you can develop it later.\n\nThe symptoms can vary from person to person. Some women have few or even no symptoms. They may not realize they have PCOS until they have trouble getting pregnant. Other women may have more severe symptoms.\n\nThe symptoms of PCOS may include:\n- Irregular or missed menstrual periods.\n- Too much hair on the face, chest, stomach, or thighs.\n- Obesity , weight gain, or trouble losing weight.\n- Severe acne which may be hard to treat.\n- Oily skin.\n- Patches of thickened dark skin (called acanthosis nigricans).\n- Infertility . PCOS is one of the most common causes of infertility. But many women with PCOS can still get pregnant.",
+            "character_count": 831,
+            "word_count": 147,
+            "estimated_token_count": 212,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+            "extracted_document_sha256": "880f98a3cc0fb1898c4cd04d91a55352daa519da4d65f5f23e9e824139a7e327",
+            "chunk_sha256": "f29fc9d4dcc54bc31554a1f603a7283e9d6357452803cfb1a18c3d064b6a0a44",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0006_234ef076",
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "official_document_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2011-11-02",
+            "last_updated_date": "2026-09-22",
+            "language": "en",
+            "medical_domains": [
+                "pcos"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_pcos_sec_0004_2e50184a",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What other health problems are linked to polycystic ovary syndrome (PCOS)?"
+            ],
+            "chunk_index": 6,
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0015",
+                "medlineplus_pcos_blk_0016",
+                "medlineplus_pcos_blk_0017"
+            ],
+            "original_source_locations": [
+                "html:h3[14]",
+                "html:p[15]",
+                "html:ul[16]"
+            ],
+            "chunk_text": "[Polycystic Ovary Syndrome > What other health problems are linked to polycystic ovary syndrome (PCOS)?]\nPCOS is linked to many other health problems, including:\n- Insulin resistance, which can lead to prediabetes and type 2 diabetes .\n- Heart disease . Having PCOS increases your risk, and this risk goes up as you age.\n- High blood pressure .\n- High LDL (\"bad\") cholesterol and low HDL (\"good\") cholesterol . This increases your risk of heart disease .\n- Endometrial hyperplasia, a condition in which the lining of your uterus, or womb, becomes too thick. This can increase your risk for endometrial cancer, also called uterine cancer .\n- Sleep apnea , a disorder that causes you to repeatedly stop breathing during sleep.\n- Depression and anxiety .",
+            "character_count": 751,
+            "word_count": 128,
+            "estimated_token_count": 198,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+            "extracted_document_sha256": "880f98a3cc0fb1898c4cd04d91a55352daa519da4d65f5f23e9e824139a7e327",
+            "chunk_sha256": "73031bb1997074d98538b0ce797328b7f22c00f74627fe26b24b134045d93ede",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0007_7b084abf",
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "official_document_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2011-11-02",
+            "last_updated_date": "2026-09-22",
+            "language": "en",
+            "medical_domains": [
+                "pcos"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_pcos_sec_0004_2e50184a",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What other health problems are linked to polycystic ovary syndrome (PCOS)?"
+            ],
+            "chunk_index": 7,
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0018",
+                "medlineplus_pcos_blk_0019",
+                "medlineplus_pcos_blk_0020"
+            ],
+            "original_source_locations": [
+                "html:p[17]",
+                "html:ul[18]",
+                "html:p[19]"
+            ],
+            "chunk_text": "[Polycystic Ovary Syndrome > What other health problems are linked to polycystic ovary syndrome (PCOS)?]\nAlthough there are links between PCOS and these conditions, researchers do not know whether:\n- PCOS causes some of these problems\n- Some of these problems cause PCOS, OR\n- There are other conditions that cause both PCOS and these other health problems\n\nNot everyone who has PCOS will have all these problems. However, you and your health care provider may want to monitor your health for signs of them, so they can be treated early.",
+            "character_count": 537,
+            "word_count": 91,
+            "estimated_token_count": 128,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+            "extracted_document_sha256": "880f98a3cc0fb1898c4cd04d91a55352daa519da4d65f5f23e9e824139a7e327",
+            "chunk_sha256": "b0dbddc531c03a6059f044c4db1454aa657772df15763ce271d0340aaf6186b6",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0008_6ba13b7f",
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "official_document_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2011-11-02",
+            "last_updated_date": "2026-09-22",
+            "language": "en",
+            "medical_domains": [
+                "pcos"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_pcos_sec_0005_0b33fdf9",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "How is polycystic ovary syndrome (PCOS) diagnosed?"
+            ],
+            "chunk_index": 8,
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0021",
+                "medlineplus_pcos_blk_0022",
+                "medlineplus_pcos_blk_0023"
+            ],
+            "original_source_locations": [
+                "html:h3[20]",
+                "html:p[21]",
+                "html:ul[22]"
+            ],
+            "chunk_text": "[Polycystic Ovary Syndrome > How is polycystic ovary syndrome (PCOS) diagnosed?]\nThere is no specific test for PCOS. To find out if you have PCOS, your provider:\n- Will do a physical exam, which will include looking for the physical signs of PCOS.\n- Will ask about your medical history and family health history.\n- May do a pelvic exam to check for signs of extra male hormones and to see if your ovaries are enlarged or swollen.\n- May order a pelvic ultrasound to look for growths on your ovaries and check the thickness of your endometrium (the lining of your uterus, or womb).\n- May order blood tests, including tests to check your hormone levels.",
+            "character_count": 650,
+            "word_count": 117,
+            "estimated_token_count": 167,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+            "extracted_document_sha256": "880f98a3cc0fb1898c4cd04d91a55352daa519da4d65f5f23e9e824139a7e327",
+            "chunk_sha256": "c88d25094f8eacc5565b8be6163e5b53c31c1c505985c9f54697714329274e1f",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0009_2c4ff50f",
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "official_document_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2011-11-02",
+            "last_updated_date": "2026-09-22",
+            "language": "en",
+            "medical_domains": [
+                "pcos"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_pcos_sec_0006_e74401fa",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What are the treatments for polycystic ovary syndrome (PCOS)?"
+            ],
+            "chunk_index": 9,
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0024",
+                "medlineplus_pcos_blk_0025",
+                "medlineplus_pcos_blk_0026"
+            ],
+            "original_source_locations": [
+                "html:h3[23]",
+                "html:p[24]",
+                "html:ul[25]"
+            ],
+            "chunk_text": "[Polycystic Ovary Syndrome > What are the treatments for polycystic ovary syndrome (PCOS)?]\nTreatments for PCOS can help you manage your symptoms. The treatments may include:\n- Lifestyle changes, which can help reduce many symptoms. They can also lower your risk for or help manage related health problems. These changes include:\n- Maintaining a healthy weight\n- Getting regular physical activity\n- Eating healthy foods\n- Medicines:\n- Hormonal birth control , such as pills, shots, and IUDs, can make your period more regular. They may also help remove acne and extra facial and body hair. But it's only an option if you're not currently trying to get pregnant.",
+            "character_count": 661,
+            "word_count": 109,
+            "estimated_token_count": 169,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+            "extracted_document_sha256": "880f98a3cc0fb1898c4cd04d91a55352daa519da4d65f5f23e9e824139a7e327",
+            "chunk_sha256": "b53a02cdcd69b262cbe4ca949a0ebb8d5beeb783d8b31845b25e5f742b2556cf",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0010_344c01bb",
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "official_document_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2011-11-02",
+            "last_updated_date": "2026-09-22",
+            "language": "en",
+            "medical_domains": [
+                "pcos"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_pcos_sec_0006_e74401fa",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What are the treatments for polycystic ovary syndrome (PCOS)?"
+            ],
+            "chunk_index": 10,
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0024",
+                "medlineplus_pcos_blk_0025",
+                "medlineplus_pcos_blk_0026"
+            ],
+            "original_source_locations": [
+                "html:h3[23]",
+                "html:p[24]",
+                "html:ul[25]"
+            ],
+            "chunk_text": "[Polycystic Ovary Syndrome > What are the treatments for polycystic ovary syndrome (PCOS)?]\nTreatments for PCOS can help you manage your symptoms. The treatments may include:\n- Anti-androgen medicines, which block the effect of androgens. This can help reduce hair loss on your head, the growth of facial and body hair, and acne. Providers do use them to help with these symptoms, but anti-androgen medicines are not approved by the U.S. Food and Drug Administration (FDA) to treat PCOS. These medicines can cause problems during pregnancy. Your provider may have you take them with birth control (to prevent pregnancy).\n- Insulin-sensitizing medicines, which are medicines that are used to treat type 2 diabetes. They improve insulin resistance and keep your blood glucose levels steady. They may also lower your androgen levels. They are not approved by the FDA to treat PCOS. But they may help with your symptoms.",
+            "character_count": 916,
+            "word_count": 148,
+            "estimated_token_count": 238,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+            "extracted_document_sha256": "880f98a3cc0fb1898c4cd04d91a55352daa519da4d65f5f23e9e824139a7e327",
+            "chunk_sha256": "b1db8f27bcaf27bb4b815d3e3113707c64b8dfc0593228f4627a38b1fc53b092",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_pcos_chk_0011_dd53fbf2",
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "official_document_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2011-11-02",
+            "last_updated_date": "2026-09-22",
+            "language": "en",
+            "medical_domains": [
+                "pcos"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_pcos_sec_0006_e74401fa",
+            "heading_path": [
+                "Polycystic Ovary Syndrome",
+                "What are the treatments for polycystic ovary syndrome (PCOS)?"
+            ],
+            "chunk_index": 11,
+            "original_block_ids": [
+                "medlineplus_pcos_blk_0024",
+                "medlineplus_pcos_blk_0025",
+                "medlineplus_pcos_blk_0026"
+            ],
+            "original_source_locations": [
+                "html:h3[23]",
+                "html:p[24]",
+                "html:ul[25]"
+            ],
+            "chunk_text": "[Polycystic Ovary Syndrome > What are the treatments for polycystic ovary syndrome (PCOS)?]\nTreatments for PCOS can help you manage your symptoms. The treatments may include:\n- Medicines for acne. These medicines come in pills, creams, or gels.\n- Treatments for hair removal, such as facial hair removal creams, laser hair removal, and electrolysis.\n- Fertility treatments if you are having trouble getting pregnant. They include medicines and procedures such as in vitro fertilization (IVF) .",
+            "character_count": 493,
+            "word_count": 76,
+            "estimated_token_count": 134,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+            "extracted_document_sha256": "880f98a3cc0fb1898c4cd04d91a55352daa519da4d65f5f23e9e824139a7e327",
+            "chunk_sha256": "685e16be94c1de2404a125585cb818372c4812280c6e67661ff7c575875330cd",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

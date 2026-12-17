@@ -1,0 +1,1035 @@
+{
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-12-17T01:00:52.036320+00:00",
+    "collection_mode": "LIVE_OFFICIAL_COLLECTION",
+    "live_network_downloads_enabled": true,
+    "summary": {
+        "total_organizations": 11,
+        "verified_organizations": 9,
+        "pending_organizations": 2,
+        "discovered_documents": 25,
+        "downloaded_documents": 20,
+        "blocked_documents": 5,
+        "registered_documents": 20,
+        "eligible_documents": 0,
+        "english_documents": 20,
+        "tamil_documents": 0,
+        "represented_domains": [
+            "general_nutrition",
+            "diabetes",
+            "prediabetes",
+            "hypertension",
+            "masld",
+            "obesity",
+            "cardiovascular_disease",
+            "dyslipidemia",
+            "thyroid_disorders",
+            "chronic_kidney_disease",
+            "pcos",
+            "anemia",
+            "digestive_disorders",
+            "food_allergies",
+            "food_intolerances",
+            "seasonal_nutrition",
+            "hydration",
+            "physical_activity",
+            "general_medication_education",
+            "ncd_prevention"
+        ],
+        "domains_with_eligible_docs": [],
+        "missing_domains": [
+            "emergency_guidance"
+        ],
+        "download_permissions_verified": 20,
+        "rag_permissions_verified": 20,
+        "unknown_licenses": 0,
+        "pending_clinical_reviews": 20,
+        "approved_clinical_reviews": 0,
+        "total_downloaded_bytes": 2590609,
+        "clinical_use_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "downloaded_documents": [
+        {
+            "source_id": "who_healthy_diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "final_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "192.133.11.1",
+            "local_file_path": "raw/who_healthy_diet.html",
+            "file_size_bytes": 236923,
+            "decompressed_size_bytes": 236923,
+            "file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:00:52.724138+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "who_diabetes",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "final_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "192.133.11.1",
+            "local_file_path": "raw/who_diabetes.html",
+            "file_size_bytes": 219337,
+            "decompressed_size_bytes": 219337,
+            "file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:00:54.011554+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "who_hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "final_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "192.133.11.1",
+            "local_file_path": "raw/who_hypertension.html",
+            "file_size_bytes": 219253,
+            "decompressed_size_bytes": 219253,
+            "file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:00:54.960435+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "who_obesity_overweight",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "final_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "192.133.11.1",
+            "local_file_path": "raw/who_obesity_overweight.html",
+            "file_size_bytes": 228367,
+            "decompressed_size_bytes": 228367,
+            "file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:00:55.908936+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "who_physical_activity",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "final_url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "192.133.11.1",
+            "local_file_path": "raw/who_physical_activity.html",
+            "file_size_bytes": 218456,
+            "decompressed_size_bytes": 218456,
+            "file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:00:57.092640+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "niddk_diabetes_living",
+            "source_url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
+            "final_url": "https://www.niddk.nih.gov/health-information/diabetes/overview/healthy-living-with-diabetes",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "2603:1061:14:156::1",
+            "local_file_path": "raw/niddk_diabetes_living.html",
+            "file_size_bytes": 72002,
+            "decompressed_size_bytes": 72002,
+            "file_sha256": "25672666d20745a1a6fe08838342c6cd72cc4d720fea57647eb990928121c0e1",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:00:59.655155+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "niddk_masld_nafld",
+            "source_url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash",
+            "final_url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "2603:1061:14:156::1",
+            "local_file_path": "raw/niddk_masld_nafld.html",
+            "file_size_bytes": 56677,
+            "decompressed_size_bytes": 56677,
+            "file_sha256": "8461101028cc8a6fe2a5ae378516742d7f0fe30750b3113ad14d005be7544519",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:01:01.816666+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "niddk_ckd_nutrition",
+            "source_url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+            "final_url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "2603:1061:14:150::1",
+            "local_file_path": "raw/niddk_ckd_nutrition.html",
+            "file_size_bytes": 64886,
+            "decompressed_size_bytes": 64886,
+            "file_sha256": "9e3550effba5444f3c5d681de551175b01eba7af7d2b0fba89fc808d331d04cb",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:01:02.666892+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "cdc_healthy_eating",
+            "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "final_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "2600:140f:3:8a0::2461",
+            "local_file_path": "raw/cdc_healthy_eating.html",
+            "file_size_bytes": 53138,
+            "decompressed_size_bytes": 53138,
+            "file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:01:03.842132+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "cdc_high_blood_pressure",
+            "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "final_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "2600:140f:3:8a0::2461",
+            "local_file_path": "raw/cdc_high_blood_pressure.html",
+            "file_size_bytes": 67539,
+            "decompressed_size_bytes": 67539,
+            "file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:01:04.867465+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "cdc_diabetes_eating",
+            "source_url": "https://www.cdc.gov/diabetes/healthy-eating/index.html",
+            "final_url": "https://www.cdc.gov/diabetes/healthy-eating/index.html",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "2600:140f:3:8a0::2461",
+            "local_file_path": "raw/cdc_diabetes_eating.html",
+            "file_size_bytes": 67868,
+            "decompressed_size_bytes": 67868,
+            "file_sha256": "b79a1aaa323b9ea72a1b9696f272f042a655a91839948186b731206d2849783c",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:01:06.226890+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "medlineplus_cholesterol",
+            "source_url": "https://medlineplus.gov/cholesterol.html",
+            "final_url": "https://medlineplus.gov/cholesterol.html",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "2600:9000:23d0:6000:1:6b7c:7400:93a1",
+            "local_file_path": "raw/medlineplus_cholesterol.html",
+            "file_size_bytes": 137532,
+            "decompressed_size_bytes": 137532,
+            "file_sha256": "3a3ac394bc20a42ba54db26cbb3e83b413d81e2a203878b2d66da69c5a46ddf9",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:01:08.198531+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "medlineplus_thyroid",
+            "source_url": "https://medlineplus.gov/thyroiddiseases.html",
+            "final_url": "https://medlineplus.gov/thyroiddiseases.html",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "2600:9000:23d0:6000:1:6b7c:7400:93a1",
+            "local_file_path": "raw/medlineplus_thyroid.html",
+            "file_size_bytes": 134574,
+            "decompressed_size_bytes": 134574,
+            "file_sha256": "de1e5fc3f066f366ac5661a43257e84297a67a83165d8a7f7a9363c9855d20fd",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:01:09.790351+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "medlineplus_pcos",
+            "source_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "final_url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "2600:9000:23d0:6000:1:6b7c:7400:93a1",
+            "local_file_path": "raw/medlineplus_pcos.html",
+            "file_size_bytes": 103419,
+            "decompressed_size_bytes": 103419,
+            "file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:01:11.427325+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "medlineplus_anemia",
+            "source_url": "https://medlineplus.gov/anemia.html",
+            "final_url": "https://medlineplus.gov/anemia.html",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "2600:9000:23d0:6000:1:6b7c:7400:93a1",
+            "local_file_path": "raw/medlineplus_anemia.html",
+            "file_size_bytes": 184913,
+            "decompressed_size_bytes": 184913,
+            "file_sha256": "01b55d257755cbd208b453248fcdaf384a2ab107c8f65a2882a87282ead511d9",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:01:13.016793+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "medlineplus_digestive",
+            "source_url": "https://medlineplus.gov/digestivediseases.html",
+            "final_url": "https://medlineplus.gov/digestivediseases.html",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "2600:9000:23d0:6000:1:6b7c:7400:93a1",
+            "local_file_path": "raw/medlineplus_digestive.html",
+            "file_size_bytes": 141648,
+            "decompressed_size_bytes": 141648,
+            "file_sha256": "db3fb69342f2a3b37d6785613d3ad98f5787df1f422c49e2d2ab0bece75ae6f7",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:01:14.467750+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "medlineplus_food_allergy",
+            "source_url": "https://medlineplus.gov/foodallergy.html",
+            "final_url": "https://medlineplus.gov/foodallergy.html",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "2600:9000:23d0:6000:1:6b7c:7400:93a1",
+            "local_file_path": "raw/medlineplus_food_allergy.html",
+            "file_size_bytes": 156485,
+            "decompressed_size_bytes": 156485,
+            "file_sha256": "5fa8448422fd08aed0b67a78a7666de806a8b7645bbe3308605d271350740ab2",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:01:16.106706+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "medlineplus_lactose_intolerance",
+            "source_url": "https://medlineplus.gov/lactoseintolerance.html",
+            "final_url": "https://medlineplus.gov/lactoseintolerance.html",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "2600:9000:23d0:6000:1:6b7c:7400:93a1",
+            "local_file_path": "raw/medlineplus_lactose_intolerance.html",
+            "file_size_bytes": 78457,
+            "decompressed_size_bytes": 78457,
+            "file_sha256": "f633da5cf58d1ac8c7f4664d0d49363a7e31bb8f415e382737eed2e4dc01b6f5",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:01:17.838032+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "medlineplus_medicines",
+            "source_url": "https://medlineplus.gov/medicines.html",
+            "final_url": "https://medlineplus.gov/medicines.html",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "2600:9000:23d0:6000:1:6b7c:7400:93a1",
+            "local_file_path": "raw/medlineplus_medicines.html",
+            "file_size_bytes": 113452,
+            "decompressed_size_bytes": 113452,
+            "file_sha256": "9170403964473d6cc70648ca57940c4af8cb12281c44f13ff69b140e78c9a73a",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:01:19.641748+00:00",
+            "error_reason": null
+        },
+        {
+            "source_id": "nhs_balanced_diet",
+            "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "final_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+            "status": "DOWNLOADED",
+            "http_status": 200,
+            "content_type": "text/html",
+            "resolved_ip": "104.82.235.226",
+            "local_file_path": "raw/nhs_balanced_diet.html",
+            "file_size_bytes": 35683,
+            "decompressed_size_bytes": 35683,
+            "file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "redirect_count": 0,
+            "downloaded_at_utc": "2026-12-17T01:01:20.969719+00:00",
+            "error_reason": null
+        }
+    ],
+    "blocked_documents": [
+        {
+            "source_id": "nin_dietary_guidelines_2024",
+            "organization_id": "nin",
+            "document_title": "Dietary Guidelines for Indians (2024 Booklet)",
+            "source_url": "https://www.nin.res.in/downloads/DGI_Booklet_English_CMYK.pdf",
+            "reason_category": "UNRESOLVED_LICENSE",
+            "reasons": [
+                "License status 'PERMISSION_REQUIRED' is not approved for local download/RAG.",
+                "Required attribution_text is missing.",
+                "local_download_permitted is not True.",
+                "local_storage_permitted is not True.",
+                "download_permission_status is 'PENDING'.",
+                "Missing permission: Written permission from ICMR-NIN for electronic storage and RAG processing.",
+                "Missing permission: File size (34.88 MB) exceeds conservative 25 MB prototype document limit."
+            ],
+            "blocked_at_utc": "2026-12-17T01:00:52.036320+00:00"
+        },
+        {
+            "source_id": "nin_my_plate_day",
+            "organization_id": "nin",
+            "document_title": "My Plate for the Day",
+            "source_url": "https://www.nin.res.in/downloads/My_Plate_for_the_day_J24.pdf",
+            "reason_category": "UNRESOLVED_LICENSE",
+            "reasons": [
+                "License status 'ALL_RIGHTS_RESERVED' is not approved for local download/RAG.",
+                "Required attribution_text is missing.",
+                "local_download_permitted is not True.",
+                "local_storage_permitted is not True.",
+                "download_permission_status is 'DENIED'.",
+                "Missing permission: Explicit open license or written ICMR-NIN permission for storage and RAG processing."
+            ],
+            "blocked_at_utc": "2026-12-17T01:00:52.036320+00:00"
+        },
+        {
+            "source_id": "nin_sampada_anaemia_2026",
+            "organization_id": "nin",
+            "document_title": "SAMPADA Fact Sheets: Anaemia and Micronutrient Deficiencies Across the Life Course in India",
+            "source_url": "https://www.nin.res.in/ebooks/Sampada_Anaemia_BM_Factsheet.pdf",
+            "reason_category": "UNRESOLVED_LICENSE",
+            "reasons": [
+                "License status 'PERMISSION_REQUIRED' is not approved for local download/RAG.",
+                "Required attribution_text is missing.",
+                "local_download_permitted is not True.",
+                "local_storage_permitted is not True.",
+                "download_permission_status is 'PENDING'.",
+                "Missing permission: Explicit open-access license or written ICMR-NIN permission."
+            ],
+            "blocked_at_utc": "2026-12-17T01:00:52.036320+00:00"
+        },
+        {
+            "source_id": "ada_eating_healthy",
+            "organization_id": "ada",
+            "document_title": "Eating Well & Managing Diabetes",
+            "source_url": "https://diabetes.org/food-nutrition/eating-healthy",
+            "reason_category": "UNRESOLVED_LICENSE",
+            "reasons": [
+                "License status 'PERMISSION_REQUIRED' is not approved for local download/RAG.",
+                "Required attribution_text is missing.",
+                "local_download_permitted is not True.",
+                "local_storage_permitted is not True.",
+                "download_permission_status is 'PENDING'.",
+                "Missing permission: Written permission from American Diabetes Association (permissions@diabetes.org)."
+            ],
+            "blocked_at_utc": "2026-12-17T01:00:52.036320+00:00"
+        },
+        {
+            "source_id": "aha_diet_lifestyle",
+            "organization_id": "aha",
+            "document_title": "The American Heart Association Diet and Lifestyle Recommendations",
+            "source_url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/aha-diet-and-lifestyle-recommendations",
+            "reason_category": "UNRESOLVED_LICENSE",
+            "reasons": [
+                "License status 'ALL_RIGHTS_RESERVED' is not approved for local download/RAG.",
+                "Required attribution_text is missing.",
+                "local_download_permitted is not True.",
+                "local_storage_permitted is not True.",
+                "download_permission_status is 'DENIED'.",
+                "Missing permission: Written Legal Department permission from American Heart Association."
+            ],
+            "blocked_at_utc": "2026-12-17T01:00:52.036320+00:00"
+        }
+    ],
+    "clinical_review_queue": [
+        {
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "local_file_path": "raw/who_healthy_diet.html",
+            "file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ]
+        },
+        {
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "local_file_path": "raw/who_diabetes.html",
+            "file_sha256": "b8bc14450e76b7b8fd89a6d8ef6592f013f64d62e6dbcdea39ee91ac1a34b5ed",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "ncd_prevention"
+            ],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ]
+        },
+        {
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "local_file_path": "raw/who_hypertension.html",
+            "file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ]
+        },
+        {
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "local_file_path": "raw/who_obesity_overweight.html",
+            "file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+            "language": "en",
+            "medical_domains": [
+                "obesity",
+                "ncd_prevention"
+            ],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ]
+        },
+        {
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "local_file_path": "raw/who_physical_activity.html",
+            "file_sha256": "7aa98b996cc84ee1b0f771a21db3cfaa9703a660c871d45868d54690eca6322a",
+            "language": "en",
+            "medical_domains": [
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ]
+        },
+        {
+            "source_id": "niddk_diabetes_living",
+            "organization_id": "niddk",
+            "document_title": "Healthy Living with Diabetes",
+            "local_file_path": "raw/niddk_diabetes_living.html",
+            "file_sha256": "25672666d20745a1a6fe08838342c6cd72cc4d720fea57647eb990928121c0e1",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "prediabetes",
+                "general_nutrition"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NIDDK Public Domain (U.S. Government Work)",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+                "Exact publication day not specified on page (month/year only: October 2023)."
+            ]
+        },
+        {
+            "source_id": "niddk_masld_nafld",
+            "organization_id": "niddk",
+            "document_title": "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+            "local_file_path": "raw/niddk_masld_nafld.html",
+            "file_sha256": "8461101028cc8a6fe2a5ae378516742d7f0fe30750b3113ad14d005be7544519",
+            "language": "en",
+            "medical_domains": [
+                "masld"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NIDDK Public Domain (U.S. Government Work)",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+                "Exact publication day not specified on page (month/year only: April 2021); check for MASLD terminology updates during clinical review."
+            ]
+        },
+        {
+            "source_id": "niddk_ckd_nutrition",
+            "organization_id": "niddk",
+            "document_title": "Healthy Eating for Adults with Chronic Kidney Disease",
+            "local_file_path": "raw/niddk_ckd_nutrition.html",
+            "file_sha256": "9e3550effba5444f3c5d681de551175b01eba7af7d2b0fba89fc808d331d04cb",
+            "language": "en",
+            "medical_domains": [
+                "chronic_kidney_disease",
+                "general_nutrition"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NIDDK Public Domain (U.S. Government Work)",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+                "Exact publication day not specified on page (month/year only: January 2025)."
+            ]
+        },
+        {
+            "source_id": "cdc_healthy_eating",
+            "organization_id": "cdc",
+            "document_title": "Tips for Healthy Eating for a Healthy Weight",
+            "local_file_path": "raw/cdc_healthy_eating.html",
+            "file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "obesity"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ]
+        },
+        {
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "local_file_path": "raw/cdc_high_blood_pressure.html",
+            "file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ]
+        },
+        {
+            "source_id": "cdc_diabetes_eating",
+            "organization_id": "cdc",
+            "document_title": "Healthy Eating with Diabetes",
+            "local_file_path": "raw/cdc_diabetes_eating.html",
+            "file_sha256": "b79a1aaa323b9ea72a1b9696f272f042a655a91839948186b731206d2849783c",
+            "language": "en",
+            "medical_domains": [
+                "diabetes",
+                "general_nutrition"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ]
+        },
+        {
+            "source_id": "medlineplus_cholesterol",
+            "organization_id": "medlineplus",
+            "document_title": "Cholesterol",
+            "local_file_path": "raw/medlineplus_cholesterol.html",
+            "file_sha256": "3a3ac394bc20a42ba54db26cbb3e83b413d81e2a203878b2d66da69c5a46ddf9",
+            "language": "en",
+            "medical_domains": [
+                "dyslipidemia",
+                "cardiovascular_disease"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "medlineplus_thyroid",
+            "organization_id": "medlineplus",
+            "document_title": "Thyroid Diseases",
+            "local_file_path": "raw/medlineplus_thyroid.html",
+            "file_sha256": "de1e5fc3f066f366ac5661a43257e84297a67a83165d8a7f7a9363c9855d20fd",
+            "language": "en",
+            "medical_domains": [
+                "thyroid_disorders"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "local_file_path": "raw/medlineplus_pcos.html",
+            "file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+            "language": "en",
+            "medical_domains": [
+                "pcos"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "medlineplus_anemia",
+            "organization_id": "medlineplus",
+            "document_title": "Anemia",
+            "local_file_path": "raw/medlineplus_anemia.html",
+            "file_sha256": "01b55d257755cbd208b453248fcdaf384a2ab107c8f65a2882a87282ead511d9",
+            "language": "en",
+            "medical_domains": [
+                "anemia"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "medlineplus_digestive",
+            "organization_id": "medlineplus",
+            "document_title": "Digestive Disorders",
+            "local_file_path": "raw/medlineplus_digestive.html",
+            "file_sha256": "db3fb69342f2a3b37d6785613d3ad98f5787df1f422c49e2d2ab0bece75ae6f7",
+            "language": "en",
+            "medical_domains": [
+                "digestive_disorders"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "medlineplus_food_allergy",
+            "organization_id": "medlineplus",
+            "document_title": "Food Allergy",
+            "local_file_path": "raw/medlineplus_food_allergy.html",
+            "file_sha256": "5fa8448422fd08aed0b67a78a7666de806a8b7645bbe3308605d271350740ab2",
+            "language": "en",
+            "medical_domains": [
+                "food_allergies"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "medlineplus_lactose_intolerance",
+            "organization_id": "medlineplus",
+            "document_title": "Lactose Intolerance",
+            "local_file_path": "raw/medlineplus_lactose_intolerance.html",
+            "file_sha256": "f633da5cf58d1ac8c7f4664d0d49363a7e31bb8f415e382737eed2e4dc01b6f5",
+            "language": "en",
+            "medical_domains": [
+                "food_intolerances"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "medlineplus_medicines",
+            "organization_id": "medlineplus",
+            "document_title": "Medicines",
+            "local_file_path": "raw/medlineplus_medicines.html",
+            "file_sha256": "9170403964473d6cc70648ca57940c4af8cb12281c44f13ff69b140e78c9a73a",
+            "language": "en",
+            "medical_domains": [
+                "general_medication_education"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ]
+        },
+        {
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "local_file_path": "raw/nhs_balanced_diet.html",
+            "file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "hydration"
+            ],
+            "license_status": "OPEN_ACCESS_VERIFIED",
+            "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+            "download_permission_status": "VERIFIED_ALLOWED",
+            "rag_permission_status": "VERIFIED_ALLOWED",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "queued_at_utc": "2026-12-17T01:00:52.036320+00:00",
+            "review_checklist": [
+                "Verify publisher authenticity and edition currency.",
+                "Verify clinical accuracy and Indian dietary/NCD applicability.",
+                "Verify RAG processing and citation attribution terms.",
+                "Assign qualified human reviewer identity and expiration date."
+            ],
+            "limitations": [
+                "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+            ]
+        }
+    ]
+}

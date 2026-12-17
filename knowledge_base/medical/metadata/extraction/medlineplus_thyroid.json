@@ -1,0 +1,96 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_thyroid",
+    "organization_id": "medlineplus",
+    "raw_file_path": "raw/medlineplus_thyroid.html",
+    "raw_file_sha256": "de1e5fc3f066f366ac5661a43257e84297a67a83165d8a7f7a9363c9855d20fd",
+    "candidate_review_output_path": "processed/candidate_review/medlineplus_thyroid.json",
+    "extracted_content_blocks_sha256": "7ac76e119a955959f16876b3c31e5c3bca8005d2d2f39ceb8b8d8d0d83dcd13f",
+    "extraction_timestamp": "2026-12-17T02:00:42.943946+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "quality_result": {
+        "source_id": "medlineplus_thyroid",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "extraction_permission_verified",
+                true
+            ],
+            [
+                "clinical_safety_preserved",
+                true
+            ],
+            [
+                "attribution_preserved",
+                true
+            ],
+            [
+                "usage_restrictions_preserved",
+                true
+            ],
+            [
+                "format_and_mime_valid",
+                true
+            ],
+            [
+                "language_supported",
+                true
+            ],
+            [
+                "sha256_integrity_matches",
+                true
+            ],
+            [
+                "title_present",
+                true
+            ],
+            [
+                "body_content_nonempty",
+                true
+            ],
+            [
+                "content_block_structure_valid",
+                true
+            ],
+            [
+                "resource_limits_respected",
+                true
+            ],
+            [
+                "no_excessive_boilerplate",
+                true
+            ],
+            [
+                "source_warnings_preserved",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "statistics": {
+            "raw_file_size_bytes": 134574,
+            "extracted_char_count": 1250,
+            "extracted_word_count": 199,
+            "heading_count": 1,
+            "paragraph_count": 5,
+            "list_count": 1,
+            "table_count": 0,
+            "warning_count": 0,
+            "reference_count": 0,
+            "footnote_count": 0,
+            "content_block_count": 7,
+            "page_count": null,
+            "extraction_duration_seconds": 0.39,
+            "extraction_warning_count": 0
+        },
+        "is_technically_valid": true,
+        "requires_technical_review": false,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

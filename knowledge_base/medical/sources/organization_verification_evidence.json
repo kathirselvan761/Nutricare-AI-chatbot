@@ -1,0 +1,250 @@
+{
+    "schema_version": "1.0.0",
+    "automatic_document_approval": false,
+    "clinical_use_allowed": false,
+    "patient_facing_allowed": false,
+    "total_organizations": 11,
+    "verified_organizations": 9,
+    "pending_organizations": 2,
+    "evidences": [
+        {
+            "organization_id": "who",
+            "organization_name": "World Health Organization",
+            "official_website": "https://www.who.int",
+            "official_hostname": "who.int",
+            "verified_subdomains": [
+                "www.who.int"
+            ],
+            "organization_type": "international_health_agency",
+            "geographic_scope": "Global",
+            "medical_knowledge_relevance": "Global nutrition, diabetes, hypertension, obesity, cardiovascular, physical activity, and NCD guidance.",
+            "publisher_identity_verified": true,
+            "evidence_urls": [
+                "https://www.who.int/about",
+                "https://www.who.int/about/policies/publishing/copyright"
+            ],
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-12-17",
+            "verification_limitations": [
+                "Open access applies to WHO materials under CC BY-NC-SA 3.0 IGO; third-party materials and WHO logo excluded."
+            ],
+            "notes": "Verified from official WHO About and Publishing Copyright pages."
+        },
+        {
+            "organization_id": "icmr",
+            "organization_name": "Indian Council of Medical Research",
+            "official_website": "https://www.icmr.gov.in",
+            "official_hostname": "icmr.gov.in",
+            "verified_subdomains": [
+                "www.icmr.gov.in"
+            ],
+            "organization_type": "national_research_council",
+            "geographic_scope": "India",
+            "medical_knowledge_relevance": "Indian medical research guidelines on diabetes, hypertension, anemia, and NCD prevention.",
+            "publisher_identity_verified": true,
+            "evidence_urls": [
+                "https://www.icmr.gov.in/",
+                "https://www.icmr.gov.in/copyright-policy"
+            ],
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-12-17",
+            "verification_limitations": [
+                "Website reproduction excludes any content identified as third-party copyright and requires accurate citation."
+            ],
+            "notes": "Verified from official ICMR portal and Copyright Policy page."
+        },
+        {
+            "organization_id": "nin",
+            "organization_name": "ICMR National Institute of Nutrition",
+            "official_website": "https://www.nin.res.in",
+            "official_hostname": "nin.res.in",
+            "verified_subdomains": [
+                "www.nin.res.in"
+            ],
+            "organization_type": "national_research_council",
+            "geographic_scope": "India",
+            "medical_knowledge_relevance": "Indian dietary guidelines, food composition, anemia, and nutrition guidance.",
+            "publisher_identity_verified": true,
+            "evidence_urls": [
+                "https://www.nin.res.in/",
+                "https://www.nin.res.in/dietaryguidelines2024.html"
+            ],
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-12-17",
+            "verification_limitations": [
+                "Website footer states All Rights Reserved; individual booklets/reports require separate copyright permission before electronic storage or RAG reuse."
+            ],
+            "notes": "Publisher identity verified on official ICMR-NIN portal; individual document reuse restricted."
+        },
+        {
+            "organization_id": "mohfw",
+            "organization_name": "Ministry of Health and Family Welfare",
+            "official_website": "https://www.mohfw.gov.in",
+            "official_hostname": "mohfw.gov.in",
+            "verified_subdomains": [
+                "www.mohfw.gov.in"
+            ],
+            "organization_type": "government_ministry",
+            "geographic_scope": "India",
+            "medical_knowledge_relevance": "National health and NCD dietary guidance in India.",
+            "publisher_identity_verified": false,
+            "evidence_urls": [],
+            "verification_status": "PENDING",
+            "verification_date": null,
+            "verification_limitations": [
+                "Official homepage returned a client-rendered Next.js shell without statically readable publisher/copyright text via non-JS HTTPS GET."
+            ],
+            "notes": "Retained PENDING pending statically verifiable official policy documentation."
+        },
+        {
+            "organization_id": "niddk",
+            "organization_name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+            "official_website": "https://www.niddk.nih.gov",
+            "official_hostname": "niddk.nih.gov",
+            "verified_subdomains": [
+                "www.niddk.nih.gov"
+            ],
+            "organization_type": "national_research_council",
+            "geographic_scope": "United States",
+            "medical_knowledge_relevance": "Authoritative guidance on diabetes, MASLD/NAFLD, chronic kidney disease nutrition, and thyroid disorders.",
+            "publisher_identity_verified": true,
+            "evidence_urls": [
+                "https://www.niddk.nih.gov/about-niddk",
+                "https://www.niddk.nih.gov/copyright"
+            ],
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-12-17",
+            "verification_limitations": [
+                "Majority of site content is copyright-free; co-sponsored/third-party graphics and NIDDK/NIH logos are excluded."
+            ],
+            "notes": "Verified from official NIDDK About and Copyright pages."
+        },
+        {
+            "organization_id": "ada",
+            "organization_name": "American Diabetes Association",
+            "official_website": "https://diabetes.org",
+            "official_hostname": "diabetes.org",
+            "verified_subdomains": [],
+            "organization_type": "medical_association",
+            "geographic_scope": "United States",
+            "medical_knowledge_relevance": "Diabetes and prediabetes nutrition education.",
+            "publisher_identity_verified": true,
+            "evidence_urls": [
+                "https://diabetes.org/about-us",
+                "https://diabetes.org/about-us/policies/terms-of-use"
+            ],
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-12-17",
+            "verification_limitations": [
+                "Publisher verified; Terms of Use restrict electronic reproduction without prior written consent."
+            ],
+            "notes": "Verified from official ADA About Us and Terms of Use pages; reuse restricted."
+        },
+        {
+            "organization_id": "aha",
+            "organization_name": "American Heart Association",
+            "official_website": "https://www.heart.org",
+            "official_hostname": "heart.org",
+            "verified_subdomains": [
+                "www.heart.org"
+            ],
+            "organization_type": "medical_association",
+            "geographic_scope": "United States",
+            "medical_knowledge_relevance": "Cardiovascular nutrition, hypertension, and dyslipidemia education.",
+            "publisher_identity_verified": true,
+            "evidence_urls": [
+                "https://www.heart.org/en/about-us/statements-and-policies/copyright"
+            ],
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-12-17",
+            "verification_limitations": [
+                "Copyright Notice explicitly states All rights reserved and prohibits reproduction without written Legal Department permission."
+            ],
+            "notes": "Verified from official AHA Copyright Notice page; reuse prohibited without written license."
+        },
+        {
+            "organization_id": "nhs",
+            "organization_name": "National Health Service",
+            "official_website": "https://www.nhs.uk",
+            "official_hostname": "nhs.uk",
+            "verified_subdomains": [
+                "www.nhs.uk"
+            ],
+            "organization_type": "public_health_portal",
+            "geographic_scope": "United Kingdom",
+            "medical_knowledge_relevance": "General nutrition, hydration, hypertension, diabetes, and chronic disease education.",
+            "publisher_identity_verified": true,
+            "evidence_urls": [
+                "https://www.nhs.uk/our-policies/terms-and-conditions/"
+            ],
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-12-17",
+            "verification_limitations": [
+                "Content licensed under OGL v3.0 subject to Section 3.5 third-party/logo exclusions and Section 3.6 copy-date or 7-day refresh attribution."
+            ],
+            "notes": "Verified from official NHS Terms and Conditions page."
+        },
+        {
+            "organization_id": "medlineplus",
+            "organization_name": "MedlinePlus",
+            "official_website": "https://medlineplus.gov",
+            "official_hostname": "medlineplus.gov",
+            "verified_subdomains": [],
+            "organization_type": "public_health_portal",
+            "geographic_scope": "United States",
+            "medical_knowledge_relevance": "Public-domain health topic summaries covering diet, dyslipidemia, thyroid, PCOS, anemia, allergies, intolerances, and medication safety.",
+            "publisher_identity_verified": true,
+            "evidence_urls": [
+                "https://medlineplus.gov/about/using/usingcontent/"
+            ],
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-12-17",
+            "verification_limitations": [
+                "Public domain applies to MedlinePlus health topic summaries; A.D.A.M. Medical Encyclopedia pages and third-party external links remain copyrighted."
+            ],
+            "notes": "Verified from official NLM/NIH MedlinePlus content reuse policy page."
+        },
+        {
+            "organization_id": "cdc",
+            "organization_name": "Centers for Disease Control and Prevention",
+            "official_website": "https://www.cdc.gov",
+            "official_hostname": "cdc.gov",
+            "verified_subdomains": [
+                "www.cdc.gov"
+            ],
+            "organization_type": "government_ministry",
+            "geographic_scope": "United States",
+            "medical_knowledge_relevance": "Nutrition, diabetes, hypertension, obesity, and cardiovascular public health guidance.",
+            "publisher_identity_verified": true,
+            "evidence_urls": [
+                "https://www.cdc.gov/other/agencymaterials.html"
+            ],
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-12-17",
+            "verification_limitations": [
+                "U.S. public domain requires CDC attribution, no-endorsement disclaimer, substantive accuracy, and free-availability notice; contractor/third-party assets excluded."
+            ],
+            "notes": "Verified from official CDC Use of Agency Materials page."
+        },
+        {
+            "organization_id": "fssai",
+            "organization_name": "Food Safety and Standards Authority of India",
+            "official_website": "https://www.fssai.gov.in",
+            "official_hostname": "fssai.gov.in",
+            "verified_subdomains": [
+                "www.fssai.gov.in"
+            ],
+            "organization_type": "food_safety_authority",
+            "geographic_scope": "India",
+            "medical_knowledge_relevance": "Indian food safety, nutrition labeling, allergens, and hydration guidance.",
+            "publisher_identity_verified": false,
+            "evidence_urls": [],
+            "verification_status": "PENDING",
+            "verification_date": null,
+            "verification_limitations": [
+                "Official portal and copyright-policy.php returned a 754-byte React SPA shell without statically readable publisher/copyright text via non-JS HTTPS GET."
+            ],
+            "notes": "Retained PENDING pending statically verifiable official policy documentation."
+        }
+    ]
+}

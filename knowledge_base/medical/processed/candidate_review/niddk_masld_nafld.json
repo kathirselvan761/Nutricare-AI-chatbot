@@ -1,0 +1,418 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "niddk_masld_nafld",
+    "organization_id": "niddk",
+    "document_title": "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+    "source_url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash",
+    "official_document_url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash",
+    "publication_date": null,
+    "last_updated_date": null,
+    "document_version": null,
+    "language": "en",
+    "medical_domains": [
+        "masld"
+    ],
+    "target_audience": "general_public_education",
+    "geographic_scope": "United States",
+    "license_status": "PUBLIC_DOMAIN_VERIFIED",
+    "license_reference": "NIDDK Public Domain (U.S. Government Work)",
+    "attribution_requirements": "Source: National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), NIH.",
+    "usage_restrictions": [
+        "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+        "Exact publication day not specified on page (month/year only: April 2021); check for MASLD terminology updates during clinical review."
+    ],
+    "refresh_requirements": null,
+    "raw_file_path": "raw/niddk_masld_nafld.html",
+    "raw_file_sha256": "8461101028cc8a6fe2a5ae378516742d7f0fe30750b3113ad14d005be7544519",
+    "extraction_timestamp": "2026-12-17T02:00:40.293315+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "document_format": "html",
+    "content_blocks": [
+        {
+            "block_id": "niddk_masld_nafld_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH"
+            ],
+            "source_location": "html:article.dk-content h1",
+            "original_text": "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+            "structural_metadata": {
+                "tag": "h1"
+            },
+            "heading_level": 1
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0001",
+            "block_type": "heading",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Definition & Facts"
+            ],
+            "source_location": "html:h2[7]",
+            "original_text": "Definition & Facts",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0002",
+            "block_type": "paragraph",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Definition & Facts"
+            ],
+            "source_location": "html:p[9]",
+            "original_text": "Nonalcoholic fatty liver disease (NAFLD) is a condition in which fat builds up in your liver. Nonalcoholic fatty liver (NAFL) and nonalcoholic steatohepatitis (NASH) are types of NAFLD. If you have NASH, you have inflammation and liver damage, along with fat in your liver.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0003",
+            "block_type": "heading",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Symptoms & Causes"
+            ],
+            "source_location": "html:h2[16]",
+            "original_text": "Symptoms & Causes",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Symptoms & Causes"
+            ],
+            "source_location": "html:p[18]",
+            "original_text": "Usually, nonalcoholic fatty liver disease (NAFLD) is a silent disease with few or no symptoms. Certain health conditions and diseases—including obesity, metabolic syndrome, and type 2 diabetes—make you more likely to develop NAFLD.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0005",
+            "block_type": "heading",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Diagnosis"
+            ],
+            "source_location": "html:h2[20]",
+            "original_text": "Diagnosis",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Diagnosis"
+            ],
+            "source_location": "html:p[22]",
+            "original_text": "Doctors use your medical history, a physical exam, and tests to diagnose nonalcoholic fatty liver disease (NAFLD). Doctors may use blood tests, imaging tests, and liver biopsy to diagnose NAFLD and tell the difference between nonalcoholic fatty liver (NAFL) or nonalcoholic steatohepatitis (NASH).",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0007",
+            "block_type": "heading",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Treatment"
+            ],
+            "source_location": "html:h2[26]",
+            "original_text": "Treatment",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0008",
+            "block_type": "paragraph",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Treatment"
+            ],
+            "source_location": "html:p[28]",
+            "original_text": "Doctors recommend weight loss to treat nonalcoholic fatty liver disease (NAFLD), which is either nonalcoholic fatty liver (NAFL) or nonalcoholic steatohepatitis (NASH). Weight loss can reduce fat, inflammation, and fibrosis in the liver. No medicines have been approved to treat NAFLD or NASH.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0009",
+            "block_type": "heading",
+            "block_order": 9,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Eating, Diet, & Nutrition"
+            ],
+            "source_location": "html:h2[30]",
+            "original_text": "Eating, Diet, & Nutrition",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0010",
+            "block_type": "paragraph",
+            "block_order": 10,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Eating, Diet, & Nutrition"
+            ],
+            "source_location": "html:p[32]",
+            "original_text": "You may be able to prevent nonalcoholic fatty liver disease (NAFLD)—nonalcoholic fatty liver (NAFL) or nonalcoholic steatohepatitis (NASH)—by eating a healthy diet and maintaining a healthy weight. If you have NAFLD, your doctor may recommend weight loss and diet changes.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0011",
+            "block_type": "heading",
+            "block_order": 11,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Clinical Trials"
+            ],
+            "source_location": "html:h2[36]",
+            "original_text": "Clinical Trials",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0012",
+            "block_type": "paragraph",
+            "block_order": 12,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Clinical Trials"
+            ],
+            "source_location": "html:p[38]",
+            "original_text": "The National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) and other components of the National Institutes of Health (NIH) conduct and support research into many diseases and conditions.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0013",
+            "block_type": "heading",
+            "block_order": 13,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Related Conditions & Diseases"
+            ],
+            "source_location": "html:h2[42]",
+            "original_text": "Related Conditions & Diseases",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0014",
+            "block_type": "unordered_list",
+            "block_order": 14,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Related Conditions & Diseases"
+            ],
+            "source_location": "html:ul[44]",
+            "original_text": "Cirrhosis\nObesity\nType 2 Diabetes",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 3
+            },
+            "items": [
+                "Cirrhosis",
+                "Obesity",
+                "Type 2 Diabetes"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0015",
+            "block_type": "heading",
+            "block_order": 15,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Related Diagnostic Tests"
+            ],
+            "source_location": "html:h2[46]",
+            "original_text": "Related Diagnostic Tests",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0016",
+            "block_type": "unordered_list",
+            "block_order": 16,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Related Diagnostic Tests"
+            ],
+            "source_location": "html:ul[48]",
+            "original_text": "Liver Biopsy",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 1
+            },
+            "items": [
+                "Liver Biopsy"
+            ],
+            "nesting_depths": [
+                0
+            ]
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0017",
+            "block_type": "heading",
+            "block_order": 17,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Your Digestive System & How it Works"
+            ],
+            "source_location": "html:h2[50]",
+            "original_text": "Your Digestive System & How it Works",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0018",
+            "block_type": "paragraph",
+            "block_order": 18,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Your Digestive System & How it Works"
+            ],
+            "source_location": "html:p[52]",
+            "original_text": "The digestive system is made up of the gastrointestinal (GI) tract—also called the digestive tract—and the liver, pancreas, and the gallbladder. The GI tract is a series of hollow organs joined in a long, twisting tube from the mouth to the anus.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0019",
+            "block_type": "heading",
+            "block_order": 19,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Additional Languages"
+            ],
+            "source_location": "html:h2[54]",
+            "original_text": "Additional Languages",
+            "structural_metadata": {
+                "tag": "h2"
+            },
+            "heading_level": 2
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0020",
+            "block_type": "paragraph",
+            "block_order": 20,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Additional Languages"
+            ],
+            "source_location": "html:p[56]",
+            "original_text": "This content is also available in:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0021",
+            "block_type": "note",
+            "block_order": 21,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Additional Languages"
+            ],
+            "source_location": "html:article.dk-content .dk-review-date",
+            "original_text": "Last Reviewed April 2021",
+            "structural_metadata": {
+                "selector": "article.dk-content .dk-review-date",
+                "note_index": 0
+            },
+            "severity_hint": "provenance_note"
+        },
+        {
+            "block_id": "niddk_masld_nafld_blk_0022",
+            "block_type": "note",
+            "block_order": 22,
+            "heading_hierarchy": [
+                "Nonalcoholic Fatty Liver Disease (NAFLD) & NASH",
+                "Additional Languages"
+            ],
+            "source_location": "html:article.dk-content .disclaimer",
+            "original_text": "This content is provided as a service of the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), part of the National Institutes of Health. NIDDK translates and disseminates research findings to increase knowledge and understanding about health and disease among patients, health professionals, and the public. Content produced by NIDDK is carefully reviewed by NIDDK scientists and other experts. NIDDK would like to thank: Brent A. Tetri, M.D., Saint Louis University",
+            "structural_metadata": {
+                "selector": "article.dk-content .disclaimer",
+                "note_index": 1
+            },
+            "severity_hint": "provenance_note"
+        }
+    ],
+    "statistics": {
+        "raw_file_size_bytes": 56677,
+        "extracted_char_count": 2659,
+        "extracted_word_count": 402,
+        "heading_count": 11,
+        "paragraph_count": 8,
+        "list_count": 2,
+        "table_count": 0,
+        "warning_count": 2,
+        "reference_count": 0,
+        "footnote_count": 0,
+        "content_block_count": 23,
+        "page_count": null,
+        "extraction_duration_seconds": 0.422,
+        "extraction_warning_count": 3
+    },
+    "extraction_quality_status": "REVIEW_REQUIRED",
+    "extraction_warnings": [
+        "Hub/navigation-summary layout detected (link_ratio=0.08); linked sub-articles may contain deeper clinical details.",
+        "Missing exact publication_date and/or document_version in upstream source metadata.",
+        "Parser reported structural layout, multi-column, image-page, or hub-link warnings."
+    ],
+    "limitations": [
+        "NIDDK public domain text requires attribution; NIDDK/NIH logos and any co-sponsored third-party graphics are excluded.",
+        "Exact publication day not specified on page (month/year only: April 2021); check for MASLD terminology updates during clinical review.",
+        "Pending qualified human clinical review; not approved for RAG ingestion or patient use."
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

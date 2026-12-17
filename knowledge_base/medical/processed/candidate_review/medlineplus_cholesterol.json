@@ -1,0 +1,594 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_cholesterol",
+    "organization_id": "medlineplus",
+    "document_title": "Cholesterol",
+    "source_url": "https://medlineplus.gov/cholesterol.html",
+    "official_document_url": "https://medlineplus.gov/cholesterol.html",
+    "publication_date": "1998-10-22",
+    "last_updated_date": "2025-03-18",
+    "document_version": "official-web-edition",
+    "language": "en",
+    "medical_domains": [
+        "dyslipidemia",
+        "cardiovascular_disease"
+    ],
+    "target_audience": "general_public_education",
+    "geographic_scope": "United States",
+    "license_status": "PUBLIC_DOMAIN_VERIFIED",
+    "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+    "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+    "usage_restrictions": [
+        "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+    ],
+    "refresh_requirements": null,
+    "raw_file_path": "raw/medlineplus_cholesterol.html",
+    "raw_file_sha256": "3a3ac394bc20a42ba54db26cbb3e83b413d81e2a203878b2d66da69c5a46ddf9",
+    "extraction_timestamp": "2026-12-17T02:00:42.517713+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "document_format": "html",
+    "content_blocks": [
+        {
+            "block_id": "medlineplus_cholesterol_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Cholesterol"
+            ],
+            "source_location": "html:#mplus-content article .page-info h1",
+            "original_text": "Cholesterol",
+            "structural_metadata": {
+                "tag": "h1"
+            },
+            "heading_level": 1
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0001",
+            "block_type": "note",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Cholesterol"
+            ],
+            "source_location": "html:#mplus-content article .page-info .alsocalled",
+            "original_text": "Also called: Hypercholesterolemia, Hyperlipidemia, Hyperlipoproteinemia",
+            "structural_metadata": {
+                "selector": "#mplus-content article .page-info .alsocalled",
+                "note_index": 0
+            },
+            "severity_hint": "provenance_note"
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0002",
+            "block_type": "heading",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What is cholesterol?"
+            ],
+            "source_location": "html:h3[1]",
+            "original_text": "What is cholesterol?",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0003",
+            "block_type": "paragraph",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What is cholesterol?"
+            ],
+            "source_location": "html:p[2]",
+            "original_text": "Cholesterol is a waxy, fat-like substance that's found in all the cells in your body. Your body needs some cholesterol to make hormones , vitamin D , and substances that help you digest foods. Your body makes all the cholesterol it needs. Cholesterol is also found in foods from animal sources, such as egg yolks, meat, and cheese.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What is cholesterol?"
+            ],
+            "source_location": "html:p[3]",
+            "original_text": "If you have too much cholesterol in your blood, it can combine with other substances in the blood to form plaque. Plaque sticks to the walls of your arteries. This buildup of plaque is known as atherosclerosis . It can lead to coronary artery disease , a condition in which your coronary arteries become narrow or even blocked.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0005",
+            "block_type": "heading",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What are HDL, LDL, and VLDL?"
+            ],
+            "source_location": "html:h3[4]",
+            "original_text": "What are HDL, LDL, and VLDL?",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What are HDL, LDL, and VLDL?"
+            ],
+            "source_location": "html:p[5]",
+            "original_text": "HDL, LDL, and VLDL are lipoproteins. They are a combination of fat (lipid) and protein. The lipids need to be attached to the proteins so they can move through the blood. Different types of lipoproteins have different purposes:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0007",
+            "block_type": "unordered_list",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What are HDL, LDL, and VLDL?"
+            ],
+            "source_location": "html:ul[6]",
+            "original_text": "HDL stands for high-density lipoprotein. It is sometimes called \"good\" cholesterol because it helps your body get rid of cholesterol. It carries cholesterol from other parts of your body back to your liver. Your liver then removes the cholesterol from your body.\nLDL stands for low-density lipoprotein. It is sometimes called \"bad\" cholesterol because a high LDL level leads to the buildup of plaque in your arteries.\nVLDL stands for very low-density lipoprotein. Some people also call VLDL a \"bad\" cholesterol because it too contributes to the buildup of plaque in your arteries. But VLDL and LDL are different; VLDL mainly carries triglycerides and LDL mainly carries cholesterol.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 3
+            },
+            "items": [
+                "HDL stands for high-density lipoprotein. It is sometimes called \"good\" cholesterol because it helps your body get rid of cholesterol. It carries cholesterol from other parts of your body back to your liver. Your liver then removes the cholesterol from your body.",
+                "LDL stands for low-density lipoprotein. It is sometimes called \"bad\" cholesterol because a high LDL level leads to the buildup of plaque in your arteries.",
+                "VLDL stands for very low-density lipoprotein. Some people also call VLDL a \"bad\" cholesterol because it too contributes to the buildup of plaque in your arteries. But VLDL and LDL are different; VLDL mainly carries triglycerides and LDL mainly carries cholesterol."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0008",
+            "block_type": "heading",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What causes high cholesterol?"
+            ],
+            "source_location": "html:h3[7]",
+            "original_text": "What causes high cholesterol?",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0009",
+            "block_type": "paragraph",
+            "block_order": 9,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What causes high cholesterol?"
+            ],
+            "source_location": "html:p[8]",
+            "original_text": "The most common cause of high cholesterol is an unhealthy lifestyle. This can include:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0010",
+            "block_type": "unordered_list",
+            "block_order": 10,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What causes high cholesterol?"
+            ],
+            "source_location": "html:ul[9]",
+            "original_text": "Unhealthy eating habits, such as eating lots of saturated fats . These fats are found in red meats, full-fat dairy products, chocolate, some baked goods, and many deep-fried and processed foods. Eating too much saturated fat can raise your LDL (bad) cholesterol.\nLack of physical activity , with lots of sitting and little exercise. This lowers your HDL (good) cholesterol.\nSmoking , which lowers HDL cholesterol, especially in women. It also raises your LDL cholesterol.\nStress , which may raise levels of certain hormones such as corticosteroids. These can cause your body to make more cholesterol.\nDrinking too much alcohol , which can raise your total cholesterol level.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 5
+            },
+            "items": [
+                "Unhealthy eating habits, such as eating lots of saturated fats . These fats are found in red meats, full-fat dairy products, chocolate, some baked goods, and many deep-fried and processed foods. Eating too much saturated fat can raise your LDL (bad) cholesterol.",
+                "Lack of physical activity , with lots of sitting and little exercise. This lowers your HDL (good) cholesterol.",
+                "Smoking , which lowers HDL cholesterol, especially in women. It also raises your LDL cholesterol.",
+                "Stress , which may raise levels of certain hormones such as corticosteroids. These can cause your body to make more cholesterol.",
+                "Drinking too much alcohol , which can raise your total cholesterol level."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0011",
+            "block_type": "paragraph",
+            "block_order": 11,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What causes high cholesterol?"
+            ],
+            "source_location": "html:p[10]",
+            "original_text": "Genetics may also cause people to have high cholesterol. For example, familial hypercholesterolemia (FH) is an inherited condition that causes very high levels of cholesterol in the blood. Other medical conditions and certain medicines may also raise LDL cholesterol levels or lower HDL cholesterol levels.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0012",
+            "block_type": "heading",
+            "block_order": 12,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What can raise my risk of high cholesterol?"
+            ],
+            "source_location": "html:h3[11]",
+            "original_text": "What can raise my risk of high cholesterol?",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0013",
+            "block_type": "paragraph",
+            "block_order": 13,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What can raise my risk of high cholesterol?"
+            ],
+            "source_location": "html:p[12]",
+            "original_text": "A variety of things can raise your risk of high cholesterol:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0014",
+            "block_type": "unordered_list",
+            "block_order": 14,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What can raise my risk of high cholesterol?"
+            ],
+            "source_location": "html:ul[13]",
+            "original_text": "Age. Your cholesterol levels tend to rise as you get older. Even though it is less common, younger people, including children and teens , can also have high cholesterol.\nSex. Between ages 20 and 39, men have a greater risk of high total cholesterol than women. But after menopause , a woman's risk goes up. This happens because menopause lowers levels of female hormones that may protect against high blood cholesterol.\nFamily history. High blood cholesterol can run in families.\nOther health conditions. Conditions such as diabetes , chronic kidney disease , HIV , and lupus can raise your risk of high cholesterol.\nMedicines. Certain medicines can raise your level of LDL cholesterol or lower your level of HDL cholesterol, including:\nSteroids\nSome chemotherapy medicines\nMedicines taken after an organ transplant\nMedicines for certain heart conditions\nCertain acne medicines\nRace or ethnicity. People from certain racial or ethnic groups may have an increased risk of high cholesterol. For example, Asian Americans are more likely to have high levels of LDL cholesterol than other groups. And non-Hispanic White people are more likely than other groups to have high levels of total cholesterol.\nWeight. Being overweight or having obesity raises your cholesterol level.",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 12
+            },
+            "items": [
+                "Age. Your cholesterol levels tend to rise as you get older. Even though it is less common, younger people, including children and teens , can also have high cholesterol.",
+                "Sex. Between ages 20 and 39, men have a greater risk of high total cholesterol than women. But after menopause , a woman's risk goes up. This happens because menopause lowers levels of female hormones that may protect against high blood cholesterol.",
+                "Family history. High blood cholesterol can run in families.",
+                "Other health conditions. Conditions such as diabetes , chronic kidney disease , HIV , and lupus can raise your risk of high cholesterol.",
+                "Medicines. Certain medicines can raise your level of LDL cholesterol or lower your level of HDL cholesterol, including:",
+                "Steroids",
+                "Some chemotherapy medicines",
+                "Medicines taken after an organ transplant",
+                "Medicines for certain heart conditions",
+                "Certain acne medicines",
+                "Race or ethnicity. People from certain racial or ethnic groups may have an increased risk of high cholesterol. For example, Asian Americans are more likely to have high levels of LDL cholesterol than other groups. And non-Hispanic White people are more likely than other groups to have high levels of total cholesterol.",
+                "Weight. Being overweight or having obesity raises your cholesterol level."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0015",
+            "block_type": "heading",
+            "block_order": 15,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What other health problems can high cholesterol cause?"
+            ],
+            "source_location": "html:h3[14]",
+            "original_text": "What other health problems can high cholesterol cause?",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0016",
+            "block_type": "paragraph",
+            "block_order": 16,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What other health problems can high cholesterol cause?"
+            ],
+            "source_location": "html:p[15]",
+            "original_text": "Undiagnosed or untreated high blood cholesterol can lead to serious health problems:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0017",
+            "block_type": "unordered_list",
+            "block_order": 17,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "What other health problems can high cholesterol cause?"
+            ],
+            "source_location": "html:ul[16]",
+            "original_text": "If you have large deposits of plaque in your arteries, an area of plaque can rupture (break open). This can cause a blood clot to form on the surface of the plaque. If the clot becomes large enough, it can mostly or completely block blood flow in a coronary artery.\nIf the flow of oxygen-rich blood to your heart muscle is reduced or blocked, it can cause angina (chest pain) or a heart attack .\nPlaque also can build up in other arteries in your body, including the arteries that bring oxygen-rich blood to your brain and limbs. This can lead to problems such as carotid artery disease , stroke , and peripheral arterial disease .",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 3
+            },
+            "items": [
+                "If you have large deposits of plaque in your arteries, an area of plaque can rupture (break open). This can cause a blood clot to form on the surface of the plaque. If the clot becomes large enough, it can mostly or completely block blood flow in a coronary artery.",
+                "If the flow of oxygen-rich blood to your heart muscle is reduced or blocked, it can cause angina (chest pain) or a heart attack .",
+                "Plaque also can build up in other arteries in your body, including the arteries that bring oxygen-rich blood to your brain and limbs. This can lead to problems such as carotid artery disease , stroke , and peripheral arterial disease ."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0018",
+            "block_type": "heading",
+            "block_order": 18,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "How is high cholesterol diagnosed?"
+            ],
+            "source_location": "html:h3[17]",
+            "original_text": "How is high cholesterol diagnosed?",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0019",
+            "block_type": "paragraph",
+            "block_order": 19,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "How is high cholesterol diagnosed?"
+            ],
+            "source_location": "html:p[18]",
+            "original_text": "There are usually no signs or symptoms that you have high cholesterol. A blood test can measure your cholesterol levels . When and how often you should get this test depends on your age, risk factors, and family history. The general recommendations are:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0020",
+            "block_type": "paragraph",
+            "block_order": 20,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "How is high cholesterol diagnosed?"
+            ],
+            "source_location": "html:p[19]",
+            "original_text": "For people who are age 19 or younger:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0021",
+            "block_type": "unordered_list",
+            "block_order": 21,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "How is high cholesterol diagnosed?"
+            ],
+            "source_location": "html:ul[20]",
+            "original_text": "The first test should be between ages 9 to 11\nChildren should have the test again every 5 years\nSome children may have this test starting at age 2 if there is a family history of high blood cholesterol, heart attack, or stroke",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 3
+            },
+            "items": [
+                "The first test should be between ages 9 to 11",
+                "Children should have the test again every 5 years",
+                "Some children may have this test starting at age 2 if there is a family history of high blood cholesterol, heart attack, or stroke"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0022",
+            "block_type": "paragraph",
+            "block_order": 22,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "How is high cholesterol diagnosed?"
+            ],
+            "source_location": "html:p[21]",
+            "original_text": "For people who are ages 20 to 65:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0023",
+            "block_type": "unordered_list",
+            "block_order": 23,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "How is high cholesterol diagnosed?"
+            ],
+            "source_location": "html:ul[22]",
+            "original_text": "Younger adults should have the test every 5 years\nMen ages 45 to 65 and women ages 55 to 65 should have it every 1 to 2 years",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 2
+            },
+            "items": [
+                "Younger adults should have the test every 5 years",
+                "Men ages 45 to 65 and women ages 55 to 65 should have it every 1 to 2 years"
+            ],
+            "nesting_depths": [
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0024",
+            "block_type": "paragraph",
+            "block_order": 24,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "How is high cholesterol diagnosed?"
+            ],
+            "source_location": "html:p[23]",
+            "original_text": "For people over age 65:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0025",
+            "block_type": "unordered_list",
+            "block_order": 25,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "How is high cholesterol diagnosed?"
+            ],
+            "source_location": "html:ul[24]",
+            "original_text": "They should be tested every year",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 1
+            },
+            "items": [
+                "They should be tested every year"
+            ],
+            "nesting_depths": [
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0026",
+            "block_type": "heading",
+            "block_order": 26,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "How can I lower my cholesterol?"
+            ],
+            "source_location": "html:h3[25]",
+            "original_text": "How can I lower my cholesterol?",
+            "structural_metadata": {
+                "tag": "h3"
+            },
+            "heading_level": 3
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0027",
+            "block_type": "paragraph",
+            "block_order": 27,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "How can I lower my cholesterol?"
+            ],
+            "source_location": "html:p[26]",
+            "original_text": "You can lower your cholesterol through heart-healthy lifestyle changes. They include a heart-healthy eating plan , weight management , and regular physical activity .",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0028",
+            "block_type": "paragraph",
+            "block_order": 28,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "How can I lower my cholesterol?"
+            ],
+            "source_location": "html:p[27]",
+            "original_text": "If the lifestyle changes alone do not lower your cholesterol enough, you may also need to take medicines. There are several types of cholesterol-lowering medicines available, including statins . If you take medicines to lower your cholesterol, you still should continue with the lifestyle changes.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0029",
+            "block_type": "paragraph",
+            "block_order": 29,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "How can I lower my cholesterol?"
+            ],
+            "source_location": "html:p[28]",
+            "original_text": "Some people with familial hypercholesterolemia (FH) may receive a treatment called lipoprotein apheresis. This treatment uses a filtering machine to remove LDL cholesterol from the blood. Then the machine returns the rest of the blood back to the person.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_cholesterol_blk_0030",
+            "block_type": "paragraph",
+            "block_order": 30,
+            "heading_hierarchy": [
+                "Cholesterol",
+                "How can I lower my cholesterol?"
+            ],
+            "source_location": "html:p[29]",
+            "original_text": "NIH: National Heart, Lung, and Blood Institute",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        }
+    ],
+    "statistics": {
+        "raw_file_size_bytes": 137532,
+        "extracted_char_count": 6492,
+        "extracted_word_count": 1071,
+        "heading_count": 8,
+        "paragraph_count": 15,
+        "list_count": 7,
+        "table_count": 0,
+        "warning_count": 1,
+        "reference_count": 0,
+        "footnote_count": 0,
+        "content_block_count": 31,
+        "page_count": null,
+        "extraction_duration_seconds": 0.344,
+        "extraction_warning_count": 0
+    },
+    "extraction_quality_status": "PASS",
+    "extraction_warnings": [],
+    "limitations": [
+        "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded.",
+        "Pending qualified human clinical review; not approved for RAG ingestion or patient use."
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

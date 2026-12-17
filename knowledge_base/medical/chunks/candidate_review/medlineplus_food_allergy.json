@@ -1,0 +1,510 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_food_allergy",
+    "chunk_count": 8,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "medlineplus_food_allergy_chk_0000_3d6b76a2",
+            "source_id": "medlineplus_food_allergy",
+            "organization_id": "medlineplus",
+            "document_title": "Food Allergy",
+            "source_url": "https://medlineplus.gov/foodallergy.html",
+            "official_document_url": "https://medlineplus.gov/foodallergy.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2000-03-21",
+            "last_updated_date": "2025-11-19",
+            "language": "en",
+            "medical_domains": [
+                "food_allergies"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_food_allergy_sec_0000_529a5082",
+            "heading_path": [
+                "Food Allergy",
+                "What is a food allergy?"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "medlineplus_food_allergy_blk_0000",
+                "medlineplus_food_allergy_blk_0001",
+                "medlineplus_food_allergy_blk_0002",
+                "medlineplus_food_allergy_blk_0003"
+            ],
+            "original_source_locations": [
+                "html:#mplus-content article .page-info h1",
+                "html:h3[0]",
+                "html:p[1]",
+                "html:p[2]"
+            ],
+            "chunk_text": "[Food Allergy > What is a food allergy?]\nA food allergy is an abnormal immune system reaction to certain foods. Your immune system normally protects you from germs. But if you have a food allergy, your immune system mistakenly reacts to certain foods as if they were harmful. This reaction is usually mild. But in some cases, it can be serious or even life-threatening.\n\nA food intolerance is different than a food allergy. If you have a food intolerance, you also have symptoms when you eat that food. But these are typically just digestive symptoms such as bloating and gas . Also, an intolerance is not an immune system reaction.",
+            "character_count": 632,
+            "word_count": 110,
+            "estimated_token_count": 162,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5fa8448422fd08aed0b67a78a7666de806a8b7645bbe3308605d271350740ab2",
+            "extracted_document_sha256": "d857abd9c4ea5a426797af993bbeed8d88c0ae8a1a4d2696ecdb79145e1c1f33",
+            "chunk_sha256": "58f4d393d2013dba497c796d067fb0753c2fc8bb6b50516b60cbc84df4e09331",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_food_allergy_chk_0001_516ce63a",
+            "source_id": "medlineplus_food_allergy",
+            "organization_id": "medlineplus",
+            "document_title": "Food Allergy",
+            "source_url": "https://medlineplus.gov/foodallergy.html",
+            "official_document_url": "https://medlineplus.gov/foodallergy.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2000-03-21",
+            "last_updated_date": "2025-11-19",
+            "language": "en",
+            "medical_domains": [
+                "food_allergies"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_food_allergy_sec_0000_529a5082",
+            "heading_path": [
+                "Food Allergy",
+                "What is a food allergy?"
+            ],
+            "chunk_index": 1,
+            "original_block_ids": [
+                "medlineplus_food_allergy_blk_0004",
+                "medlineplus_food_allergy_blk_0005",
+                "medlineplus_food_allergy_blk_0006"
+            ],
+            "original_source_locations": [
+                "html:p[3]",
+                "html:ul[4]",
+                "html:p[5]"
+            ],
+            "chunk_text": "[Food Allergy > What is a food allergy?]\nAlso, an intolerance is not an immune system reaction.\n\nMost food allergies are caused by:\n- Cow's milk\n- Chicken eggs\n- Crustacean shellfish, such as shrimp, crab, lobster, and crayfish\n- Fish\n- Peanuts\n- Sesame\n- Soy\n- Tree nuts, such as almonds, walnuts, pecans\n- Wheat\n\nPeople with a food allergy may be allergic to more than one type of food.",
+            "character_count": 388,
+            "word_count": 72,
+            "estimated_token_count": 107,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "medlineplus_food_allergy_chk_0000_3d6b76a2",
+                "overlap_estimated_tokens": 14,
+                "overlap_preview": "Also, an intolerance is not an immune system reaction."
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5fa8448422fd08aed0b67a78a7666de806a8b7645bbe3308605d271350740ab2",
+            "extracted_document_sha256": "d857abd9c4ea5a426797af993bbeed8d88c0ae8a1a4d2696ecdb79145e1c1f33",
+            "chunk_sha256": "4b7b9e54595455d89397d2784ff694fc102da48a68a0ee7848c63eb0e3cfa2bc",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_food_allergy_chk_0002_3cb35dcb",
+            "source_id": "medlineplus_food_allergy",
+            "organization_id": "medlineplus",
+            "document_title": "Food Allergy",
+            "source_url": "https://medlineplus.gov/foodallergy.html",
+            "official_document_url": "https://medlineplus.gov/foodallergy.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2000-03-21",
+            "last_updated_date": "2025-11-19",
+            "language": "en",
+            "medical_domains": [
+                "food_allergies"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_food_allergy_sec_0001_498d70d2",
+            "heading_path": [
+                "Food Allergy",
+                "Who is more likely to develop a food allergy?"
+            ],
+            "chunk_index": 2,
+            "original_block_ids": [
+                "medlineplus_food_allergy_blk_0007",
+                "medlineplus_food_allergy_blk_0008",
+                "medlineplus_food_allergy_blk_0009",
+                "medlineplus_food_allergy_blk_0010"
+            ],
+            "original_source_locations": [
+                "html:h3[6]",
+                "html:p[7]",
+                "html:p[8]",
+                "html:ul[9]"
+            ],
+            "chunk_text": "[Food Allergy > Who is more likely to develop a food allergy?]\nBoth children and adults can have food allergies. Some children will outgrow their food allergies. And sometimes people can develop food allergies as adult.\n\nCertain factors can make you more likely to have a food allergy. They include:\n- Having eczema , a disease that causes inflammation, redness, and irritation of the skin. Your immune system also plays a role in eczema.\n- Having asthma or other allergies , such as hay fever .\n- Your genes. Certain genes may influence the development of food allergies. And you are more likely to have food allergies if someone in your family has allergies, asthma, or eczema.",
+            "character_count": 679,
+            "word_count": 117,
+            "estimated_token_count": 173,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5fa8448422fd08aed0b67a78a7666de806a8b7645bbe3308605d271350740ab2",
+            "extracted_document_sha256": "d857abd9c4ea5a426797af993bbeed8d88c0ae8a1a4d2696ecdb79145e1c1f33",
+            "chunk_sha256": "e12a5b27cbff7c9124e97f6b5ef3382a557d0e07b611de54bcb1fea4e69ef7bf",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_food_allergy_chk_0003_40d6c1c6",
+            "source_id": "medlineplus_food_allergy",
+            "organization_id": "medlineplus",
+            "document_title": "Food Allergy",
+            "source_url": "https://medlineplus.gov/foodallergy.html",
+            "official_document_url": "https://medlineplus.gov/foodallergy.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2000-03-21",
+            "last_updated_date": "2025-11-19",
+            "language": "en",
+            "medical_domains": [
+                "food_allergies"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_food_allergy_sec_0002_25066811",
+            "heading_path": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "chunk_index": 3,
+            "original_block_ids": [
+                "medlineplus_food_allergy_blk_0011",
+                "medlineplus_food_allergy_blk_0012",
+                "medlineplus_food_allergy_blk_0013",
+                "medlineplus_food_allergy_blk_0014"
+            ],
+            "original_source_locations": [
+                "html:h3[10]",
+                "html:p[11]",
+                "html:p[12]",
+                "html:ul[13]"
+            ],
+            "chunk_text": "[Food Allergy > What are the symptoms of food allergies?]\nIf you are allergic to a food you have eaten, you may have a variety of symptoms. These symptoms are not always the same for every person. And the symptoms that you get each time you eat the food may not always be the same. For example, your symptoms may sometimes depend on how much of the food you ate.\n\nFood allergy symptoms usually start within a few minutes to two hours after you eat that food. They may include:\n- Hives\n- Flushed skin or rash\n- Tingling or itchy sensation in the mouth\n- Face, tongue, or lip swelling\n- Vomiting and/or diarrhea\n- Abdominal (belly) cramps\n- Coughing or wheezing\n- Dizziness and/or lightheadedness\n- Swelling of the throat and vocal cords\n- Trouble breathing",
+            "character_count": 755,
+            "word_count": 138,
+            "estimated_token_count": 195,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5fa8448422fd08aed0b67a78a7666de806a8b7645bbe3308605d271350740ab2",
+            "extracted_document_sha256": "d857abd9c4ea5a426797af993bbeed8d88c0ae8a1a4d2696ecdb79145e1c1f33",
+            "chunk_sha256": "ca15a577e6bbf202e60ff7c847fe2b6cdd1d201bab68ca8113d7a3a132748a97",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_food_allergy_chk_0004_da4e2311",
+            "source_id": "medlineplus_food_allergy",
+            "organization_id": "medlineplus",
+            "document_title": "Food Allergy",
+            "source_url": "https://medlineplus.gov/foodallergy.html",
+            "official_document_url": "https://medlineplus.gov/foodallergy.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2000-03-21",
+            "last_updated_date": "2025-11-19",
+            "language": "en",
+            "medical_domains": [
+                "food_allergies"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_food_allergy_sec_0002_25066811",
+            "heading_path": [
+                "Food Allergy",
+                "What are the symptoms of food allergies?"
+            ],
+            "chunk_index": 4,
+            "original_block_ids": [
+                "medlineplus_food_allergy_blk_0015",
+                "medlineplus_food_allergy_blk_0016",
+                "medlineplus_food_allergy_blk_0017"
+            ],
+            "original_source_locations": [
+                "html:p[14]",
+                "html:ul[15]",
+                "html:p[16]"
+            ],
+            "chunk_text": "[Food Allergy > What are the symptoms of food allergies?]\nIn rare cases, a food allergy can cause a life-threatening reaction called anaphylaxis . It may start out with some milder symptoms, but then it becomes more serious. It can lead to:\n- Narrowed airways in the lungs\n- Severe trouble breathing because of swelling in the throat\n- Severe lowering of blood pressure and shock (\"anaphylactic shock\")\n- Loss of consciousness\n\nThis is a medical emergency. Call 911 if someone is having the symptoms of anaphylaxis.",
+            "character_count": 515,
+            "word_count": 87,
+            "estimated_token_count": 136,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5fa8448422fd08aed0b67a78a7666de806a8b7645bbe3308605d271350740ab2",
+            "extracted_document_sha256": "d857abd9c4ea5a426797af993bbeed8d88c0ae8a1a4d2696ecdb79145e1c1f33",
+            "chunk_sha256": "a80034f3945f85c3201379fc02a9baf7436e9cafe921f15d7332280647b74b51",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_food_allergy_chk_0005_6d75c546",
+            "source_id": "medlineplus_food_allergy",
+            "organization_id": "medlineplus",
+            "document_title": "Food Allergy",
+            "source_url": "https://medlineplus.gov/foodallergy.html",
+            "official_document_url": "https://medlineplus.gov/foodallergy.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2000-03-21",
+            "last_updated_date": "2025-11-19",
+            "language": "en",
+            "medical_domains": [
+                "food_allergies"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_food_allergy_sec_0003_34528824",
+            "heading_path": [
+                "Food Allergy",
+                "How are food allergies diagnosed?"
+            ],
+            "chunk_index": 5,
+            "original_block_ids": [
+                "medlineplus_food_allergy_blk_0018",
+                "medlineplus_food_allergy_blk_0019",
+                "medlineplus_food_allergy_blk_0020"
+            ],
+            "original_source_locations": [
+                "html:h3[17]",
+                "html:p[18]",
+                "html:ul[19]"
+            ],
+            "chunk_text": "[Food Allergy > How are food allergies diagnosed?]\nTo find out if you have a food allergy, your health care provider will\n\n- Ask about your symptoms, family health history, and medical history, including other allergies.\n- Likely do a physical exam.\n- Do food allergy testing . This could involve skin testing, blood testing, a food elimination diet, and/or an oral food challenge test. An oral food challenge test is the most accurate food allergy test.",
+            "character_count": 454,
+            "word_count": 77,
+            "estimated_token_count": 122,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5fa8448422fd08aed0b67a78a7666de806a8b7645bbe3308605d271350740ab2",
+            "extracted_document_sha256": "d857abd9c4ea5a426797af993bbeed8d88c0ae8a1a4d2696ecdb79145e1c1f33",
+            "chunk_sha256": "60d33d2ab74ebe27f1541040229d46d995c88cd8c5a9bf91ba005b8dc9198d2d",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_food_allergy_chk_0006_b268df02",
+            "source_id": "medlineplus_food_allergy",
+            "organization_id": "medlineplus",
+            "document_title": "Food Allergy",
+            "source_url": "https://medlineplus.gov/foodallergy.html",
+            "official_document_url": "https://medlineplus.gov/foodallergy.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2000-03-21",
+            "last_updated_date": "2025-11-19",
+            "language": "en",
+            "medical_domains": [
+                "food_allergies"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_food_allergy_sec_0004_a1ed0b98",
+            "heading_path": [
+                "Food Allergy",
+                "What are the treatments for food allergies?"
+            ],
+            "chunk_index": 6,
+            "original_block_ids": [
+                "medlineplus_food_allergy_blk_0021",
+                "medlineplus_food_allergy_blk_0022",
+                "medlineplus_food_allergy_blk_0023",
+                "medlineplus_food_allergy_blk_0024"
+            ],
+            "original_source_locations": [
+                "html:h3[20]",
+                "html:p[21]",
+                "html:p[22]",
+                "html:ul[23]"
+            ],
+            "chunk_text": "[Food Allergy > What are the treatments for food allergies?]\nThere is no cure for food allergies. The only way to prevent a reaction is to avoid eating the food that you are allergic to.\n\nThere are medicines for people with food allergies. They include:\n- Medicines to reduce food allergy symptoms, including antihistamines and corticosteroids .\n- Medicines to reduce allergic reactions, including severe reactions.\n- Epinephrine, a medicine to treat anaphylaxis. Your provider may give you a prescription for an epinephrine auto-injector. It is a device used to inject epinephrine when someone is having symptoms of anaphylaxis. If you have been prescribed one, it's important to learn how to use it and to carry it with you at all times.",
+            "character_count": 739,
+            "word_count": 122,
+            "estimated_token_count": 199,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5fa8448422fd08aed0b67a78a7666de806a8b7645bbe3308605d271350740ab2",
+            "extracted_document_sha256": "d857abd9c4ea5a426797af993bbeed8d88c0ae8a1a4d2696ecdb79145e1c1f33",
+            "chunk_sha256": "11c89ea2a6babbd22fd38cc49bbad1266912b4d7cb196585abf5f418e0df4862",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_food_allergy_chk_0007_5636cd05",
+            "source_id": "medlineplus_food_allergy",
+            "organization_id": "medlineplus",
+            "document_title": "Food Allergy",
+            "source_url": "https://medlineplus.gov/foodallergy.html",
+            "official_document_url": "https://medlineplus.gov/foodallergy.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2000-03-21",
+            "last_updated_date": "2025-11-19",
+            "language": "en",
+            "medical_domains": [
+                "food_allergies"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_food_allergy_sec_0004_a1ed0b98",
+            "heading_path": [
+                "Food Allergy",
+                "What are the treatments for food allergies?"
+            ],
+            "chunk_index": 7,
+            "original_block_ids": [
+                "medlineplus_food_allergy_blk_0025"
+            ],
+            "original_source_locations": [
+                "html:p[24]"
+            ],
+            "chunk_text": "[Food Allergy > What are the treatments for food allergies?]\nIf you have a food allergy, it's a good idea to have a medical alert bracelet that says what your allergy is.",
+            "character_count": 170,
+            "word_count": 32,
+            "estimated_token_count": 48,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "5fa8448422fd08aed0b67a78a7666de806a8b7645bbe3308605d271350740ab2",
+            "extracted_document_sha256": "d857abd9c4ea5a426797af993bbeed8d88c0ae8a1a4d2696ecdb79145e1c1f33",
+            "chunk_sha256": "d359e361df01232f2a75daf41984c6a5b05fd7afaa5b503a319f734241fbcd3c",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

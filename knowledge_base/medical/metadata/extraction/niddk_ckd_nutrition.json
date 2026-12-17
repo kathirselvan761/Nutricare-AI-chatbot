@@ -1,0 +1,98 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "niddk_ckd_nutrition",
+    "organization_id": "niddk",
+    "raw_file_path": "raw/niddk_ckd_nutrition.html",
+    "raw_file_sha256": "9e3550effba5444f3c5d681de551175b01eba7af7d2b0fba89fc808d331d04cb",
+    "candidate_review_output_path": "processed/candidate_review/niddk_ckd_nutrition.json",
+    "extracted_content_blocks_sha256": "0defa73a253f50cd11999b6750f2f1d18a93686dd0d32e4fd1cd2cb27033d748",
+    "extraction_timestamp": "2026-12-17T02:00:40.732016+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "quality_result": {
+        "source_id": "niddk_ckd_nutrition",
+        "quality_status": "REVIEW_REQUIRED",
+        "checks": [
+            [
+                "extraction_permission_verified",
+                true
+            ],
+            [
+                "clinical_safety_preserved",
+                true
+            ],
+            [
+                "attribution_preserved",
+                true
+            ],
+            [
+                "usage_restrictions_preserved",
+                true
+            ],
+            [
+                "format_and_mime_valid",
+                true
+            ],
+            [
+                "language_supported",
+                true
+            ],
+            [
+                "sha256_integrity_matches",
+                true
+            ],
+            [
+                "title_present",
+                true
+            ],
+            [
+                "body_content_nonempty",
+                true
+            ],
+            [
+                "content_block_structure_valid",
+                true
+            ],
+            [
+                "resource_limits_respected",
+                true
+            ],
+            [
+                "no_excessive_boilerplate",
+                true
+            ],
+            [
+                "source_warnings_preserved",
+                true
+            ]
+        ],
+        "warnings": [
+            "Missing exact publication_date and/or document_version in upstream source metadata."
+        ],
+        "failure_reasons": [],
+        "statistics": {
+            "raw_file_size_bytes": 64886,
+            "extracted_char_count": 16734,
+            "extracted_word_count": 2777,
+            "heading_count": 24,
+            "paragraph_count": 49,
+            "list_count": 6,
+            "table_count": 0,
+            "warning_count": 2,
+            "reference_count": 1,
+            "footnote_count": 0,
+            "content_block_count": 82,
+            "page_count": null,
+            "extraction_duration_seconds": 0.422,
+            "extraction_warning_count": 1
+        },
+        "is_technically_valid": true,
+        "requires_technical_review": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

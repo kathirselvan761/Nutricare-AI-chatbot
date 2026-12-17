@@ -1,0 +1,356 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_digestive",
+    "organization_id": "medlineplus",
+    "document_title": "Digestive Diseases",
+    "raw_file_sha256": "db3fb69342f2a3b37d6785613d3ad98f5787df1f422c49e2d2ab0bece75ae6f7",
+    "extracted_document_sha256": "dbfc515ea578ed7e43e6acec0e82302537e20cda8e21ccad9cc3d4629a1194ab",
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "cleaned_timestamp": "2026-12-17T02:24:04.170679+00:00",
+    "cleaned_blocks": [
+        {
+            "block_id": "medlineplus_digestive_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Digestive Diseases"
+            ],
+            "source_location": "html:#mplus-content article .page-info h1",
+            "original_text": "Digestive Diseases",
+            "cleaned_text": "Digestive Diseases",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 1,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_digestive_blk_0000",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 18,
+                    "chars_after": 18,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_digestive_blk_0001",
+            "block_type": "note",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Digestive Diseases"
+            ],
+            "source_location": "html:#mplus-content article .page-info .alsocalled",
+            "original_text": "Also called: Gastrointestinal diseases",
+            "cleaned_text": "Also called: Gastrointestinal diseases",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": "provenance_note",
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_digestive_blk_0001",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 38,
+                    "chars_after": 38,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_digestive_blk_0002",
+            "block_type": "paragraph",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Digestive Diseases"
+            ],
+            "source_location": "html:p[1]",
+            "original_text": "When you eat, your body breaks food down to a form it can use to build and nourish cells and provide energy. This process is called digestion.",
+            "cleaned_text": "When you eat, your body breaks food down to a form it can use to build and nourish cells and provide energy. This process is called digestion.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_digestive_blk_0002",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 142,
+                    "chars_after": 142,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_digestive_blk_0003",
+            "block_type": "paragraph",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Digestive Diseases"
+            ],
+            "source_location": "html:p[2]",
+            "original_text": "Your digestive system is a series of hollow organs joined in a long, twisting tube. It runs from your mouth to your anus and includes your esophagus, stomach, and small and large intestines. Your liver, gallbladder and pancreas are also involved. They produce juices to help digestion.",
+            "cleaned_text": "Your digestive system is a series of hollow organs joined in a long, twisting tube. It runs from your mouth to your anus and includes your esophagus, stomach, and small and large intestines. Your liver, gallbladder and pancreas are also involved. They produce juices to help digestion.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_digestive_blk_0003",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 285,
+                    "chars_after": 285,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_digestive_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Digestive Diseases"
+            ],
+            "source_location": "html:p[3]",
+            "original_text": "There are many types of digestive disorders. The symptoms vary widely depending on the problem. In general, you should see your doctor if you have:",
+            "cleaned_text": "There are many types of digestive disorders. The symptoms vary widely depending on the problem. In general, you should see your doctor if you have:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_digestive_blk_0004",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 147,
+                    "chars_after": 147,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_digestive_blk_0005",
+            "block_type": "unordered_list",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Digestive Diseases"
+            ],
+            "source_location": "html:ul[4]",
+            "original_text": "Blood in your stool\nChanges in bowel habits\nSevere abdominal pain\nUnintentional weight loss\nHeartburn not relieved by antacids",
+            "cleaned_text": "Blood in your stool\nChanges in bowel habits\nSevere abdominal pain\nUnintentional weight loss\nHeartburn not relieved by antacids",
+            "cleaned_items": [
+                "Blood in your stool",
+                "Changes in bowel habits",
+                "Severe abdominal pain",
+                "Unintentional weight loss",
+                "Heartburn not relieved by antacids"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_digestive_blk_0005",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 126,
+                    "chars_after": 126,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_digestive_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Digestive Diseases"
+            ],
+            "source_location": "html:p[5]",
+            "original_text": "NIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+            "cleaned_text": "NIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_digestive_blk_0006",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 69,
+                    "chars_after": 69,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        }
+    ],
+    "operations": [
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_digestive_blk_0000",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 18,
+            "chars_after": 18,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_digestive_blk_0001",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 38,
+            "chars_after": 38,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_digestive_blk_0002",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 142,
+            "chars_after": 142,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_digestive_blk_0003",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 285,
+            "chars_after": 285,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_digestive_blk_0004",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 147,
+            "chars_after": 147,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_digestive_blk_0005",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 126,
+            "chars_after": 126,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_digestive_blk_0006",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 69,
+            "chars_after": 69,
+            "changed": false
+        }
+    ],
+    "preservation_result": {
+        "source_id": "medlineplus_digestive",
+        "passed": true,
+        "checks": [
+            [
+                "block_alignment",
+                true
+            ],
+            [
+                "numbers_ranges_decimals",
+                true
+            ],
+            [
+                "inequality_symbols",
+                true
+            ],
+            [
+                "measurement_units",
+                true
+            ],
+            [
+                "medical_negations",
+                true
+            ],
+            [
+                "tamil_unicode",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "lists_preserved",
+                true
+            ],
+            [
+                "tables_preserved",
+                true
+            ],
+            [
+                "references_and_footnotes",
+                true
+            ]
+        ],
+        "flags": [],
+        "missing_numbers_or_units": [],
+        "missing_negations": [],
+        "missing_warnings": [],
+        "tamil_script_preserved": true,
+        "block_count_matched": true
+    },
+    "requires_review": false,
+    "cleaning_warnings": [],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

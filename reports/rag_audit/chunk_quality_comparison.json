@@ -1,0 +1,593 @@
+{
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-12-17T02:24:03.155635+00:00",
+    "review_classification": "TECHNICAL_CHUNKING_COMPARISON_ONLY",
+    "clinical_review_performed": false,
+    "processed_documents_compared": 16,
+    "comparisons": [
+        {
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 36,
+            "attribution_retained": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "who_healthy_diet_chk_0000_7ed29663",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Healthy diet"
+                    ],
+                    "original_block_ids": [
+                        "who_healthy_diet_blk_0000",
+                        "who_healthy_diet_blk_0001"
+                    ],
+                    "estimated_token_count": 10,
+                    "has_overlap": false,
+                    "warning_context_count": 1,
+                    "quality_status": "PASS",
+                    "excerpt": "[Healthy diet]\n26 January 2026"
+                }
+            ]
+        },
+        {
+            "source_id": "who_diabetes",
+            "organization_id": "who",
+            "document_title": "Diabetes",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 16,
+            "attribution_retained": "Diabetes. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "who_diabetes_chk_0000_0f820315",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Diabetes"
+                    ],
+                    "original_block_ids": [
+                        "who_diabetes_blk_0000",
+                        "who_diabetes_blk_0001"
+                    ],
+                    "estimated_token_count": 9,
+                    "has_overlap": false,
+                    "warning_context_count": 1,
+                    "quality_status": "PASS",
+                    "excerpt": "[Diabetes]\n11 November 2026"
+                }
+            ]
+        },
+        {
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 16,
+            "attribution_retained": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "who_hypertension_chk_0000_bdee71be",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Hypertension"
+                    ],
+                    "original_block_ids": [
+                        "who_hypertension_blk_0000",
+                        "who_hypertension_blk_0001"
+                    ],
+                    "estimated_token_count": 11,
+                    "has_overlap": false,
+                    "warning_context_count": 1,
+                    "quality_status": "PASS",
+                    "excerpt": "[Hypertension]\n25 September 2025"
+                }
+            ]
+        },
+        {
+            "source_id": "who_obesity_overweight",
+            "organization_id": "who",
+            "document_title": "Obesity and overweight",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 30,
+            "attribution_retained": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "who_obesity_overweight_chk_0000_9c4b8372",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Obesity and overweight"
+                    ],
+                    "original_block_ids": [
+                        "who_obesity_overweight_blk_0000",
+                        "who_obesity_overweight_blk_0001",
+                        "who_obesity_overweight_blk_0002",
+                        "who_obesity_overweight_blk_0003"
+                    ],
+                    "estimated_token_count": 165,
+                    "has_overlap": false,
+                    "warning_context_count": 1,
+                    "quality_status": "PASS",
+                    "excerpt": "[Obesity and overweight]\n7 October 2026\n\nKey facts\n\n- In 2024, 1 in 7 people (1.1 billion) in the world were living with obesity.\n- Worldwide adult obesity has more than doubled since 1990, and adolescent obesity has quadrupled.\n- In 2024, "
+                }
+            ]
+        },
+        {
+            "source_id": "who_physical_activity",
+            "organization_id": "who",
+            "document_title": "Physical activity",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 17,
+            "attribution_retained": "Physical activity. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "who_physical_activity_chk_0000_ee86d6c3",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Physical activity"
+                    ],
+                    "original_block_ids": [
+                        "who_physical_activity_blk_0000",
+                        "who_physical_activity_blk_0001"
+                    ],
+                    "estimated_token_count": 11,
+                    "has_overlap": false,
+                    "warning_context_count": 1,
+                    "quality_status": "PASS",
+                    "excerpt": "[Physical activity]\n4 November 2026"
+                }
+            ]
+        },
+        {
+            "source_id": "cdc_healthy_eating",
+            "organization_id": "cdc",
+            "document_title": "Tips for Healthy Eating for a Healthy Weight",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 9,
+            "attribution_retained": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "cdc_healthy_eating_chk_0000_9f1813b3",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Tips for Healthy Eating for a Healthy Weight",
+                        "Key points"
+                    ],
+                    "original_block_ids": [
+                        "cdc_healthy_eating_blk_0000",
+                        "cdc_healthy_eating_blk_0001",
+                        "cdc_healthy_eating_blk_0002"
+                    ],
+                    "estimated_token_count": 57,
+                    "has_overlap": false,
+                    "warning_context_count": 0,
+                    "quality_status": "PASS",
+                    "excerpt": "[Tips for Healthy Eating for a Healthy Weight > Key points]\n- An eating plan that helps promote health and manage weight includes a variety of nutrient-dense foods.\n- Healthy eating patterns can help lower the risk for serious health proble"
+                },
+                {
+                    "chunk_id": "cdc_healthy_eating_chk_0008_4a1088cb",
+                    "chunk_index": 8,
+                    "heading_path": [
+                        "Tips for Healthy Eating for a Healthy Weight",
+                        "Resources",
+                        "Food Assistance and Food Systems Resources"
+                    ],
+                    "original_block_ids": [
+                        "cdc_healthy_eating_blk_0024",
+                        "cdc_healthy_eating_blk_0025",
+                        "cdc_healthy_eating_blk_0026"
+                    ],
+                    "estimated_token_count": 99,
+                    "has_overlap": false,
+                    "warning_context_count": 2,
+                    "quality_status": "PASS",
+                    "excerpt": "[Tips for Healthy Eating for a Healthy Weight > Resources > Food Assistance and Food Systems Resources]\nResources for food assistance in everyday situations, as well as before, during, and after emergencies and disasters. These resources ar"
+                }
+            ]
+        },
+        {
+            "source_id": "cdc_high_blood_pressure",
+            "organization_id": "cdc",
+            "document_title": "About High Blood Pressure",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 14,
+            "attribution_retained": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "cdc_high_blood_pressure_chk_0000_f2a889cc",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "About High Blood Pressure",
+                        "Key points"
+                    ],
+                    "original_block_ids": [
+                        "cdc_high_blood_pressure_blk_0000",
+                        "cdc_high_blood_pressure_blk_0001",
+                        "cdc_high_blood_pressure_blk_0002"
+                    ],
+                    "estimated_token_count": 121,
+                    "has_overlap": false,
+                    "warning_context_count": 0,
+                    "quality_status": "PASS",
+                    "excerpt": "[About High Blood Pressure > Key points]\n- Blood pressure is the force of your blood pushing against the walls of your arteries as your heart pumps. High blood pressure is when that force is consistently too high.\n- Most people with high bl"
+                },
+                {
+                    "chunk_id": "cdc_high_blood_pressure_chk_0006_14094cf4",
+                    "chunk_index": 6,
+                    "heading_path": [
+                        "About High Blood Pressure",
+                        "Complications",
+                        "Resource"
+                    ],
+                    "original_block_ids": [
+                        "cdc_high_blood_pressure_blk_0013",
+                        "cdc_high_blood_pressure_blk_0014"
+                    ],
+                    "estimated_token_count": 51,
+                    "has_overlap": false,
+                    "warning_context_count": 1,
+                    "quality_status": "PASS",
+                    "excerpt": "[About High Blood Pressure > Complications > Resource]\nThe National Institutes of Health's Mind Your Risks® campaign provides more information about the link between high blood pressure and dementia."
+                },
+                {
+                    "chunk_id": "cdc_high_blood_pressure_chk_0012_08076ed5",
+                    "chunk_index": 12,
+                    "heading_path": [
+                        "About High Blood Pressure",
+                        "Diagnosis",
+                        "Blood pressure categories"
+                    ],
+                    "original_block_ids": [
+                        "cdc_high_blood_pressure_blk_0036",
+                        "cdc_high_blood_pressure_blk_0037",
+                        "cdc_high_blood_pressure_blk_0038"
+                    ],
+                    "estimated_token_count": 218,
+                    "has_overlap": false,
+                    "warning_context_count": 0,
+                    "quality_status": "PASS",
+                    "excerpt": "[About High Blood Pressure > Diagnosis > Blood pressure categories]\nBlood Pressure Category | Systolic mm Hg (top/upper number) | Relationship | Diastolic mm Hg (bottom/lower number)\nNormal | Less than 120 | and | Less than 80\nElevated | 12"
+                }
+            ]
+        },
+        {
+            "source_id": "medlineplus_cholesterol",
+            "organization_id": "medlineplus",
+            "document_title": "Cholesterol",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 10,
+            "attribution_retained": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "medlineplus_cholesterol_chk_0000_f4893cd7",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Cholesterol"
+                    ],
+                    "original_block_ids": [
+                        "medlineplus_cholesterol_blk_0000",
+                        "medlineplus_cholesterol_blk_0001"
+                    ],
+                    "estimated_token_count": 24,
+                    "has_overlap": false,
+                    "warning_context_count": 1,
+                    "quality_status": "PASS",
+                    "excerpt": "[Cholesterol]\nAlso called: Hypercholesterolemia, Hyperlipidemia, Hyperlipoproteinemia"
+                }
+            ]
+        },
+        {
+            "source_id": "medlineplus_thyroid",
+            "organization_id": "medlineplus",
+            "document_title": "Thyroid Diseases",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 2,
+            "attribution_retained": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "medlineplus_thyroid_chk_0000_37d10622",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Thyroid Diseases"
+                    ],
+                    "original_block_ids": [
+                        "medlineplus_thyroid_blk_0000",
+                        "medlineplus_thyroid_blk_0001",
+                        "medlineplus_thyroid_blk_0002",
+                        "medlineplus_thyroid_blk_0003"
+                    ],
+                    "estimated_token_count": 217,
+                    "has_overlap": false,
+                    "warning_context_count": 0,
+                    "quality_status": "PASS",
+                    "excerpt": "[Thyroid Diseases]\nYour thyroid is a small, butterfly-shaped gland in the front of your neck. It makes hormones that control the way the body uses energy. These hormones affect nearly every organ in your body and control many of your body's"
+                }
+            ]
+        },
+        {
+            "source_id": "medlineplus_pcos",
+            "organization_id": "medlineplus",
+            "document_title": "Polycystic Ovary Syndrome (PCOS)",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 12,
+            "attribution_retained": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "medlineplus_pcos_chk_0000_f2405827",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Polycystic Ovary Syndrome"
+                    ],
+                    "original_block_ids": [
+                        "medlineplus_pcos_blk_0000",
+                        "medlineplus_pcos_blk_0001"
+                    ],
+                    "estimated_token_count": 20,
+                    "has_overlap": false,
+                    "warning_context_count": 1,
+                    "quality_status": "PASS",
+                    "excerpt": "[Polycystic Ovary Syndrome]\nAlso called: PCOS, Stein-Leventhal Syndrome"
+                }
+            ]
+        },
+        {
+            "source_id": "medlineplus_anemia",
+            "organization_id": "medlineplus",
+            "document_title": "Anemia",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 2,
+            "attribution_retained": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "medlineplus_anemia_chk_0000_96112a61",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Anemia"
+                    ],
+                    "original_block_ids": [
+                        "medlineplus_anemia_blk_0000",
+                        "medlineplus_anemia_blk_0001",
+                        "medlineplus_anemia_blk_0002",
+                        "medlineplus_anemia_blk_0003",
+                        "medlineplus_anemia_blk_0004",
+                        "medlineplus_anemia_blk_0005",
+                        "medlineplus_anemia_blk_0006"
+                    ],
+                    "estimated_token_count": 239,
+                    "has_overlap": false,
+                    "warning_context_count": 1,
+                    "quality_status": "PASS",
+                    "excerpt": "[Anemia]\nAlso called: Iron poor blood\n\nIf you have anemia, your blood does not carry enough oxygen to the rest of your body. The most common cause of anemia is not having enough iron . Your body needs iron to make hemoglobin. Hemoglobin is "
+                },
+                {
+                    "chunk_id": "medlineplus_anemia_chk_0001_f852f4d5",
+                    "chunk_index": 1,
+                    "heading_path": [
+                        "Anemia"
+                    ],
+                    "original_block_ids": [
+                        "medlineplus_anemia_blk_0007",
+                        "medlineplus_anemia_blk_0008"
+                    ],
+                    "estimated_token_count": 56,
+                    "has_overlap": true,
+                    "warning_context_count": 1,
+                    "quality_status": "PASS",
+                    "excerpt": "[Anemia]\nYou may be short of breath or have a headache.\n\nYour doctor will diagnose anemia with a physical exam and blood tests. Treatment depends on the kind of anemia you have.\n\nNIH: National Heart, Lung, and Blood Institute"
+                }
+            ]
+        },
+        {
+            "source_id": "medlineplus_digestive",
+            "organization_id": "medlineplus",
+            "document_title": "Digestive Disorders",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 1,
+            "attribution_retained": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "medlineplus_digestive_chk_0000_da76e197",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Digestive Diseases"
+                    ],
+                    "original_block_ids": [
+                        "medlineplus_digestive_blk_0000",
+                        "medlineplus_digestive_blk_0001",
+                        "medlineplus_digestive_blk_0002",
+                        "medlineplus_digestive_blk_0003",
+                        "medlineplus_digestive_blk_0004",
+                        "medlineplus_digestive_blk_0005",
+                        "medlineplus_digestive_blk_0006"
+                    ],
+                    "estimated_token_count": 212,
+                    "has_overlap": false,
+                    "warning_context_count": 1,
+                    "quality_status": "PASS",
+                    "excerpt": "[Digestive Diseases]\nAlso called: Gastrointestinal diseases\n\nWhen you eat, your body breaks food down to a form it can use to build and nourish cells and provide energy. This process is called digestion.\n\nYour digestive system is a series o"
+                }
+            ]
+        },
+        {
+            "source_id": "medlineplus_food_allergy",
+            "organization_id": "medlineplus",
+            "document_title": "Food Allergy",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 8,
+            "attribution_retained": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "medlineplus_food_allergy_chk_0000_3d6b76a2",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Food Allergy",
+                        "What is a food allergy?"
+                    ],
+                    "original_block_ids": [
+                        "medlineplus_food_allergy_blk_0000",
+                        "medlineplus_food_allergy_blk_0001",
+                        "medlineplus_food_allergy_blk_0002",
+                        "medlineplus_food_allergy_blk_0003"
+                    ],
+                    "estimated_token_count": 162,
+                    "has_overlap": false,
+                    "warning_context_count": 0,
+                    "quality_status": "PASS",
+                    "excerpt": "[Food Allergy > What is a food allergy?]\nA food allergy is an abnormal immune system reaction to certain foods. Your immune system normally protects you from germs. But if you have a food allergy, your immune system mistakenly reacts to cer"
+                }
+            ]
+        },
+        {
+            "source_id": "medlineplus_lactose_intolerance",
+            "organization_id": "medlineplus",
+            "document_title": "Lactose Intolerance",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 1,
+            "attribution_retained": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "medlineplus_lactose_intolerance_chk_0000_492053d3",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Lactose Intolerance"
+                    ],
+                    "original_block_ids": [
+                        "medlineplus_lactose_intolerance_blk_0000",
+                        "medlineplus_lactose_intolerance_blk_0001",
+                        "medlineplus_lactose_intolerance_blk_0002",
+                        "medlineplus_lactose_intolerance_blk_0003",
+                        "medlineplus_lactose_intolerance_blk_0004",
+                        "medlineplus_lactose_intolerance_blk_0005",
+                        "medlineplus_lactose_intolerance_blk_0006"
+                    ],
+                    "estimated_token_count": 213,
+                    "has_overlap": false,
+                    "warning_context_count": 1,
+                    "quality_status": "PASS",
+                    "excerpt": "[Lactose Intolerance]\nAlso called: Dairy product intolerance, Lactase deficiency, Milk intolerance\n\nLactose intolerance means that you cannot digest foods with lactose in them. Lactose is the sugar found in milk and foods made with milk. Af"
+                }
+            ]
+        },
+        {
+            "source_id": "medlineplus_medicines",
+            "organization_id": "medlineplus",
+            "document_title": "Medicines",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 2,
+            "attribution_retained": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "refresh_requirements": null,
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "medlineplus_medicines_chk_0000_519820b5",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Medicines"
+                    ],
+                    "original_block_ids": [
+                        "medlineplus_medicines_blk_0000",
+                        "medlineplus_medicines_blk_0001",
+                        "medlineplus_medicines_blk_0002"
+                    ],
+                    "estimated_token_count": 136,
+                    "has_overlap": false,
+                    "warning_context_count": 1,
+                    "quality_status": "PASS",
+                    "excerpt": "[Medicines]\nAlso called: Drugs, Medications\n\nMedicines can treat diseases and improve your health. If you are like most people, you need to take medicine at some point in your life. You may need to take medicine every day, or you may only n"
+                },
+                {
+                    "chunk_id": "medlineplus_medicines_chk_0001_5ef96e3a",
+                    "chunk_index": 1,
+                    "heading_path": [
+                        "Medicines"
+                    ],
+                    "original_block_ids": [
+                        "medlineplus_medicines_blk_0003"
+                    ],
+                    "estimated_token_count": 142,
+                    "has_overlap": false,
+                    "warning_context_count": 1,
+                    "quality_status": "PASS",
+                    "excerpt": "[Medicines]\nThere are always risks to taking medicines. It is important to think about these risks before you take a medicine. Even safe medicines can cause unwanted side effects or interactions with food, alcohol, or other medicines you ma"
+                }
+            ]
+        },
+        {
+            "source_id": "nhs_balanced_diet",
+            "organization_id": "nhs",
+            "document_title": "Eating a balanced diet",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "total_chunks": 15,
+            "attribution_retained": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+            "clinical_review_status": "PENDING",
+            "sample_chunks": [
+                {
+                    "chunk_id": "nhs_balanced_diet_chk_0000_adcfcffb",
+                    "chunk_index": 0,
+                    "heading_path": [
+                        "Eating a balanced diet"
+                    ],
+                    "original_block_ids": [
+                        "nhs_balanced_diet_blk_0000",
+                        "nhs_balanced_diet_blk_0001",
+                        "nhs_balanced_diet_blk_0002",
+                        "nhs_balanced_diet_blk_0003",
+                        "nhs_balanced_diet_blk_0004"
+                    ],
+                    "estimated_token_count": 118,
+                    "has_overlap": false,
+                    "warning_context_count": 0,
+                    "quality_status": "PASS",
+                    "excerpt": "[Eating a balanced diet]\nEating a healthy, balanced diet is an important part of maintaining good health and can help you feel your best.\n\nThis means eating a wide variety of foods in the right proportions, and consuming the right amount of"
+                },
+                {
+                    "chunk_id": "nhs_balanced_diet_chk_0014_d0a0dbb8",
+                    "chunk_index": 14,
+                    "heading_path": [
+                        "Eating a balanced diet",
+                        "Video: Eating well on a budget"
+                    ],
+                    "original_block_ids": [
+                        "nhs_balanced_diet_blk_0069",
+                        "nhs_balanced_diet_blk_0070",
+                        "nhs_balanced_diet_blk_0071",
+                        "nhs_balanced_diet_blk_0072"
+                    ],
+                    "estimated_token_count": 52,
+                    "has_overlap": false,
+                    "warning_context_count": 2,
+                    "quality_status": "PASS",
+                    "excerpt": "[Eating a balanced diet > Video: Eating well on a budget]\nIn this video, a dietitian gives advice on how to eat healthily on a budget\n\nPage last reviewed: 30 June 2026\n\nNext review due: 30 June 2029"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,618 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "who_obesity_overweight",
+    "provenance": {
+        "source_id": "who_obesity_overweight",
+        "organization_id": "who",
+        "document_title": "Obesity and overweight",
+        "source_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+        "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+        "document_version": "official-web-edition",
+        "publication_date": "2026-10-07",
+        "last_updated_date": "2026-10-07",
+        "language": "en",
+        "medical_domains": [
+            "obesity",
+            "ncd_prevention"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "Global",
+        "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+        "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c"
+    },
+    "permissions": {
+        "license_status": "CREATIVE_COMMONS_VERIFIED",
+        "license_reference": "CC BY-NC-SA 3.0 IGO",
+        "attribution_requirements": "Obesity and overweight. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+        "usage_restrictions": [
+            "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+        ],
+        "refresh_requirements": null,
+        "freshness_status": "FRESH",
+        "cleaning_permitted": true,
+        "chunking_permitted": true,
+        "candidate_review_storage_permitted": true,
+        "rag_processing_permitted": true,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false,
+        "clinical_use_allowed": false
+    },
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "chunking_version": "nutricare-section-chunker/1.0.0",
+    "token_estimator_version": "nutricare-offline-token-estimator/1.0.0",
+    "exact_embedding_tokenizer_verified": false,
+    "cleaned_candidate_review_path": "processed/cleaned_candidate_review/who_obesity_overweight.json",
+    "chunks_candidate_review_path": "chunks/candidate_review/who_obesity_overweight.json",
+    "section_count": 14,
+    "chunk_count": 30,
+    "quality_result": {
+        "source_id": "who_obesity_overweight",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "nonempty_chunks_generated",
+                true
+            ],
+            [
+                "unique_deterministic_chunk_ids",
+                true
+            ],
+            [
+                "chunk_sha256_integrity",
+                true
+            ],
+            [
+                "source_provenance_consistent",
+                true
+            ],
+            [
+                "original_block_references_valid",
+                true
+            ],
+            [
+                "source_content_coverage_complete",
+                true
+            ],
+            [
+                "numerical_values_preserved",
+                true
+            ],
+            [
+                "medical_negations_preserved",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "tables_and_lists_preserved",
+                true
+            ],
+            [
+                "overlap_constraints_valid",
+                true
+            ],
+            [
+                "license_and_attribution_inherited",
+                true
+            ],
+            [
+                "clinical_and_ingestion_safety",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "total_chunks": 30,
+        "unique_chunks": 30,
+        "duplicate_chunks": 0,
+        "oversized_chunks": 0,
+        "original_block_count": 63,
+        "covered_block_count": 63,
+        "excluded_block_ids": [],
+        "source_coverage_ratio": 1.0,
+        "is_technically_valid": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "chunk_index_map": [
+        {
+            "chunk_id": "who_obesity_overweight_chk_0000_9c4b8372",
+            "chunk_index": 0,
+            "section_id": "who_obesity_overweight_sec_0000_3defea68",
+            "heading_path": [
+                "Obesity and overweight"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0000",
+                "who_obesity_overweight_blk_0001",
+                "who_obesity_overweight_blk_0002",
+                "who_obesity_overweight_blk_0003"
+            ],
+            "estimated_token_count": 165,
+            "chunk_sha256": "ea1eeb5e239a1bcbbff29f08e356b74f501d108e91ddb5eda4dc265c99b445f3",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0001_9c347b91",
+            "chunk_index": 1,
+            "section_id": "who_obesity_overweight_sec_0001_40b39395",
+            "heading_path": [
+                "Obesity and overweight",
+                "Overview"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0004",
+                "who_obesity_overweight_blk_0005",
+                "who_obesity_overweight_blk_0006",
+                "who_obesity_overweight_blk_0007"
+            ],
+            "estimated_token_count": 213,
+            "chunk_sha256": "6d0781a0d89b99cc2fc310e76b24eb3220d8ec5f6562dadfe572b725b7a1b109",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0002_cb477497",
+            "chunk_index": 2,
+            "section_id": "who_obesity_overweight_sec_0001_40b39395",
+            "heading_path": [
+                "Obesity and overweight",
+                "Overview"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0008",
+                "who_obesity_overweight_blk_0009"
+            ],
+            "estimated_token_count": 136,
+            "chunk_sha256": "83501bb511a1d6e8c03cd2ed2e0a0519ae14062b3eb62239ac429226d77c3ceb",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0003_0cea79f7",
+            "chunk_index": 3,
+            "section_id": "who_obesity_overweight_sec_0002_58f7b2bd",
+            "heading_path": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0010",
+                "who_obesity_overweight_blk_0011"
+            ],
+            "estimated_token_count": 33,
+            "chunk_sha256": "6807b6e17fa6d8dadf8b355fa53e7dacab6d4697b2346870ae073aab021bde65",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0004_dff6c872",
+            "chunk_index": 4,
+            "section_id": "who_obesity_overweight_sec_0003_20bd738b",
+            "heading_path": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Adults"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0012",
+                "who_obesity_overweight_blk_0013"
+            ],
+            "estimated_token_count": 51,
+            "chunk_sha256": "9f6d939adb60007faa744f5ae9743f4c0dcc2150cd06844a7942bfdb74abb109",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0005_2f243552",
+            "chunk_index": 5,
+            "section_id": "who_obesity_overweight_sec_0004_d5446c65",
+            "heading_path": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Children"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0014",
+                "who_obesity_overweight_blk_0015"
+            ],
+            "estimated_token_count": 43,
+            "chunk_sha256": "592361dde1db22af52800bbf3570599c7da5191ea5a7b92eb5f75c5bac2d0271",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0006_1aad46ad",
+            "chunk_index": 6,
+            "section_id": "who_obesity_overweight_sec_0005_15fc5577",
+            "heading_path": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Children and adolescents aged 5–19 years"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0016",
+                "who_obesity_overweight_blk_0017",
+                "who_obesity_overweight_blk_0018"
+            ],
+            "estimated_token_count": 103,
+            "chunk_sha256": "04acc227abedc71976bd7b59c4cfcead9693c92ce5d7b4019d38977242b88f76",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0007_d9a9b8d6",
+            "chunk_index": 7,
+            "section_id": "who_obesity_overweight_sec_0006_f6861b7e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Children under 5 years of age"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0019",
+                "who_obesity_overweight_blk_0020",
+                "who_obesity_overweight_blk_0021"
+            ],
+            "estimated_token_count": 101,
+            "chunk_sha256": "be102abe3d5070bb271347886d7b4a66af34f2654b5c3932db829f1395753a0d",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0008_552ae2b3",
+            "chunk_index": 8,
+            "section_id": "who_obesity_overweight_sec_0007_c0f7ae6a",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0022",
+                "who_obesity_overweight_blk_0023",
+                "who_obesity_overweight_blk_0024"
+            ],
+            "estimated_token_count": 191,
+            "chunk_sha256": "e408c236c8080d6cf75d881cb50d3dc73acd9d108bf65a7fa66f3483ec125e03",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0009_127f2b46",
+            "chunk_index": 9,
+            "section_id": "who_obesity_overweight_sec_0007_c0f7ae6a",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0025"
+            ],
+            "estimated_token_count": 146,
+            "chunk_sha256": "313f34c8cdb7b6e1df8a0ae9be9ea214cb19543a625985a55b9792e85b6b69bc",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0010_bbc79685",
+            "chunk_index": 10,
+            "section_id": "who_obesity_overweight_sec_0007_c0f7ae6a",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0026",
+                "who_obesity_overweight_blk_0027"
+            ],
+            "estimated_token_count": 200,
+            "chunk_sha256": "4e4a1e6aac3a6ac006de46529971cfba564bb8347dd71fd688c38dd31ab4394d",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0011_985406e9",
+            "chunk_index": 11,
+            "section_id": "who_obesity_overweight_sec_0007_c0f7ae6a",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0028"
+            ],
+            "estimated_token_count": 74,
+            "chunk_sha256": "d3cc18c0f016bdfc6c57b3d1303bd8d30595a07afdf01135f205a0021caae4b0",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0012_90cfcffe",
+            "chunk_index": 12,
+            "section_id": "who_obesity_overweight_sec_0008_0af4b4aa",
+            "heading_path": [
+                "Obesity and overweight",
+                "Causes of overweight and obesity"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0029",
+                "who_obesity_overweight_blk_0030"
+            ],
+            "estimated_token_count": 56,
+            "chunk_sha256": "81cc315e11eb6d0e5bab111b58b8e8a84255f1427e651b72bbcfc05a439b94b4",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0013_f9814cee",
+            "chunk_index": 13,
+            "section_id": "who_obesity_overweight_sec_0008_0af4b4aa",
+            "heading_path": [
+                "Obesity and overweight",
+                "Causes of overweight and obesity"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0031"
+            ],
+            "estimated_token_count": 185,
+            "chunk_sha256": "b57dc842dda41dd59fa8bd0d714be4acb0adc5063f25dde6a8384cbca0011ecb",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0014_af8f1aa7",
+            "chunk_index": 14,
+            "section_id": "who_obesity_overweight_sec_0008_0af4b4aa",
+            "heading_path": [
+                "Obesity and overweight",
+                "Causes of overweight and obesity"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0032"
+            ],
+            "estimated_token_count": 73,
+            "chunk_sha256": "542fe17822844140f1aa324806282062418f86a0bf7cd1b4d18f23127b9e5616",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0015_ee490ef7",
+            "chunk_index": 15,
+            "section_id": "who_obesity_overweight_sec_0009_7b892f5b",
+            "heading_path": [
+                "Obesity and overweight",
+                "Health and economic consequences"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0033",
+                "who_obesity_overweight_blk_0034",
+                "who_obesity_overweight_blk_0035"
+            ],
+            "estimated_token_count": 89,
+            "chunk_sha256": "853128732c5919e26f7b5eebf8bd9e887377c19348cf7a92d66c73fbaaefc56f",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0016_e13a05b2",
+            "chunk_index": 16,
+            "section_id": "who_obesity_overweight_sec_0009_7b892f5b",
+            "heading_path": [
+                "Obesity and overweight",
+                "Health and economic consequences"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0036"
+            ],
+            "estimated_token_count": 171,
+            "chunk_sha256": "0aeda63370f3faaefbaddea3e678a79490aeabfdd018acfa0312ee8779d69495",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0017_481196f1",
+            "chunk_index": 17,
+            "section_id": "who_obesity_overweight_sec_0010_bb3fb075",
+            "heading_path": [
+                "Obesity and overweight",
+                "Facing a double burden of malnutrition"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0037",
+                "who_obesity_overweight_blk_0038",
+                "who_obesity_overweight_blk_0039",
+                "who_obesity_overweight_blk_0040"
+            ],
+            "estimated_token_count": 219,
+            "chunk_sha256": "ccaa813115a3fdf533f5a01c439dec41b9096a7915d4b0a7ec56dc0d27d4a058",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0018_da15946b",
+            "chunk_index": 18,
+            "section_id": "who_obesity_overweight_sec_0011_321a4f2e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0041",
+                "who_obesity_overweight_blk_0042"
+            ],
+            "estimated_token_count": 47,
+            "chunk_sha256": "96f4993f5699869282ffcbc6e91009415c5bce8436c9d1f942bf7fcef910b039",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0019_360c15fb",
+            "chunk_index": 19,
+            "section_id": "who_obesity_overweight_sec_0011_321a4f2e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0043",
+                "who_obesity_overweight_blk_0044"
+            ],
+            "estimated_token_count": 242,
+            "chunk_sha256": "47fccace3fbe8945c96f133e2de48e7c497eb190a7acdee8a98aa281e6074946",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0020_44b3af2a",
+            "chunk_index": 20,
+            "section_id": "who_obesity_overweight_sec_0011_321a4f2e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0043",
+                "who_obesity_overweight_blk_0044"
+            ],
+            "estimated_token_count": 98,
+            "chunk_sha256": "45409c124fec13addf1d7fc8d66711ce6b29e6bacec32f541557b68f2d37c7ec",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0021_8724e0f4",
+            "chunk_index": 21,
+            "section_id": "who_obesity_overweight_sec_0011_321a4f2e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0045",
+                "who_obesity_overweight_blk_0046"
+            ],
+            "estimated_token_count": 243,
+            "chunk_sha256": "9d09644332b8b42df90285967a6158b6d23820e98aa148ea6e7fa12287724261",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0022_d26e26a6",
+            "chunk_index": 22,
+            "section_id": "who_obesity_overweight_sec_0011_321a4f2e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0045",
+                "who_obesity_overweight_blk_0046"
+            ],
+            "estimated_token_count": 54,
+            "chunk_sha256": "c9f6a87880b2e3733ce4b1854440a76b902a5afc0ba30ea7703a0b1ea50c68a9",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0023_710c7acb",
+            "chunk_index": 23,
+            "section_id": "who_obesity_overweight_sec_0011_321a4f2e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0047",
+                "who_obesity_overweight_blk_0048"
+            ],
+            "estimated_token_count": 168,
+            "chunk_sha256": "107aec90ff84689af0b0642ade865e73391b96664ca748c3b4cb4ce9c8da54d5",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0024_75d53f59",
+            "chunk_index": 24,
+            "section_id": "who_obesity_overweight_sec_0011_321a4f2e",
+            "heading_path": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0049",
+                "who_obesity_overweight_blk_0050"
+            ],
+            "estimated_token_count": 142,
+            "chunk_sha256": "de14cf9cd06577307342e5842d61176ea1fa703d7866c3109edb553c9e282831",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0025_ec86c412",
+            "chunk_index": 25,
+            "section_id": "who_obesity_overweight_sec_0012_c4f9a5ce",
+            "heading_path": [
+                "Obesity and overweight",
+                "WHO response"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0051",
+                "who_obesity_overweight_blk_0052",
+                "who_obesity_overweight_blk_0053",
+                "who_obesity_overweight_blk_0054"
+            ],
+            "estimated_token_count": 200,
+            "chunk_sha256": "79a16426a86021431c2bcbfa8c39e791351a3e5760202365800fd9a589e5fd58",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0026_2eb06ec8",
+            "chunk_index": 26,
+            "section_id": "who_obesity_overweight_sec_0012_c4f9a5ce",
+            "heading_path": [
+                "Obesity and overweight",
+                "WHO response"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0055"
+            ],
+            "estimated_token_count": 134,
+            "chunk_sha256": "8e29fa7ef78dada8b99f5be96dbb046e9bece8af51fddf9f0ff8add4425cdb12",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0027_730aa008",
+            "chunk_index": 27,
+            "section_id": "who_obesity_overweight_sec_0012_c4f9a5ce",
+            "heading_path": [
+                "Obesity and overweight",
+                "WHO response"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0056",
+                "who_obesity_overweight_blk_0057"
+            ],
+            "estimated_token_count": 166,
+            "chunk_sha256": "ee4745af8cb7daf8e61292f22a55f3d28c71b7f37eb4cb61b6073a65c8b8572e",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0028_7482b09c",
+            "chunk_index": 28,
+            "section_id": "who_obesity_overweight_sec_0013_7675515e",
+            "heading_path": [
+                "Obesity and overweight",
+                "WHO response",
+                "References"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0058",
+                "who_obesity_overweight_blk_0059",
+                "who_obesity_overweight_blk_0060"
+            ],
+            "estimated_token_count": 166,
+            "chunk_sha256": "1dfd936f465db70721fc3681a38b57ad55e93c4f95e2c71a3c74d816711aabfd",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_obesity_overweight_chk_0029_8810a9c7",
+            "chunk_index": 29,
+            "section_id": "who_obesity_overweight_sec_0013_7675515e",
+            "heading_path": [
+                "Obesity and overweight",
+                "WHO response",
+                "References"
+            ],
+            "original_block_ids": [
+                "who_obesity_overweight_blk_0061",
+                "who_obesity_overweight_blk_0062"
+            ],
+            "estimated_token_count": 180,
+            "chunk_sha256": "30be9d35ce8f746de93e345aeba43f8bcada1b00cbcec094993b92b8be1f83a0",
+            "quality_status": "PASS"
+        }
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

@@ -1,0 +1,167 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_thyroid",
+    "organization_id": "medlineplus",
+    "document_title": "Thyroid Diseases",
+    "source_url": "https://medlineplus.gov/thyroiddiseases.html",
+    "official_document_url": "https://medlineplus.gov/thyroiddiseases.html",
+    "publication_date": "1999-04-02",
+    "last_updated_date": "2024-04-22",
+    "document_version": "official-web-edition",
+    "language": "en",
+    "medical_domains": [
+        "thyroid_disorders"
+    ],
+    "target_audience": "general_public_education",
+    "geographic_scope": "United States",
+    "license_status": "PUBLIC_DOMAIN_VERIFIED",
+    "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+    "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+    "usage_restrictions": [
+        "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+    ],
+    "refresh_requirements": null,
+    "raw_file_path": "raw/medlineplus_thyroid.html",
+    "raw_file_sha256": "de1e5fc3f066f366ac5661a43257e84297a67a83165d8a7f7a9363c9855d20fd",
+    "extraction_timestamp": "2026-12-17T02:00:42.943946+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "document_format": "html",
+    "content_blocks": [
+        {
+            "block_id": "medlineplus_thyroid_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Thyroid Diseases"
+            ],
+            "source_location": "html:#mplus-content article .page-info h1",
+            "original_text": "Thyroid Diseases",
+            "structural_metadata": {
+                "tag": "h1"
+            },
+            "heading_level": 1
+        },
+        {
+            "block_id": "medlineplus_thyroid_blk_0001",
+            "block_type": "paragraph",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Thyroid Diseases"
+            ],
+            "source_location": "html:p[0]",
+            "original_text": "Your thyroid is a small, butterfly-shaped gland in the front of your neck. It makes hormones that control the way the body uses energy. These hormones affect nearly every organ in your body and control many of your body's most important functions. For example, they affect your breathing, heart rate, weight, digestion, and moods.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_thyroid_blk_0002",
+            "block_type": "paragraph",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Thyroid Diseases"
+            ],
+            "source_location": "html:p[1]",
+            "original_text": "Thyroid diseases cause your thyroid to make either too much or too little of the hormones. Some of the different thyroid diseases include:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_thyroid_blk_0003",
+            "block_type": "unordered_list",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Thyroid Diseases"
+            ],
+            "source_location": "html:ul[2]",
+            "original_text": "Goiter, an enlargement of the thyroid gland\nHyperthyroidism , which happens when your thyroid gland makes more thyroid hormones than your body needs\nHypothyroidism , which happens when your thyroid gland does not make enough thyroid hormones\nThyroid cancer\nThyroid nodules, which are solid or fluid-filled growths within the thyroid gland\nThyroiditis, swelling of the thyroid",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 6
+            },
+            "items": [
+                "Goiter, an enlargement of the thyroid gland",
+                "Hyperthyroidism , which happens when your thyroid gland makes more thyroid hormones than your body needs",
+                "Hypothyroidism , which happens when your thyroid gland does not make enough thyroid hormones",
+                "Thyroid cancer",
+                "Thyroid nodules, which are solid or fluid-filled growths within the thyroid gland",
+                "Thyroiditis, swelling of the thyroid"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_thyroid_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Thyroid Diseases"
+            ],
+            "source_location": "html:p[3]",
+            "original_text": "To diagnose thyroid diseases, your health care provider may use a medical history, physical exam, and thyroid tests . In some cases, your provider may also do a biopsy .",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_thyroid_blk_0005",
+            "block_type": "paragraph",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Thyroid Diseases"
+            ],
+            "source_location": "html:p[4]",
+            "original_text": "Treatment depends on the problem, how severe it is, and what your symptoms are. Possible treatments may include medicines, radioiodine therapy, or thyroid surgery.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_thyroid_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Thyroid Diseases"
+            ],
+            "source_location": "html:p[5]",
+            "original_text": "Dept. of Health and Human Services Office on Women's Health",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        }
+    ],
+    "statistics": {
+        "raw_file_size_bytes": 134574,
+        "extracted_char_count": 1250,
+        "extracted_word_count": 199,
+        "heading_count": 1,
+        "paragraph_count": 5,
+        "list_count": 1,
+        "table_count": 0,
+        "warning_count": 0,
+        "reference_count": 0,
+        "footnote_count": 0,
+        "content_block_count": 7,
+        "page_count": null,
+        "extraction_duration_seconds": 0.39,
+        "extraction_warning_count": 0
+    },
+    "extraction_quality_status": "PASS",
+    "extraction_warnings": [],
+    "limitations": [
+        "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded.",
+        "Pending qualified human clinical review; not approved for RAG ingestion or patient use."
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

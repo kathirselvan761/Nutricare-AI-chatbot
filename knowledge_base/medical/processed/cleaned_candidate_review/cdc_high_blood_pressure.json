@@ -1,0 +1,1903 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "cdc_high_blood_pressure",
+    "organization_id": "cdc",
+    "document_title": "About High Blood Pressure",
+    "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+    "extracted_document_sha256": "f77a13675d6aab6abdbcfb2903658960c7e3dbd1b9ea12a98d68ce82093c5698",
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "cleaned_timestamp": "2026-12-17T02:24:03.901328+00:00",
+    "cleaned_blocks": [
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "About High Blood Pressure"
+            ],
+            "source_location": "html:main h1",
+            "original_text": "About High Blood Pressure",
+            "cleaned_text": "About High Blood Pressure",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 1,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0000",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 25,
+                    "chars_after": 25,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0001",
+            "block_type": "heading",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Key points"
+            ],
+            "source_location": "html:#heading-a5bipdqdow[2]",
+            "original_text": "Key points",
+            "cleaned_text": "Key points",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0001",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 10,
+                    "chars_after": 10,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0002",
+            "block_type": "unordered_list",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Key points"
+            ],
+            "source_location": "html:ul[4]",
+            "original_text": "Blood pressure is the force of your blood pushing against the walls of your arteries as your heart pumps. High blood pressure is when that force is consistently too high.\nMost people with high blood pressure, also called hypertension, have no signs or symptoms.\nMeasuring your blood pressure is the only way to know if you have high blood pressure.\nHigh blood pressure can be managed through healthy lifestyle habits and taking medication as prescribed.",
+            "cleaned_text": "Blood pressure is the force of your blood pushing against the walls of your arteries as your heart pumps. High blood pressure is when that force is consistently too high.\nMost people with high blood pressure, also called hypertension, have no signs or symptoms.\nMeasuring your blood pressure is the only way to know if you have high blood pressure.\nHigh blood pressure can be managed through healthy lifestyle habits and taking medication as prescribed.",
+            "cleaned_items": [
+                "Blood pressure is the force of your blood pushing against the walls of your arteries as your heart pumps. High blood pressure is when that force is consistently too high.",
+                "Most people with high blood pressure, also called hypertension, have no signs or symptoms.",
+                "Measuring your blood pressure is the only way to know if you have high blood pressure.",
+                "High blood pressure can be managed through healthy lifestyle habits and taking medication as prescribed."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0002",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 453,
+                    "chars_after": 453,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0003",
+            "block_type": "heading",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Overview"
+            ],
+            "source_location": "html:#heading-hrkuy6jtks[10]",
+            "original_text": "Overview",
+            "cleaned_text": "Overview",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0003",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 8,
+                    "chars_after": 8,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Overview"
+            ],
+            "source_location": "html:p[11]",
+            "original_text": "Your blood pressure changes throughout the day based on your activities. Normal blood pressure is less than 120/80 mm Hg. High blood pressure is consistently at or above 130/80 mm Hg. Having blood pressure consistently above normal may result in a diagnosis of high blood pressure.",
+            "cleaned_text": "Your blood pressure changes throughout the day based on your activities. Normal blood pressure is less than 120/80 mm Hg. High blood pressure is consistently at or above 130/80 mm Hg. Having blood pressure consistently above normal may result in a diagnosis of high blood pressure.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0004",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 281,
+                    "chars_after": 281,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0005",
+            "block_type": "heading",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Signs and symptoms"
+            ],
+            "source_location": "html:#heading-ryvhiiq-pj[19]",
+            "original_text": "Signs and symptoms",
+            "cleaned_text": "Signs and symptoms",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0005",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 18,
+                    "chars_after": 18,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Signs and symptoms"
+            ],
+            "source_location": "html:p[20]",
+            "original_text": "High blood pressure usually has no signs or symptoms, so many people do not know they have it. The only way to know if you have high blood pressure is to measure your blood pressure regularly.",
+            "cleaned_text": "High blood pressure usually has no signs or symptoms, so many people do not know they have it. The only way to know if you have high blood pressure is to measure your blood pressure regularly.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0006",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 192,
+                    "chars_after": 192,
+                    "changed": true
+                }
+            ],
+            "changed": true
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0007",
+            "block_type": "heading",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Complications"
+            ],
+            "source_location": "html:#heading-_pxx5elqbu[23]",
+            "original_text": "Complications",
+            "cleaned_text": "Complications",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0007",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 13,
+                    "chars_after": 13,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0008",
+            "block_type": "paragraph",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Complications"
+            ],
+            "source_location": "html:p[24]",
+            "original_text": "High blood pressure can damage your health over time, especially if it is not treated. It can harm your heart, brain, and kidneys. Managing your blood pressure can help lower your risk for these serious health conditions:",
+            "cleaned_text": "High blood pressure can damage your health over time, especially if it is not treated. It can harm your heart, brain, and kidneys. Managing your blood pressure can help lower your risk for these serious health conditions:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0008",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 221,
+                    "chars_after": 221,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0009",
+            "block_type": "heading",
+            "block_order": 9,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Complications",
+                "Heart and blood vessel disease"
+            ],
+            "source_location": "html:#heading-tkp-zmypaw[25]",
+            "original_text": "Heart and blood vessel disease",
+            "cleaned_text": "Heart and blood vessel disease",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0009",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 30,
+                    "chars_after": 30,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0010",
+            "block_type": "paragraph",
+            "block_order": 10,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Complications",
+                "Heart and blood vessel disease"
+            ],
+            "source_location": "html:p[26]",
+            "original_text": "High blood pressure can damage your heart and blood vessels, which increases your risk for heart disease , including heart attack , heart failure , and chest pain (angina). It can also increase your risk for heart valve disease .",
+            "cleaned_text": "High blood pressure can damage your heart and blood vessels, which increases your risk for heart disease , including heart attack , heart failure , and chest pain (angina). It can also increase your risk for heart valve disease .",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0010",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 229,
+                    "chars_after": 229,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0011",
+            "block_type": "heading",
+            "block_order": 11,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Complications",
+                "Stroke and brain health"
+            ],
+            "source_location": "html:#heading-b25tyhyvjr[27]",
+            "original_text": "Stroke and brain health",
+            "cleaned_text": "Stroke and brain health",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0011",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 23,
+                    "chars_after": 23,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0012",
+            "block_type": "paragraph",
+            "block_order": 12,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Complications",
+                "Stroke and brain health"
+            ],
+            "source_location": "html:p[28]",
+            "original_text": "High blood pressure increases your risk for stroke . It is also linked to poorer cognitive function and a higher risk of dementia later in life, especially when high blood pressure develops during midlife.",
+            "cleaned_text": "High blood pressure increases your risk for stroke . It is also linked to poorer cognitive function and a higher risk of dementia later in life, especially when high blood pressure develops during midlife.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0012",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 205,
+                    "chars_after": 205,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0013",
+            "block_type": "heading",
+            "block_order": 13,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Complications",
+                "Resource"
+            ],
+            "source_location": "html:h3[30]",
+            "original_text": "Resource",
+            "cleaned_text": "Resource",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0013",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 8,
+                    "chars_after": 8,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0014",
+            "block_type": "note",
+            "block_order": 14,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Complications",
+                "Resource"
+            ],
+            "source_location": "html:div[31]",
+            "original_text": "The National Institutes of Health's Mind Your Risks® campaign provides more information about the link between high blood pressure and dementia.",
+            "cleaned_text": "The National Institutes of Health's Mind Your Risks® campaign provides more information about the link between high blood pressure and dementia.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": "note",
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0014",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 144,
+                    "chars_after": 144,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0015",
+            "block_type": "heading",
+            "block_order": 15,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Complications",
+                "Kidney disease"
+            ],
+            "source_location": "html:#heading-u7gqz3lggi[32]",
+            "original_text": "Kidney disease",
+            "cleaned_text": "Kidney disease",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0015",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 14,
+                    "chars_after": 14,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0016",
+            "block_type": "paragraph",
+            "block_order": 16,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Complications",
+                "Kidney disease"
+            ],
+            "source_location": "html:p[33]",
+            "original_text": "High blood pressure can damage your kidneys and is a leading cause of chronic kidney disease.",
+            "cleaned_text": "High blood pressure can damage your kidneys and is a leading cause of chronic kidney disease.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0016",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 93,
+                    "chars_after": 93,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0017",
+            "block_type": "heading",
+            "block_order": 17,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Risk factors"
+            ],
+            "source_location": "html:#heading-si4mzyox0q[36]",
+            "original_text": "Risk factors",
+            "cleaned_text": "Risk factors",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0017",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 12,
+                    "chars_after": 12,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0018",
+            "block_type": "paragraph",
+            "block_order": 18,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Risk factors"
+            ],
+            "source_location": "html:p[37]",
+            "original_text": "Many factors can increase your risk for developing high blood pressure, including lifestyle behaviors, health conditions, and family history.",
+            "cleaned_text": "Many factors can increase your risk for developing high blood pressure, including lifestyle behaviors, health conditions, and family history.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0018",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 141,
+                    "chars_after": 141,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0019",
+            "block_type": "paragraph",
+            "block_order": 19,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Risk factors"
+            ],
+            "source_location": "html:p[38]",
+            "original_text": "Behaviors that can increase risk",
+            "cleaned_text": "Behaviors that can increase risk",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0019",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 32,
+                    "chars_after": 32,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0020",
+            "block_type": "unordered_list",
+            "block_order": 20,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Risk factors"
+            ],
+            "source_location": "html:ul[39]",
+            "original_text": "Eating a diet high in sodium and low in potassium.\nNot getting enough physical activity.\nDrinking too much alcohol.\nUsing tobacco products, including smoking, vaping, and nicotine pouches.",
+            "cleaned_text": "Eating a diet high in sodium and low in potassium.\nNot getting enough physical activity.\nDrinking too much alcohol.\nUsing tobacco products, including smoking, vaping, and nicotine pouches.",
+            "cleaned_items": [
+                "Eating a diet high in sodium and low in potassium.",
+                "Not getting enough physical activity.",
+                "Drinking too much alcohol.",
+                "Using tobacco products, including smoking, vaping, and nicotine pouches."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0020",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 188,
+                    "chars_after": 188,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0021",
+            "block_type": "paragraph",
+            "block_order": 21,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Risk factors"
+            ],
+            "source_location": "html:p[40]",
+            "original_text": "Conditions that can increase risk",
+            "cleaned_text": "Conditions that can increase risk",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0021",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 33,
+                    "chars_after": 33,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0022",
+            "block_type": "unordered_list",
+            "block_order": 22,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Risk factors"
+            ],
+            "source_location": "html:ul[41]",
+            "original_text": "Elevated blood pressure (120–129/<80 mm Hg)\nDiabetes\nOverweight and obesity\nPregnancy",
+            "cleaned_text": "Elevated blood pressure (120–129/<80 mm Hg)\nDiabetes\nOverweight and obesity\nPregnancy",
+            "cleaned_items": [
+                "Elevated blood pressure (120–129/<80 mm Hg)",
+                "Diabetes",
+                "Overweight and obesity",
+                "Pregnancy"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0022",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 85,
+                    "chars_after": 85,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0023",
+            "block_type": "paragraph",
+            "block_order": 23,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Risk factors"
+            ],
+            "source_location": "html:p[42]",
+            "original_text": "Other factors that can increase risk",
+            "cleaned_text": "Other factors that can increase risk",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0023",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 36,
+                    "chars_after": 36,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0024",
+            "block_type": "unordered_list",
+            "block_order": 24,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Risk factors"
+            ],
+            "source_location": "html:ul[43]",
+            "original_text": "Age\nFamily history and genetics\nRace and ethnicity\nLong-term stress and certain mental health conditions\nCertain medications",
+            "cleaned_text": "Age\nFamily history and genetics\nRace and ethnicity\nLong-term stress and certain mental health conditions\nCertain medications",
+            "cleaned_items": [
+                "Age",
+                "Family history and genetics",
+                "Race and ethnicity",
+                "Long-term stress and certain mental health conditions",
+                "Certain medications"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0024",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 124,
+                    "chars_after": 124,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0025",
+            "block_type": "heading",
+            "block_order": 25,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Prevention"
+            ],
+            "source_location": "html:#heading-wmafmzmqn1[46]",
+            "original_text": "Prevention",
+            "cleaned_text": "Prevention",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0025",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 10,
+                    "chars_after": 10,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0026",
+            "block_type": "paragraph",
+            "block_order": 26,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Prevention"
+            ],
+            "source_location": "html:p[47]",
+            "original_text": "No matter your age, you can take steps each day to keep your blood pressure in a healthy range .",
+            "cleaned_text": "No matter your age, you can take steps each day to keep your blood pressure in a healthy range .",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0026",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 96,
+                    "chars_after": 96,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0027",
+            "block_type": "paragraph",
+            "block_order": 27,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Prevention"
+            ],
+            "source_location": "html:p[48]",
+            "original_text": "Many people with high blood pressure can lower their blood pressure into a healthy range or keep their numbers in a healthy range by making lifestyle changes . Talk with your health care team about:",
+            "cleaned_text": "Many people with high blood pressure can lower their blood pressure into a healthy range or keep their numbers in a healthy range by making lifestyle changes . Talk with your health care team about:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0027",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 198,
+                    "chars_after": 198,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0028",
+            "block_type": "unordered_list",
+            "block_order": 28,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Prevention"
+            ],
+            "source_location": "html:ul[49]",
+            "original_text": "Physical activity each week (about 30 minutes a day, 5 days a week)\nNot smoking\nEating a healthy diet, including limiting sodium (salt) and alcohol\nKeeping a healthy weight\nManaging stress",
+            "cleaned_text": "Physical activity each week (about 30 minutes a day, 5 days a week)\nNot smoking\nEating a healthy diet, including limiting sodium (salt) and alcohol\nKeeping a healthy weight\nManaging stress",
+            "cleaned_items": [
+                "Physical activity each week (about 30 minutes a day, 5 days a week)",
+                "Not smoking",
+                "Eating a healthy diet, including limiting sodium (salt) and alcohol",
+                "Keeping a healthy weight",
+                "Managing stress"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0028",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 188,
+                    "chars_after": 188,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0029",
+            "block_type": "paragraph",
+            "block_order": 29,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Prevention"
+            ],
+            "source_location": "html:p[53]",
+            "original_text": "In addition to making positive lifestyle changes, some people with high blood pressure need to take medicine to manage their blood pressure.",
+            "cleaned_text": "In addition to making positive lifestyle changes, some people with high blood pressure need to take medicine to manage their blood pressure.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0029",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 140,
+                    "chars_after": 140,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0030",
+            "block_type": "paragraph",
+            "block_order": 30,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Prevention"
+            ],
+            "source_location": "html:p[54]",
+            "original_text": "Talk with your health care team right away if:",
+            "cleaned_text": "Talk with your health care team right away if:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0030",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 46,
+                    "chars_after": 46,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0031",
+            "block_type": "unordered_list",
+            "block_order": 31,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Prevention"
+            ],
+            "source_location": "html:ul[55]",
+            "original_text": "You think you have high blood pressure.\nIf you've been told you have high blood pressure but do not have it under control.",
+            "cleaned_text": "You think you have high blood pressure.\nIf you've been told you have high blood pressure but do not have it under control.",
+            "cleaned_items": [
+                "You think you have high blood pressure.",
+                "If you've been told you have high blood pressure but do not have it under control."
+            ],
+            "nesting_depths": [
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0031",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 122,
+                    "chars_after": 122,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0032",
+            "block_type": "paragraph",
+            "block_order": 32,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Prevention"
+            ],
+            "source_location": "html:p[56]",
+            "original_text": "By taking action to lower your blood pressure, you can help protect yourself against heart disease and stroke, also called cardiovascular disease (CVD).",
+            "cleaned_text": "By taking action to lower your blood pressure, you can help protect yourself against heart disease and stroke, also called cardiovascular disease (CVD).",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0032",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 152,
+                    "chars_after": 152,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0033",
+            "block_type": "heading",
+            "block_order": 33,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Diagnosis"
+            ],
+            "source_location": "html:#heading-l7kcsqbfy5[62]",
+            "original_text": "Diagnosis",
+            "cleaned_text": "Diagnosis",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0033",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 9,
+                    "chars_after": 9,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0034",
+            "block_type": "paragraph",
+            "block_order": 34,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Diagnosis"
+            ],
+            "source_location": "html:p[63]",
+            "original_text": "Your health care team can diagnose high blood pressure by measuring your blood pressure. Because blood pressure naturally changes throughout the day, your health care provider may take multiple readings over more than one visit. They may also recommend you monitor your blood pressure with a validated monitor at home to help confirm the diagnosis.",
+            "cleaned_text": "Your health care team can diagnose high blood pressure by measuring your blood pressure. Because blood pressure naturally changes throughout the day, your health care provider may take multiple readings over more than one visit. They may also recommend you monitor your blood pressure with a validated monitor at home to help confirm the diagnosis.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0034",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 348,
+                    "chars_after": 348,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0035",
+            "block_type": "paragraph",
+            "block_order": 35,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Diagnosis"
+            ],
+            "source_location": "html:p[64]",
+            "original_text": "Health care professionals may use these guidelines from the American College of Cardiology (ACC) and the American Heart Association (AHA) to diagnose high blood pressure:",
+            "cleaned_text": "Health care professionals may use these guidelines from the American College of Cardiology (ACC) and the American Heart Association (AHA) to diagnose high blood pressure:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0035",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 170,
+                    "chars_after": 170,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0036",
+            "block_type": "heading",
+            "block_order": 36,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Diagnosis",
+                "Blood pressure categories"
+            ],
+            "source_location": "html:#heading-hjy5gheksc[65]",
+            "original_text": "Blood pressure categories",
+            "cleaned_text": "Blood pressure categories",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0036",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 25,
+                    "chars_after": 25,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0037",
+            "block_type": "table",
+            "block_order": 37,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Diagnosis",
+                "Blood pressure categories"
+            ],
+            "source_location": "html:table[70]",
+            "original_text": "Blood Pressure Category | Systolic mm Hg (top/upper number) | Relationship | Diastolic mm Hg (bottom/lower number)\nNormal | Less than 120 | and | Less than 80\nElevated | 120–129 | and | Less than 80\nStage 1 Hypertension (High Blood Pressure) | 130–139 | or | 80–89\nStage 2 Hypertension (High Blood Pressure) | 140 or higher | or | 90 or higher\nSevere Hypertension (If you don't have symptoms*, call your healthcare professional) | Higher than 180 | and/or | Higher than 120\nHypertensive Emergency (If you have any of these symptoms*, call 911) | Higher than 180 | and/or | Higher than 120",
+            "cleaned_text": "Blood Pressure Category | Systolic mm Hg (top/upper number) | Relationship | Diastolic mm Hg (bottom/lower number)\nNormal | Less than 120 | and | Less than 80\nElevated | 120–129 | and | Less than 80\nStage 1 Hypertension (High Blood Pressure) | 130–139 | or | 80–89\nStage 2 Hypertension (High Blood Pressure) | 140 or higher | or | 90 or higher\nSevere Hypertension (If you don't have symptoms*, call your healthcare professional) | Higher than 180 | and/or | Higher than 120\nHypertensive Emergency (If you have any of these symptoms*, call 911) | Higher than 180 | and/or | Higher than 120",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [
+                "Blood Pressure Category",
+                "Systolic mm Hg (top/upper number)",
+                "Relationship",
+                "Diastolic mm Hg (bottom/lower number)"
+            ],
+            "cleaned_rows": [
+                [
+                    "Normal",
+                    "Less than 120",
+                    "and",
+                    "Less than 80"
+                ],
+                [
+                    "Elevated",
+                    "120–129",
+                    "and",
+                    "Less than 80"
+                ],
+                [
+                    "Stage 1 Hypertension (High Blood Pressure)",
+                    "130–139",
+                    "or",
+                    "80–89"
+                ],
+                [
+                    "Stage 2 Hypertension (High Blood Pressure)",
+                    "140 or higher",
+                    "or",
+                    "90 or higher"
+                ],
+                [
+                    "Severe Hypertension (If you don't have symptoms*, call your healthcare professional)",
+                    "Higher than 180",
+                    "and/or",
+                    "Higher than 120"
+                ],
+                [
+                    "Hypertensive Emergency (If you have any of these symptoms*, call 911)",
+                    "Higher than 180",
+                    "and/or",
+                    "Higher than 120"
+                ]
+            ],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0037",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 588,
+                    "chars_after": 588,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0038",
+            "block_type": "paragraph",
+            "block_order": 38,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Diagnosis",
+                "Blood pressure categories"
+            ],
+            "source_location": "html:p[72]",
+            "original_text": "* Symptoms: chest pain, shortness of breath, back pain, numbness, weakness,\nchange in vision or difficulty speaking.",
+            "cleaned_text": "* Symptoms: chest pain, shortness of breath, back pain, numbness, weakness,\nchange in vision or difficulty speaking.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0038",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 116,
+                    "chars_after": 116,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0039",
+            "block_type": "heading",
+            "block_order": 39,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Treatment"
+            ],
+            "source_location": "html:#heading-3hbr2hes7m[75]",
+            "original_text": "Treatment",
+            "cleaned_text": "Treatment",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0039",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 9,
+                    "chars_after": 9,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0040",
+            "block_type": "paragraph",
+            "block_order": 40,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Treatment"
+            ],
+            "source_location": "html:p[76]",
+            "original_text": "In addition to practicing healthy lifestyle habits, many people may also need medicine to help control their blood pressure.",
+            "cleaned_text": "In addition to practicing healthy lifestyle habits, many people may also need medicine to help control their blood pressure.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0040",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 124,
+                    "chars_after": 124,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0041",
+            "block_type": "paragraph",
+            "block_order": 41,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Treatment"
+            ],
+            "source_location": "html:p[77]",
+            "original_text": "If you have high blood pressure, talk with your health care team about a treatment plan that's right for you",
+            "cleaned_text": "If you have high blood pressure, talk with your health care team about a treatment plan that's right for you",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0041",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 108,
+                    "chars_after": 108,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "cdc_high_blood_pressure_blk_0042",
+            "block_type": "note",
+            "block_order": 42,
+            "heading_hierarchy": [
+                "About High Blood Pressure",
+                "Treatment"
+            ],
+            "source_location": "html:#content .callout-content-source",
+            "original_text": "Content Source National Center for Chronic Disease Prevention and Health Promotion ; About the Division for Heart Disease and Stroke Prevention About This Page Published: May 15, 2024 Updated: October 13, 2026 This page was last updated on this date. Updates may include minor edits, image changes, or other modifications to page content. Reviewed: October 13, 2026 The information on this page was last reviewed by subject matter experts to ensure accuracy.",
+            "cleaned_text": "Content Source National Center for Chronic Disease Prevention and Health Promotion ; About the Division for Heart Disease and Stroke Prevention About This Page Published: May 15, 2024 Updated: October 13, 2026 This page was last updated on this date. Updates may include minor edits, image changes, or other modifications to page content. Reviewed: October 13, 2026 The information on this page was last reviewed by subject matter experts to ensure accuracy.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": "provenance_note",
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "cdc_high_blood_pressure_blk_0042",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 458,
+                    "chars_after": 458,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        }
+    ],
+    "operations": [
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0000",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 25,
+            "chars_after": 25,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0001",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 10,
+            "chars_after": 10,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0002",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 453,
+            "chars_after": 453,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0003",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 8,
+            "chars_after": 8,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0004",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 281,
+            "chars_after": 281,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0005",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 18,
+            "chars_after": 18,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0006",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 192,
+            "chars_after": 192,
+            "changed": true
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0007",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 13,
+            "chars_after": 13,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0008",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 221,
+            "chars_after": 221,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0009",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 30,
+            "chars_after": 30,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0010",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 229,
+            "chars_after": 229,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0011",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 23,
+            "chars_after": 23,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0012",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 205,
+            "chars_after": 205,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0013",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 8,
+            "chars_after": 8,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0014",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 144,
+            "chars_after": 144,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0015",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 14,
+            "chars_after": 14,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0016",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 93,
+            "chars_after": 93,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0017",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 12,
+            "chars_after": 12,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0018",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 141,
+            "chars_after": 141,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0019",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 32,
+            "chars_after": 32,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0020",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 188,
+            "chars_after": 188,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0021",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 33,
+            "chars_after": 33,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0022",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 85,
+            "chars_after": 85,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0023",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 36,
+            "chars_after": 36,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0024",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 124,
+            "chars_after": 124,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0025",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 10,
+            "chars_after": 10,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0026",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 96,
+            "chars_after": 96,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0027",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 198,
+            "chars_after": 198,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0028",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 188,
+            "chars_after": 188,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0029",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 140,
+            "chars_after": 140,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0030",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 46,
+            "chars_after": 46,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0031",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 122,
+            "chars_after": 122,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0032",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 152,
+            "chars_after": 152,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0033",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 9,
+            "chars_after": 9,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0034",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 348,
+            "chars_after": 348,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0035",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 170,
+            "chars_after": 170,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0036",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 25,
+            "chars_after": 25,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0037",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 588,
+            "chars_after": 588,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0038",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 116,
+            "chars_after": 116,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0039",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 9,
+            "chars_after": 9,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0040",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 124,
+            "chars_after": 124,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0041",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 108,
+            "chars_after": 108,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "cdc_high_blood_pressure_blk_0042",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 458,
+            "chars_after": 458,
+            "changed": false
+        }
+    ],
+    "preservation_result": {
+        "source_id": "cdc_high_blood_pressure",
+        "passed": true,
+        "checks": [
+            [
+                "block_alignment",
+                true
+            ],
+            [
+                "numbers_ranges_decimals",
+                true
+            ],
+            [
+                "inequality_symbols",
+                true
+            ],
+            [
+                "measurement_units",
+                true
+            ],
+            [
+                "medical_negations",
+                true
+            ],
+            [
+                "tamil_unicode",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "lists_preserved",
+                true
+            ],
+            [
+                "tables_preserved",
+                true
+            ],
+            [
+                "references_and_footnotes",
+                true
+            ]
+        ],
+        "flags": [],
+        "missing_numbers_or_units": [],
+        "missing_negations": [],
+        "missing_warnings": [],
+        "tamil_script_preserved": true,
+        "block_count_matched": true
+    },
+    "requires_review": false,
+    "cleaning_warnings": [],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

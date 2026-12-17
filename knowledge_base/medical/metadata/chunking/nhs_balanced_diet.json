@@ -1,0 +1,408 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "nhs_balanced_diet",
+    "provenance": {
+        "source_id": "nhs_balanced_diet",
+        "organization_id": "nhs",
+        "document_title": "Eating a balanced diet",
+        "source_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+        "official_document_url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/",
+        "document_version": "official-web-edition",
+        "publication_date": "2022-02-23",
+        "last_updated_date": "2026-11-03",
+        "language": "en",
+        "medical_domains": [
+            "general_nutrition",
+            "hydration"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United Kingdom",
+        "raw_file_sha256": "a945afe6dfcee21d92734ec55d60b6d473ac451e41c9e169f03edda6b6361ddc",
+        "extracted_document_sha256": "529b5a246371af71c7205f1cb698dcdef61ce26a62c38b8994ed50fb17bc4555"
+    },
+    "permissions": {
+        "license_status": "OPEN_ACCESS_VERIFIED",
+        "license_reference": "Open Government Licence v3.0 (NHS Terms Section 3.3-3.6)",
+        "attribution_requirements": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+        "usage_restrictions": [
+            "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded."
+        ],
+        "refresh_requirements": "NHS OGL v3.0 requires attribution with copy date (2026-12-17) or 7-day refresh; NHS logos, stock media, and third-party assets excluded.",
+        "freshness_status": "FRESH",
+        "cleaning_permitted": true,
+        "chunking_permitted": true,
+        "candidate_review_storage_permitted": true,
+        "rag_processing_permitted": true,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false,
+        "clinical_use_allowed": false
+    },
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "chunking_version": "nutricare-section-chunker/1.0.0",
+    "token_estimator_version": "nutricare-offline-token-estimator/1.0.0",
+    "exact_embedding_tokenizer_verified": false,
+    "cleaned_candidate_review_path": "processed/cleaned_candidate_review/nhs_balanced_diet.json",
+    "chunks_candidate_review_path": "chunks/candidate_review/nhs_balanced_diet.json",
+    "section_count": 11,
+    "chunk_count": 15,
+    "quality_result": {
+        "source_id": "nhs_balanced_diet",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "nonempty_chunks_generated",
+                true
+            ],
+            [
+                "unique_deterministic_chunk_ids",
+                true
+            ],
+            [
+                "chunk_sha256_integrity",
+                true
+            ],
+            [
+                "source_provenance_consistent",
+                true
+            ],
+            [
+                "original_block_references_valid",
+                true
+            ],
+            [
+                "source_content_coverage_complete",
+                true
+            ],
+            [
+                "numerical_values_preserved",
+                true
+            ],
+            [
+                "medical_negations_preserved",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "tables_and_lists_preserved",
+                true
+            ],
+            [
+                "overlap_constraints_valid",
+                true
+            ],
+            [
+                "license_and_attribution_inherited",
+                true
+            ],
+            [
+                "clinical_and_ingestion_safety",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "total_chunks": 15,
+        "unique_chunks": 15,
+        "duplicate_chunks": 0,
+        "oversized_chunks": 0,
+        "original_block_count": 73,
+        "covered_block_count": 73,
+        "excluded_block_ids": [],
+        "source_coverage_ratio": 1.0,
+        "is_technically_valid": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "chunk_index_map": [
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0000_adcfcffb",
+            "chunk_index": 0,
+            "section_id": "nhs_balanced_diet_sec_0000_8c9c863d",
+            "heading_path": [
+                "Eating a balanced diet"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0000",
+                "nhs_balanced_diet_blk_0001",
+                "nhs_balanced_diet_blk_0002",
+                "nhs_balanced_diet_blk_0003",
+                "nhs_balanced_diet_blk_0004"
+            ],
+            "estimated_token_count": 118,
+            "chunk_sha256": "30f89e6df3fbbf557c12f78fdf93ee597ed09d0f7f46d86f3f98fd5ced055105",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0001_36df95b7",
+            "chunk_index": 1,
+            "section_id": "nhs_balanced_diet_sec_0001_32ed24a8",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Food groups in your diet"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0005",
+                "nhs_balanced_diet_blk_0006",
+                "nhs_balanced_diet_blk_0007",
+                "nhs_balanced_diet_blk_0008",
+                "nhs_balanced_diet_blk_0009"
+            ],
+            "estimated_token_count": 212,
+            "chunk_sha256": "09a52f903f527a4878472cd1e2e75a6328c851adf4236ddd0cad00e77c0a89d7",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0002_c0d3c2ac",
+            "chunk_index": 2,
+            "section_id": "nhs_balanced_diet_sec_0001_32ed24a8",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Food groups in your diet"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0010",
+                "nhs_balanced_diet_blk_0011",
+                "nhs_balanced_diet_blk_0012"
+            ],
+            "estimated_token_count": 139,
+            "chunk_sha256": "b8add72bac04c326f16c18c9a6a44f76864ec1004f24156d8e575c111769c5a4",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0003_05d94ec7",
+            "chunk_index": 3,
+            "section_id": "nhs_balanced_diet_sec_0002_fc5252e7",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0013",
+                "nhs_balanced_diet_blk_0014",
+                "nhs_balanced_diet_blk_0015",
+                "nhs_balanced_diet_blk_0016",
+                "nhs_balanced_diet_blk_0017"
+            ],
+            "estimated_token_count": 147,
+            "chunk_sha256": "ceba0c9dc1a0905e53754dcb65e91c5e3b5cdaf12d80bc2cbd7a1d1aacc9d895",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0004_afe06815",
+            "chunk_index": 4,
+            "section_id": "nhs_balanced_diet_sec_0002_fc5252e7",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0018",
+                "nhs_balanced_diet_blk_0019",
+                "nhs_balanced_diet_blk_0020",
+                "nhs_balanced_diet_blk_0021",
+                "nhs_balanced_diet_blk_0022",
+                "nhs_balanced_diet_blk_0023"
+            ],
+            "estimated_token_count": 226,
+            "chunk_sha256": "e73cb8d1c79258a0a16519cae395906ca55628e82a32f1c49dbb8c6bcaa06b58",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0005_8f817233",
+            "chunk_index": 5,
+            "section_id": "nhs_balanced_diet_sec_0002_fc5252e7",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Fruit and vegetables: are you getting your 5 A Day?"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0024",
+                "nhs_balanced_diet_blk_0025"
+            ],
+            "estimated_token_count": 94,
+            "chunk_sha256": "9a6b83235ca397e768146cfb77e900fb478a1b7728b9ba693f095df4c6d5f06d",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0006_af6f7570",
+            "chunk_index": 6,
+            "section_id": "nhs_balanced_diet_sec_0003_7047f15c",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Starchy foods in your diet"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0026",
+                "nhs_balanced_diet_blk_0027",
+                "nhs_balanced_diet_blk_0028",
+                "nhs_balanced_diet_blk_0029",
+                "nhs_balanced_diet_blk_0030",
+                "nhs_balanced_diet_blk_0031"
+            ],
+            "estimated_token_count": 145,
+            "chunk_sha256": "a2d1e6e36ac7412d0ea9e09282511fa01624bf10c137c2d55ecb46dcaf7cef6f",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0007_817cb648",
+            "chunk_index": 7,
+            "section_id": "nhs_balanced_diet_sec_0004_cdafe614",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Milk and dairy foods (and alternatives)"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0032",
+                "nhs_balanced_diet_blk_0033",
+                "nhs_balanced_diet_blk_0034",
+                "nhs_balanced_diet_blk_0035",
+                "nhs_balanced_diet_blk_0036",
+                "nhs_balanced_diet_blk_0037",
+                "nhs_balanced_diet_blk_0038"
+            ],
+            "estimated_token_count": 167,
+            "chunk_sha256": "7203a8027919da4563ebffc883d74b9e46b27ca0b7e4dfb45061650b7dbf381f",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0008_998c9a9b",
+            "chunk_index": 8,
+            "section_id": "nhs_balanced_diet_sec_0005_d82c616b",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0039",
+                "nhs_balanced_diet_blk_0040",
+                "nhs_balanced_diet_blk_0041",
+                "nhs_balanced_diet_blk_0042",
+                "nhs_balanced_diet_blk_0043",
+                "nhs_balanced_diet_blk_0044",
+                "nhs_balanced_diet_blk_0045",
+                "nhs_balanced_diet_blk_0046"
+            ],
+            "estimated_token_count": 208,
+            "chunk_sha256": "f35f249d935c0622fa19d180246731832aad65cf91acde8ae516f9189fd6e118",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0009_9837796f",
+            "chunk_index": 9,
+            "section_id": "nhs_balanced_diet_sec_0005_d82c616b",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Beans, pulses, fish, eggs, meat and other proteins"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0047",
+                "nhs_balanced_diet_blk_0048",
+                "nhs_balanced_diet_blk_0049",
+                "nhs_balanced_diet_blk_0050",
+                "nhs_balanced_diet_blk_0051"
+            ],
+            "estimated_token_count": 184,
+            "chunk_sha256": "34db705307f2c54ae6fd2db4a4c1e113c8cfba753606b13281952571e595fd86",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0010_cd19a48d",
+            "chunk_index": 10,
+            "section_id": "nhs_balanced_diet_sec_0006_a6fff7f9",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Oils and spreads"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0052",
+                "nhs_balanced_diet_blk_0053",
+                "nhs_balanced_diet_blk_0054",
+                "nhs_balanced_diet_blk_0055",
+                "nhs_balanced_diet_blk_0056",
+                "nhs_balanced_diet_blk_0057"
+            ],
+            "estimated_token_count": 104,
+            "chunk_sha256": "8d741f4f751c6abd788734e5ec6cee3fdfc3c50c2e8d5738218bd505fdd8f154",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0011_6958b77c",
+            "chunk_index": 11,
+            "section_id": "nhs_balanced_diet_sec_0007_2f02e919",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Eat less saturated fat, sugar and salt"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0058",
+                "nhs_balanced_diet_blk_0059",
+                "nhs_balanced_diet_blk_0060",
+                "nhs_balanced_diet_blk_0061",
+                "nhs_balanced_diet_blk_0062",
+                "nhs_balanced_diet_blk_0063"
+            ],
+            "estimated_token_count": 160,
+            "chunk_sha256": "4379f87c0b9ad0ccb41b4ba0fb7777c2a3944c7ff33c0569a688d8c505f6ebe4",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0012_c6d62cdf",
+            "chunk_index": 12,
+            "section_id": "nhs_balanced_diet_sec_0008_4104f01d",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Need to lose weight?"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0064",
+                "nhs_balanced_diet_blk_0065",
+                "nhs_balanced_diet_blk_0066"
+            ],
+            "estimated_token_count": 84,
+            "chunk_sha256": "4971f9850e83c6ddedcba95c56511ec26f6108ebfd981ee63ae52c998fb5f395",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0013_854b573b",
+            "chunk_index": 13,
+            "section_id": "nhs_balanced_diet_sec_0009_2c29cc95",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Take the Healthy Choices quiz"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0067",
+                "nhs_balanced_diet_blk_0068"
+            ],
+            "estimated_token_count": 65,
+            "chunk_sha256": "07db920d32ae66965b1b9fbf5907ac934a78726f2534906375e746f99dcd7094",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "nhs_balanced_diet_chk_0014_d0a0dbb8",
+            "chunk_index": 14,
+            "section_id": "nhs_balanced_diet_sec_0010_1ea4ab5e",
+            "heading_path": [
+                "Eating a balanced diet",
+                "Video: Eating well on a budget"
+            ],
+            "original_block_ids": [
+                "nhs_balanced_diet_blk_0069",
+                "nhs_balanced_diet_blk_0070",
+                "nhs_balanced_diet_blk_0071",
+                "nhs_balanced_diet_blk_0072"
+            ],
+            "estimated_token_count": 52,
+            "chunk_sha256": "4654db735038e7f76b5bdf5fe6991754d0f73ddfa4ae699af951557f24d17dfc",
+            "quality_status": "PASS"
+        }
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

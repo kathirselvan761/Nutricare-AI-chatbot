@@ -1,0 +1,297 @@
+{
+    "schema_version": "1.0.0",
+    "registry_type": "proposed_medical_organizations",
+    "description": "Proposed candidate medical and nutrition source organizations for NutriCare AI. Listing an organization here does NOT verify domain ownership, grant copyright permission, or authorize document ingestion.",
+    "automatic_document_approval": false,
+    "ingestion_granted_by_allowlist": false,
+    "clinical_use_allowed": false,
+    "patient_facing_allowed": false,
+    "organizations": [
+        {
+            "organization_id": "who",
+            "organization_name": "World Health Organization",
+            "official_website": "https://www.who.int",
+            "allowed_domains": [
+                "who.int",
+                "www.who.int"
+            ],
+            "country_or_region": "Global",
+            "organization_type": "international_health_agency",
+            "supported_medical_domains": [
+                "general_nutrition",
+                "diabetes",
+                "hypertension",
+                "obesity",
+                "cardiovascular_disease",
+                "physical_activity",
+                "ncd_prevention",
+                "emergency_guidance"
+            ],
+            "organization_status": "CANDIDATE",
+            "verification_status": "PENDING",
+            "verification_date": null,
+            "verification_notes": "Proposed candidate organization only. Independent domain ownership and publication reuse verification pending."
+        },
+        {
+            "organization_id": "icmr",
+            "organization_name": "Indian Council of Medical Research",
+            "official_website": "https://www.icmr.gov.in",
+            "allowed_domains": [
+                "icmr.gov.in",
+                "www.icmr.gov.in"
+            ],
+            "country_or_region": "India",
+            "organization_type": "national_research_council",
+            "supported_medical_domains": [
+                "general_nutrition",
+                "diabetes",
+                "prediabetes",
+                "hypertension",
+                "obesity",
+                "cardiovascular_disease",
+                "anemia",
+                "ncd_prevention"
+            ],
+            "organization_status": "CANDIDATE",
+            "verification_status": "PENDING",
+            "verification_date": null,
+            "verification_notes": "Proposed candidate organization only. Independent domain ownership and publication reuse verification pending."
+        },
+        {
+            "organization_id": "nin",
+            "organization_name": "ICMR National Institute of Nutrition",
+            "official_website": "https://www.nin.res.in",
+            "allowed_domains": [
+                "nin.res.in",
+                "www.nin.res.in"
+            ],
+            "country_or_region": "India",
+            "organization_type": "national_research_council",
+            "supported_medical_domains": [
+                "general_nutrition",
+                "anemia",
+                "obesity",
+                "seasonal_nutrition",
+                "hydration",
+                "food_allergies",
+                "food_intolerances",
+                "ncd_prevention"
+            ],
+            "organization_status": "CANDIDATE",
+            "verification_status": "PENDING",
+            "verification_date": null,
+            "verification_notes": "Proposed candidate organization only. Independent domain ownership and publication reuse verification pending."
+        },
+        {
+            "organization_id": "mohfw",
+            "organization_name": "Ministry of Health and Family Welfare",
+            "official_website": "https://www.mohfw.gov.in",
+            "allowed_domains": [
+                "mohfw.gov.in",
+                "www.mohfw.gov.in"
+            ],
+            "country_or_region": "India",
+            "organization_type": "government_ministry",
+            "supported_medical_domains": [
+                "general_nutrition",
+                "diabetes",
+                "hypertension",
+                "anemia",
+                "obesity",
+                "cardiovascular_disease",
+                "ncd_prevention",
+                "emergency_guidance"
+            ],
+            "organization_status": "CANDIDATE",
+            "verification_status": "PENDING",
+            "verification_date": null,
+            "verification_notes": "Proposed candidate organization only. Independent domain ownership and publication reuse verification pending."
+        },
+        {
+            "organization_id": "niddk",
+            "organization_name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+            "official_website": "https://www.niddk.nih.gov",
+            "allowed_domains": [
+                "niddk.nih.gov",
+                "www.niddk.nih.gov"
+            ],
+            "country_or_region": "United States",
+            "organization_type": "national_research_council",
+            "supported_medical_domains": [
+                "diabetes",
+                "prediabetes",
+                "masld",
+                "obesity",
+                "chronic_kidney_disease",
+                "digestive_disorders",
+                "general_nutrition"
+            ],
+            "organization_status": "CANDIDATE",
+            "verification_status": "PENDING",
+            "verification_date": null,
+            "verification_notes": "Proposed candidate organization only. Independent domain ownership and publication reuse verification pending."
+        },
+        {
+            "organization_id": "ada",
+            "organization_name": "American Diabetes Association",
+            "official_website": "https://diabetes.org",
+            "allowed_domains": [
+                "diabetes.org",
+                "www.diabetes.org"
+            ],
+            "country_or_region": "United States",
+            "organization_type": "medical_association",
+            "supported_medical_domains": [
+                "diabetes",
+                "prediabetes",
+                "general_nutrition",
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "organization_status": "CANDIDATE",
+            "verification_status": "PENDING",
+            "verification_date": null,
+            "verification_notes": "Proposed candidate organization only. Independent domain ownership and publication reuse verification pending."
+        },
+        {
+            "organization_id": "aha",
+            "organization_name": "American Heart Association",
+            "official_website": "https://www.heart.org",
+            "allowed_domains": [
+                "heart.org",
+                "www.heart.org"
+            ],
+            "country_or_region": "United States",
+            "organization_type": "medical_association",
+            "supported_medical_domains": [
+                "hypertension",
+                "cardiovascular_disease",
+                "dyslipidemia",
+                "obesity",
+                "physical_activity",
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "organization_status": "CANDIDATE",
+            "verification_status": "PENDING",
+            "verification_date": null,
+            "verification_notes": "Proposed candidate organization only. Independent domain ownership and publication reuse verification pending."
+        },
+        {
+            "organization_id": "nhs",
+            "organization_name": "National Health Service",
+            "official_website": "https://www.nhs.uk",
+            "allowed_domains": [
+                "nhs.uk",
+                "www.nhs.uk"
+            ],
+            "country_or_region": "United Kingdom",
+            "organization_type": "public_health_portal",
+            "supported_medical_domains": [
+                "general_nutrition",
+                "diabetes",
+                "prediabetes",
+                "hypertension",
+                "obesity",
+                "cardiovascular_disease",
+                "thyroid_disorders",
+                "chronic_kidney_disease",
+                "pcos",
+                "anemia",
+                "digestive_disorders",
+                "food_allergies",
+                "food_intolerances",
+                "hydration",
+                "physical_activity",
+                "general_medication_education",
+                "emergency_guidance"
+            ],
+            "organization_status": "CANDIDATE",
+            "verification_status": "PENDING",
+            "verification_date": null,
+            "verification_notes": "Proposed candidate organization only. Independent domain ownership and publication reuse verification pending."
+        },
+        {
+            "organization_id": "medlineplus",
+            "organization_name": "MedlinePlus",
+            "official_website": "https://medlineplus.gov",
+            "allowed_domains": [
+                "medlineplus.gov",
+                "www.medlineplus.gov"
+            ],
+            "country_or_region": "United States",
+            "organization_type": "public_health_portal",
+            "supported_medical_domains": [
+                "general_nutrition",
+                "diabetes",
+                "prediabetes",
+                "hypertension",
+                "masld",
+                "obesity",
+                "cardiovascular_disease",
+                "dyslipidemia",
+                "thyroid_disorders",
+                "chronic_kidney_disease",
+                "pcos",
+                "anemia",
+                "digestive_disorders",
+                "food_allergies",
+                "food_intolerances",
+                "hydration",
+                "general_medication_education"
+            ],
+            "organization_status": "CANDIDATE",
+            "verification_status": "PENDING",
+            "verification_date": null,
+            "verification_notes": "Proposed candidate organization only. Independent domain ownership and publication reuse verification pending."
+        },
+        {
+            "organization_id": "cdc",
+            "organization_name": "Centers for Disease Control and Prevention",
+            "official_website": "https://www.cdc.gov",
+            "allowed_domains": [
+                "cdc.gov",
+                "www.cdc.gov"
+            ],
+            "country_or_region": "United States",
+            "organization_type": "government_ministry",
+            "supported_medical_domains": [
+                "diabetes",
+                "prediabetes",
+                "hypertension",
+                "obesity",
+                "cardiovascular_disease",
+                "chronic_kidney_disease",
+                "general_nutrition",
+                "physical_activity",
+                "ncd_prevention"
+            ],
+            "organization_status": "CANDIDATE",
+            "verification_status": "PENDING",
+            "verification_date": null,
+            "verification_notes": "Proposed candidate organization only. Independent domain ownership and publication reuse verification pending."
+        },
+        {
+            "organization_id": "fssai",
+            "organization_name": "Food Safety and Standards Authority of India",
+            "official_website": "https://www.fssai.gov.in",
+            "allowed_domains": [
+                "fssai.gov.in",
+                "www.fssai.gov.in"
+            ],
+            "country_or_region": "India",
+            "organization_type": "food_safety_authority",
+            "supported_medical_domains": [
+                "general_nutrition",
+                "food_allergies",
+                "food_intolerances",
+                "hydration",
+                "seasonal_nutrition"
+            ],
+            "organization_status": "CANDIDATE",
+            "verification_status": "PENDING",
+            "verification_date": null,
+            "verification_notes": "Proposed candidate organization only. Independent domain ownership and publication reuse verification pending."
+        }
+    ]
+}

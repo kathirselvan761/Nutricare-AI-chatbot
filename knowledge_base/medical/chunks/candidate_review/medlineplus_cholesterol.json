@@ -1,0 +1,649 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_cholesterol",
+    "chunk_count": 10,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0000_f4893cd7",
+            "source_id": "medlineplus_cholesterol",
+            "organization_id": "medlineplus",
+            "document_title": "Cholesterol",
+            "source_url": "https://medlineplus.gov/cholesterol.html",
+            "official_document_url": "https://medlineplus.gov/cholesterol.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1998-10-22",
+            "last_updated_date": "2025-03-18",
+            "language": "en",
+            "medical_domains": [
+                "dyslipidemia",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_cholesterol_sec_0000_19136752",
+            "heading_path": [
+                "Cholesterol"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0000",
+                "medlineplus_cholesterol_blk_0001"
+            ],
+            "original_source_locations": [
+                "html:#mplus-content article .page-info h1",
+                "html:#mplus-content article .page-info .alsocalled"
+            ],
+            "chunk_text": "[Cholesterol]\nAlso called: Hypercholesterolemia, Hyperlipidemia, Hyperlipoproteinemia",
+            "character_count": 85,
+            "word_count": 6,
+            "estimated_token_count": 24,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [
+                "Also called: Hypercholesterolemia, Hyperlipidemia, Hyperlipoproteinemia"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "3a3ac394bc20a42ba54db26cbb3e83b413d81e2a203878b2d66da69c5a46ddf9",
+            "extracted_document_sha256": "d64380060cfdf3c9d9a6069eaccfe8fd1377d9c8c5a956a9f5386dfcb9ebb9d5",
+            "chunk_sha256": "76a32e359ebe81cdf5661af9a5756f07a50abb47bcf2238b854821d1e6c912bf",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0001_10cea439",
+            "source_id": "medlineplus_cholesterol",
+            "organization_id": "medlineplus",
+            "document_title": "Cholesterol",
+            "source_url": "https://medlineplus.gov/cholesterol.html",
+            "official_document_url": "https://medlineplus.gov/cholesterol.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1998-10-22",
+            "last_updated_date": "2025-03-18",
+            "language": "en",
+            "medical_domains": [
+                "dyslipidemia",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_cholesterol_sec_0001_7259c12a",
+            "heading_path": [
+                "Cholesterol",
+                "What is cholesterol?"
+            ],
+            "chunk_index": 1,
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0002",
+                "medlineplus_cholesterol_blk_0003",
+                "medlineplus_cholesterol_blk_0004"
+            ],
+            "original_source_locations": [
+                "html:h3[1]",
+                "html:p[2]",
+                "html:p[3]"
+            ],
+            "chunk_text": "[Cholesterol > What is cholesterol?]\nCholesterol is a waxy, fat-like substance that's found in all the cells in your body. Your body needs some cholesterol to make hormones , vitamin D , and substances that help you digest foods. Your body makes all the cholesterol it needs. Cholesterol is also found in foods from animal sources, such as egg yolks, meat, and cheese.\n\nIf you have too much cholesterol in your blood, it can combine with other substances in the blood to form plaque. Plaque sticks to the walls of your arteries. This buildup of plaque is known as atherosclerosis . It can lead to coronary artery disease , a condition in which your coronary arteries become narrow or even blocked.",
+            "character_count": 697,
+            "word_count": 121,
+            "estimated_token_count": 176,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "3a3ac394bc20a42ba54db26cbb3e83b413d81e2a203878b2d66da69c5a46ddf9",
+            "extracted_document_sha256": "d64380060cfdf3c9d9a6069eaccfe8fd1377d9c8c5a956a9f5386dfcb9ebb9d5",
+            "chunk_sha256": "8df47003f794f388837ea5e792344fee1564e7878b0c2ddcba7688b3c7c27330",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0002_33164a02",
+            "source_id": "medlineplus_cholesterol",
+            "organization_id": "medlineplus",
+            "document_title": "Cholesterol",
+            "source_url": "https://medlineplus.gov/cholesterol.html",
+            "official_document_url": "https://medlineplus.gov/cholesterol.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1998-10-22",
+            "last_updated_date": "2025-03-18",
+            "language": "en",
+            "medical_domains": [
+                "dyslipidemia",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_cholesterol_sec_0002_6460c909",
+            "heading_path": [
+                "Cholesterol",
+                "What are HDL, LDL, and VLDL?"
+            ],
+            "chunk_index": 2,
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0005",
+                "medlineplus_cholesterol_blk_0006",
+                "medlineplus_cholesterol_blk_0007"
+            ],
+            "original_source_locations": [
+                "html:h3[4]",
+                "html:p[5]",
+                "html:ul[6]"
+            ],
+            "chunk_text": "[Cholesterol > What are HDL, LDL, and VLDL?]\nHDL, LDL, and VLDL are lipoproteins. They are a combination of fat (lipid) and protein. The lipids need to be attached to the proteins so they can move through the blood. Different types of lipoproteins have different purposes:\n- HDL stands for high-density lipoprotein. It is sometimes called \"good\" cholesterol because it helps your body get rid of cholesterol. It carries cholesterol from other parts of your body back to your liver. Your liver then removes the cholesterol from your body.\n- LDL stands for low-density lipoprotein. It is sometimes called \"bad\" cholesterol because a high LDL level leads to the buildup of plaque in your arteries.\n- VLDL stands for very low-density lipoprotein. Some people also call VLDL a \"bad\" cholesterol because it too contributes to the buildup of plaque in your arteries. But VLDL and LDL are different; VLDL mainly carries triglycerides and LDL mainly carries cholesterol.",
+            "character_count": 961,
+            "word_count": 157,
+            "estimated_token_count": 254,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "3a3ac394bc20a42ba54db26cbb3e83b413d81e2a203878b2d66da69c5a46ddf9",
+            "extracted_document_sha256": "d64380060cfdf3c9d9a6069eaccfe8fd1377d9c8c5a956a9f5386dfcb9ebb9d5",
+            "chunk_sha256": "c7c8308a20d389e01fb1ff4e80bdea884bc82b4f3e7e60f611c7d9c6f22d0d2b",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0003_db5a78a4",
+            "source_id": "medlineplus_cholesterol",
+            "organization_id": "medlineplus",
+            "document_title": "Cholesterol",
+            "source_url": "https://medlineplus.gov/cholesterol.html",
+            "official_document_url": "https://medlineplus.gov/cholesterol.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1998-10-22",
+            "last_updated_date": "2025-03-18",
+            "language": "en",
+            "medical_domains": [
+                "dyslipidemia",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_cholesterol_sec_0003_e52d005c",
+            "heading_path": [
+                "Cholesterol",
+                "What causes high cholesterol?"
+            ],
+            "chunk_index": 3,
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0008",
+                "medlineplus_cholesterol_blk_0009",
+                "medlineplus_cholesterol_blk_0010"
+            ],
+            "original_source_locations": [
+                "html:h3[7]",
+                "html:p[8]",
+                "html:ul[9]"
+            ],
+            "chunk_text": "[Cholesterol > What causes high cholesterol?]\nThe most common cause of high cholesterol is an unhealthy lifestyle. This can include:\n- Unhealthy eating habits, such as eating lots of saturated fats . These fats are found in red meats, full-fat dairy products, chocolate, some baked goods, and many deep-fried and processed foods. Eating too much saturated fat can raise your LDL (bad) cholesterol.\n- Lack of physical activity , with lots of sitting and little exercise. This lowers your HDL (good) cholesterol.\n- Smoking , which lowers HDL cholesterol, especially in women. It also raises your LDL cholesterol.\n- Stress , which may raise levels of certain hormones such as corticosteroids. These can cause your body to make more cholesterol.\n- Drinking too much alcohol , which can raise your total cholesterol level.",
+            "character_count": 817,
+            "word_count": 133,
+            "estimated_token_count": 209,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "3a3ac394bc20a42ba54db26cbb3e83b413d81e2a203878b2d66da69c5a46ddf9",
+            "extracted_document_sha256": "d64380060cfdf3c9d9a6069eaccfe8fd1377d9c8c5a956a9f5386dfcb9ebb9d5",
+            "chunk_sha256": "b970a338552c92eccb351df45ad842b9db761d0af45d6968f3c8bd95cf15edf8",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0004_bfdc37cd",
+            "source_id": "medlineplus_cholesterol",
+            "organization_id": "medlineplus",
+            "document_title": "Cholesterol",
+            "source_url": "https://medlineplus.gov/cholesterol.html",
+            "official_document_url": "https://medlineplus.gov/cholesterol.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1998-10-22",
+            "last_updated_date": "2025-03-18",
+            "language": "en",
+            "medical_domains": [
+                "dyslipidemia",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_cholesterol_sec_0003_e52d005c",
+            "heading_path": [
+                "Cholesterol",
+                "What causes high cholesterol?"
+            ],
+            "chunk_index": 4,
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0011"
+            ],
+            "original_source_locations": [
+                "html:p[10]"
+            ],
+            "chunk_text": "[Cholesterol > What causes high cholesterol?]\nThese can cause your body to make more cholesterol.\n- Drinking too much alcohol , which can raise your total cholesterol level.\n\nGenetics may also cause people to have high cholesterol. For example, familial hypercholesterolemia (FH) is an inherited condition that causes very high levels of cholesterol in the blood. Other medical conditions and certain medicines may also raise LDL cholesterol levels or lower HDL cholesterol levels.",
+            "character_count": 481,
+            "word_count": 73,
+            "estimated_token_count": 119,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "medlineplus_cholesterol_chk_0003_db5a78a4",
+                "overlap_estimated_tokens": 30,
+                "overlap_preview": "These can cause your body to make more cholesterol.\n- Drinking too much alcohol , which can raise your total cholesterol level."
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "3a3ac394bc20a42ba54db26cbb3e83b413d81e2a203878b2d66da69c5a46ddf9",
+            "extracted_document_sha256": "d64380060cfdf3c9d9a6069eaccfe8fd1377d9c8c5a956a9f5386dfcb9ebb9d5",
+            "chunk_sha256": "a45564e3672f79081fa41c2cbe48060084f58e1effbdeed91e4cd7b9e3fda93c",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0005_a8d95a92",
+            "source_id": "medlineplus_cholesterol",
+            "organization_id": "medlineplus",
+            "document_title": "Cholesterol",
+            "source_url": "https://medlineplus.gov/cholesterol.html",
+            "official_document_url": "https://medlineplus.gov/cholesterol.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1998-10-22",
+            "last_updated_date": "2025-03-18",
+            "language": "en",
+            "medical_domains": [
+                "dyslipidemia",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_cholesterol_sec_0004_070ca249",
+            "heading_path": [
+                "Cholesterol",
+                "What can raise my risk of high cholesterol?"
+            ],
+            "chunk_index": 5,
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0012",
+                "medlineplus_cholesterol_blk_0013",
+                "medlineplus_cholesterol_blk_0014"
+            ],
+            "original_source_locations": [
+                "html:h3[11]",
+                "html:p[12]",
+                "html:ul[13]"
+            ],
+            "chunk_text": "[Cholesterol > What can raise my risk of high cholesterol?]\nA variety of things can raise your risk of high cholesterol:\n- Age. Your cholesterol levels tend to rise as you get older. Even though it is less common, younger people, including children and teens , can also have high cholesterol.\n- Sex. Between ages 20 and 39, men have a greater risk of high total cholesterol than women. But after menopause , a woman's risk goes up. This happens because menopause lowers levels of female hormones that may protect against high blood cholesterol.\n- Family history. High blood cholesterol can run in families.\n- Other health conditions. Conditions such as diabetes , chronic kidney disease , HIV , and lupus can raise your risk of high cholesterol.\n- Medicines. Certain medicines can raise your level of LDL cholesterol or lower your level of HDL cholesterol, including:\n- Steroids\n- Some chemotherapy medicines\n- Medicines taken after an organ transplant",
+            "character_count": 952,
+            "word_count": 160,
+            "estimated_token_count": 246,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "3a3ac394bc20a42ba54db26cbb3e83b413d81e2a203878b2d66da69c5a46ddf9",
+            "extracted_document_sha256": "d64380060cfdf3c9d9a6069eaccfe8fd1377d9c8c5a956a9f5386dfcb9ebb9d5",
+            "chunk_sha256": "7f84883d34cd97ce9f8da7cdcc5e9f462eb6905d7ddf165b646e626cdbcfb5e7",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0006_2708b561",
+            "source_id": "medlineplus_cholesterol",
+            "organization_id": "medlineplus",
+            "document_title": "Cholesterol",
+            "source_url": "https://medlineplus.gov/cholesterol.html",
+            "official_document_url": "https://medlineplus.gov/cholesterol.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1998-10-22",
+            "last_updated_date": "2025-03-18",
+            "language": "en",
+            "medical_domains": [
+                "dyslipidemia",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_cholesterol_sec_0004_070ca249",
+            "heading_path": [
+                "Cholesterol",
+                "What can raise my risk of high cholesterol?"
+            ],
+            "chunk_index": 6,
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0012",
+                "medlineplus_cholesterol_blk_0013",
+                "medlineplus_cholesterol_blk_0014"
+            ],
+            "original_source_locations": [
+                "html:h3[11]",
+                "html:p[12]",
+                "html:ul[13]"
+            ],
+            "chunk_text": "[Cholesterol > What can raise my risk of high cholesterol?]\nA variety of things can raise your risk of high cholesterol:\n- Medicines for certain heart conditions\n- Certain acne medicines\n- Race or ethnicity. People from certain racial or ethnic groups may have an increased risk of high cholesterol. For example, Asian Americans are more likely to have high levels of LDL cholesterol than other groups. And non-Hispanic White people are more likely than other groups to have high levels of total cholesterol.\n- Weight. Being overweight or having obesity raises your cholesterol level.",
+            "character_count": 584,
+            "word_count": 95,
+            "estimated_token_count": 143,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "3a3ac394bc20a42ba54db26cbb3e83b413d81e2a203878b2d66da69c5a46ddf9",
+            "extracted_document_sha256": "d64380060cfdf3c9d9a6069eaccfe8fd1377d9c8c5a956a9f5386dfcb9ebb9d5",
+            "chunk_sha256": "873f3d2c331f2c4b4083a3d44369a92e2ef85fc752995ae693144175bab7d5a0",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0007_85e1cff6",
+            "source_id": "medlineplus_cholesterol",
+            "organization_id": "medlineplus",
+            "document_title": "Cholesterol",
+            "source_url": "https://medlineplus.gov/cholesterol.html",
+            "official_document_url": "https://medlineplus.gov/cholesterol.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1998-10-22",
+            "last_updated_date": "2025-03-18",
+            "language": "en",
+            "medical_domains": [
+                "dyslipidemia",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_cholesterol_sec_0005_28b4f097",
+            "heading_path": [
+                "Cholesterol",
+                "What other health problems can high cholesterol cause?"
+            ],
+            "chunk_index": 7,
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0015",
+                "medlineplus_cholesterol_blk_0016",
+                "medlineplus_cholesterol_blk_0017"
+            ],
+            "original_source_locations": [
+                "html:h3[14]",
+                "html:p[15]",
+                "html:ul[16]"
+            ],
+            "chunk_text": "[Cholesterol > What other health problems can high cholesterol cause?]\nUndiagnosed or untreated high blood cholesterol can lead to serious health problems:\n- If you have large deposits of plaque in your arteries, an area of plaque can rupture (break open). This can cause a blood clot to form on the surface of the plaque. If the clot becomes large enough, it can mostly or completely block blood flow in a coronary artery.\n- If the flow of oxygen-rich blood to your heart muscle is reduced or blocked, it can cause angina (chest pain) or a heart attack .\n- Plaque also can build up in other arteries in your body, including the arteries that bring oxygen-rich blood to your brain and limbs. This can lead to problems such as carotid artery disease , stroke , and peripheral arterial disease .",
+            "character_count": 793,
+            "word_count": 141,
+            "estimated_token_count": 195,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "3a3ac394bc20a42ba54db26cbb3e83b413d81e2a203878b2d66da69c5a46ddf9",
+            "extracted_document_sha256": "d64380060cfdf3c9d9a6069eaccfe8fd1377d9c8c5a956a9f5386dfcb9ebb9d5",
+            "chunk_sha256": "dab8a949a15dc55a95d89f30d7b72de288a2bc7819cd199f372c6f1324c72585",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0008_fba847fe",
+            "source_id": "medlineplus_cholesterol",
+            "organization_id": "medlineplus",
+            "document_title": "Cholesterol",
+            "source_url": "https://medlineplus.gov/cholesterol.html",
+            "official_document_url": "https://medlineplus.gov/cholesterol.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1998-10-22",
+            "last_updated_date": "2025-03-18",
+            "language": "en",
+            "medical_domains": [
+                "dyslipidemia",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_cholesterol_sec_0006_cdb5dde6",
+            "heading_path": [
+                "Cholesterol",
+                "How is high cholesterol diagnosed?"
+            ],
+            "chunk_index": 8,
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0018",
+                "medlineplus_cholesterol_blk_0019",
+                "medlineplus_cholesterol_blk_0020",
+                "medlineplus_cholesterol_blk_0021",
+                "medlineplus_cholesterol_blk_0022",
+                "medlineplus_cholesterol_blk_0023",
+                "medlineplus_cholesterol_blk_0024",
+                "medlineplus_cholesterol_blk_0025"
+            ],
+            "original_source_locations": [
+                "html:h3[17]",
+                "html:p[18]",
+                "html:p[19]",
+                "html:ul[20]",
+                "html:p[21]",
+                "html:ul[22]",
+                "html:p[23]",
+                "html:ul[24]"
+            ],
+            "chunk_text": "[Cholesterol > How is high cholesterol diagnosed?]\nThere are usually no signs or symptoms that you have high cholesterol. A blood test can measure your cholesterol levels . When and how often you should get this test depends on your age, risk factors, and family history. The general recommendations are:\n\nFor people who are age 19 or younger:\n- The first test should be between ages 9 to 11\n- Children should have the test again every 5 years\n- Some children may have this test starting at age 2 if there is a family history of high blood cholesterol, heart attack, or stroke\n\nFor people who are ages 20 to 65:\n- Younger adults should have the test every 5 years\n- Men ages 45 to 65 and women ages 55 to 65 should have it every 1 to 2 years\n\nFor people over age 65:\n- They should be tested every year",
+            "character_count": 801,
+            "word_count": 154,
+            "estimated_token_count": 196,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "3a3ac394bc20a42ba54db26cbb3e83b413d81e2a203878b2d66da69c5a46ddf9",
+            "extracted_document_sha256": "d64380060cfdf3c9d9a6069eaccfe8fd1377d9c8c5a956a9f5386dfcb9ebb9d5",
+            "chunk_sha256": "cde1a31baae84b84f0fc1135c7e5e05da23c8d246b09aafa130bd72ed978ebfa",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0009_8c5f37c9",
+            "source_id": "medlineplus_cholesterol",
+            "organization_id": "medlineplus",
+            "document_title": "Cholesterol",
+            "source_url": "https://medlineplus.gov/cholesterol.html",
+            "official_document_url": "https://medlineplus.gov/cholesterol.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1998-10-22",
+            "last_updated_date": "2025-03-18",
+            "language": "en",
+            "medical_domains": [
+                "dyslipidemia",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_cholesterol_sec_0007_ccf8c613",
+            "heading_path": [
+                "Cholesterol",
+                "How can I lower my cholesterol?"
+            ],
+            "chunk_index": 9,
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0026",
+                "medlineplus_cholesterol_blk_0027",
+                "medlineplus_cholesterol_blk_0028",
+                "medlineplus_cholesterol_blk_0029",
+                "medlineplus_cholesterol_blk_0030"
+            ],
+            "original_source_locations": [
+                "html:h3[25]",
+                "html:p[26]",
+                "html:p[27]",
+                "html:p[28]",
+                "html:p[29]"
+            ],
+            "chunk_text": "[Cholesterol > How can I lower my cholesterol?]\nYou can lower your cholesterol through heart-healthy lifestyle changes. They include a heart-healthy eating plan , weight management , and regular physical activity .\n\nIf the lifestyle changes alone do not lower your cholesterol enough, you may also need to take medicines. There are several types of cholesterol-lowering medicines available, including statins . If you take medicines to lower your cholesterol, you still should continue with the lifestyle changes.\n\nSome people with familial hypercholesterolemia (FH) may receive a treatment called lipoprotein apheresis. This treatment uses a filtering machine to remove LDL cholesterol from the blood. Then the machine returns the rest of the blood back to the person.\n\nNIH: National Heart, Lung, and Blood Institute",
+            "character_count": 817,
+            "word_count": 123,
+            "estimated_token_count": 214,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "3a3ac394bc20a42ba54db26cbb3e83b413d81e2a203878b2d66da69c5a46ddf9",
+            "extracted_document_sha256": "d64380060cfdf3c9d9a6069eaccfe8fd1377d9c8c5a956a9f5386dfcb9ebb9d5",
+            "chunk_sha256": "38a3dd3ef842ea7436ffba5b27b188eb487d4fcd936308a2d87b55853b333684",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

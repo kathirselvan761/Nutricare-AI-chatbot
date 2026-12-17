@@ -1,0 +1,2211 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "who_healthy_diet",
+    "chunk_count": 36,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "who_healthy_diet_chk_0000_7ed29663",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0000_c6147285",
+            "heading_path": [
+                "Healthy diet"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0000",
+                "who_healthy_diet_blk_0001"
+            ],
+            "original_source_locations": [
+                "html:#content h1",
+                "html:.sf-item-header-wrapper .timestamp"
+            ],
+            "chunk_text": "[Healthy diet]\n26 January 2026",
+            "character_count": 30,
+            "word_count": 5,
+            "estimated_token_count": 10,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [
+                "26 January 2026"
+            ],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "c601962957be8e0af32e252e65c42ed4823712d9e3b0dfb1a2c048c90c6fcd4f",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0001_a30effc3",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0001_d2b69f6e",
+            "heading_path": [
+                "Healthy diet",
+                "Key facts"
+            ],
+            "chunk_index": 1,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0002",
+                "who_healthy_diet_blk_0003"
+            ],
+            "original_source_locations": [
+                "html:h2[2]",
+                "html:ul[3]"
+            ],
+            "chunk_text": "[Healthy diet > Key facts]\n- Diet plays a critical role in shaping the health and well-being of both individuals and populations, and unhealthy diets are a major risk factor for disease and disability.\n- Healthy diets help to protect against malnutrition in all its forms, as well as noncommunicable diseases (NCDs), including diabetes, heart disease, stroke and cancer.\n- Healthy dietary practices start early in life – breastfeeding fosters healthy growth and improves cognitive development.\n- Dietary behaviours and preferences established in childhood and adolescence often extend into adulthood.\n- Healthy diets come in many forms, but the four core principles of adequacy, balance, moderation and diversity should be the foundation of any healthy diet.\n- A diet must also be safe to be healthy, i.e. free from microbial and chemical contaminants.",
+            "character_count": 852,
+            "word_count": 133,
+            "estimated_token_count": 228,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "a150487029bf8436617e8981e315b7ebfc817bf12d34a7f174ddbb6fe2fa879e",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0002_53ac9ee8",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0001_d2b69f6e",
+            "heading_path": [
+                "Healthy diet",
+                "Key facts"
+            ],
+            "chunk_index": 2,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0002",
+                "who_healthy_diet_blk_0003"
+            ],
+            "original_source_locations": [
+                "html:h2[2]",
+                "html:ul[3]"
+            ],
+            "chunk_text": "[Healthy diet > Key facts]\n- A variety of minimally processed and unprocessed foods low in unhealthy fats, free sugars and sodium are the foundation of any healthy diet.",
+            "character_count": 169,
+            "word_count": 29,
+            "estimated_token_count": 46,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "1afbe40c42c803a7db18f519abe6ff12017a305fa143a5143a773494dbd87c76",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0003_c0445a38",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0002_c655d246",
+            "heading_path": [
+                "Healthy diet",
+                "Overview"
+            ],
+            "chunk_index": 3,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0004",
+                "who_healthy_diet_blk_0005",
+                "who_healthy_diet_blk_0006",
+                "who_healthy_diet_blk_0007"
+            ],
+            "original_source_locations": [
+                "html:h2[6]",
+                "html:p[7]",
+                "html:p[8]",
+                "html:p[9]"
+            ],
+            "chunk_text": "[Healthy diet > Overview]\nConsuming a healthy diet throughout the life-course helps to prevent malnutrition in all its forms as well as a range of noncommunicable diseases (NCDs) and conditions.\n\nHowever, change in food production and food systems, rapid urbanization and changing lifestyles have led to a shift in dietary patterns. People are now consuming more highly processed foods high in unhealthy fats, free sugars and salt/sodium, and many people do not eat enough fruit and vegetables or consume sufficient dietary fibre.\n\nThe exact make-up of a diversified, balanced and healthy diet will vary depending on individual characteristics (e.g. age, gender, lifestyle and degree of physical activity), cultural context, locally-available foods and dietary customs.",
+            "character_count": 769,
+            "word_count": 114,
+            "estimated_token_count": 205,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "f31bc70a29a09e802d3d22734fab361e2d61173654886c6ce0214af357ec6e62",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0004_1d33e935",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0002_c655d246",
+            "heading_path": [
+                "Healthy diet",
+                "Overview"
+            ],
+            "chunk_index": 4,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0008",
+                "who_healthy_diet_blk_0009",
+                "who_healthy_diet_blk_0010"
+            ],
+            "original_source_locations": [
+                "html:p[10]",
+                "html:ul[11]",
+                "html:p[12]"
+            ],
+            "chunk_text": "[Healthy diet > Overview]\nHowever, the basic principles of what constitutes a healthy diet remain the same and are described in four principles:\n- adequacy : meets, without exceeding, micronutrient and macronutrient needs such that deficiencies are prevented;\n- balance : total energy intake is balanced with energy expenditure, with an adequate balance across the three primary sources of energy, protein, fats and carbohydrates;\n- moderation : limited intake of nutrients, ingredients, and foods that may be detrimental to health;\n- diversity : inclusion of a wide variety of nutritious foods within and across food groups.\n\nDiets embracing these four core principles promote health throughout the life course.",
+            "character_count": 712,
+            "word_count": 108,
+            "estimated_token_count": 185,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "cd52b594fd1da7e2b92055e371114386cc29846839249633078957be5d07156a",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0005_0acd8bb7",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0003_be8c2c41",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Carbohydrates"
+            ],
+            "chunk_index": 5,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0011",
+                "who_healthy_diet_blk_0012",
+                "who_healthy_diet_blk_0013"
+            ],
+            "original_source_locations": [
+                "html:h2[13]",
+                "html:h3[14]",
+                "html:p[15]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Carbohydrates]\nCarbohydrates provide the primary energy source for the body. The amount of carbohydrate in the diet can vary and although low and very low carbohydrate diets are used to treat certain conditions, for most people a variety of unrefined carbohydrates should represent a significant portion of the diet, approximately 45–75% of total daily energy.",
+            "character_count": 408,
+            "word_count": 64,
+            "estimated_token_count": 107,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "d94847338d9a1580d8c77d9e27676a29b1996b44e22873c12902a3b84e3c43b6",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0006_9b81a46b",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0003_be8c2c41",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Carbohydrates"
+            ],
+            "chunk_index": 6,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0014"
+            ],
+            "original_source_locations": [
+                "html:ul[16]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Carbohydrates]\n- Carbohydrates in the diet should come primarily from whole grains, vegetables, fruits and pulses. Examples of whole grains include unprocessed maize, millet, oats, wheat and brown rice. Examples of pulses include lentils, chickpeas, beans, and dried peas.\n- Fresh fruit and vegetables are great choices but frozen and canned are also good, provided they don’t have added sugars or excess sodium. While fruit juice can be consumed, most varieties including those without added sugars contain significant amounts of free sugars, the consumption of which should be limited.\n- Everyone older than 10 years of age should aim for at least 400 grams of fruits and vegetables per day, with lesser amounts for children under 10: at least 250 or 350 grams for children 2–5 or 6–9 years of age, respectively.",
+            "character_count": 862,
+            "word_count": 141,
+            "estimated_token_count": 219,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "fde4a617b859a26d699ed50b136bd20563ff6c82df261f5de0380206304b3ece",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0007_05ada9eb",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0003_be8c2c41",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Carbohydrates"
+            ],
+            "chunk_index": 7,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0015"
+            ],
+            "original_source_locations": [
+                "html:p[17]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Carbohydrates]\nEveryone older than 10 years of age should also aim for a daily intake of at least 25 grams of naturally-occurring dietary fibre as found in foods, with lesser amounts for children under 10: at least 15 or 21 grams for children 2–5 or 6–9 years of age, respectively.",
+            "character_count": 329,
+            "word_count": 59,
+            "estimated_token_count": 90,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "3d4171cb4934942d5b93ce91a1e7de5e78442db20219d8c9d9923bbbf36f2dba",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0008_3c730934",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0004_14f8ac7e",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Sugars"
+            ],
+            "chunk_index": 8,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0016",
+                "who_healthy_diet_blk_0017"
+            ],
+            "original_source_locations": [
+                "html:h3[18]",
+                "html:ul[19]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Sugars]\n- The consumption of free sugars should be limited to less than 10% of total daily energy intake, which is equivalent to 50 g (or about 12 level teaspoons) for a person of healthy body weight consuming about 2000 calories per day. Limiting further to 5% or less of total daily energy intake may provide additional health benefits.\n- Consumption of free sugars should be limited throughout the life course. Free sugars include monosaccharides and disaccharides (e.g. sucrose, fructose, glucose) added to foods and beverages by the manufacturer, cook or consumer, and sugars naturally present in honey, syrups, fruit juices and fruit juice concentrates.",
+            "character_count": 707,
+            "word_count": 114,
+            "estimated_token_count": 182,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "1b7ed0dea3035c20c33d9b42ac71a900123377e3e2e138863479308e504223a4",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0009_6739e7be",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0004_14f8ac7e",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Sugars"
+            ],
+            "chunk_index": 9,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0016",
+                "who_healthy_diet_blk_0017"
+            ],
+            "original_source_locations": [
+                "html:h3[18]",
+                "html:ul[19]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Sugars]\n- Reducing consumption of free sugars (and maintaining low levels of intake) should be accomplished without the use of non-sugar sweeteners. Examples of common non-sugar sweeteners include acesulfame K, aspartame, advantame, cyclamates, neotame, saccharin, sucralose, stevia and stevia derivatives.",
+            "character_count": 354,
+            "word_count": 49,
+            "estimated_token_count": 98,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "83d68242319eed199b2de1b6386c0a23a95aa61df084ab7b78e71ae5a39de2e8",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0010_2784f33e",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0005_2f88a517",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Fats"
+            ],
+            "chunk_index": 10,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0018",
+                "who_healthy_diet_blk_0019"
+            ],
+            "original_source_locations": [
+                "html:h3[20]",
+                "html:p[21]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Fats]\nFat is an essential nutrient for proper functioning of cells in the body, and two fatty acids – linoleic acid and α-linolenic acid – can only be obtained from the diet. Therefore, in adults, a minimum of 15% of the energy consumed per day should be from fat, up to 30% of total daily calories or more as described below.",
+            "character_count": 374,
+            "word_count": 70,
+            "estimated_token_count": 104,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "95b0a251784b88a5bfbab6f87a141f82b1b1563a8669e5327a6c8094855a99f5",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0011_b321b7b4",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0005_2f88a517",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Fats"
+            ],
+            "chunk_index": 11,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0020"
+            ],
+            "original_source_locations": [
+                "html:ul[22]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Fats]\n- For adults, limiting the amount of total fat in the diet to 30% or less of total daily energy intake may help to prevent unhealthy weight gain in the adult population. Children have unique energy requirements for optimal growth and development throughout childhood and adolescence and therefore higher total fat intakes may also be acceptable.",
+            "character_count": 399,
+            "word_count": 66,
+            "estimated_token_count": 98,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "49e619778cdf7f151e48deb81dddd77f011cc3e3e76f5c7d8419063130699839",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0012_b1acc265",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0005_2f88a517",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Fats"
+            ],
+            "chunk_index": 12,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0020"
+            ],
+            "original_source_locations": [
+                "html:ul[22]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Fats]\n- The quality of dietary fat is important. Unsaturated fat (found in fish, avocado and nuts, and in sunflower, soybean, canola and olive oils) is preferable to saturated fat (found in fatty meat, butter, palm and coconut oil, cream, cheese, ghee and lard) and trans fat of all kinds, including both industrially-produced trans fat (found in baked and fried foods, and pre-packaged snacks and foods, such as frozen pizza, pies, cookies, biscuits, wafers, and cooking oils and spreads) and ruminant trans fat (found in meat and dairy foods from ruminant animals, such as cows, sheep, goats and camels).",
+            "character_count": 654,
+            "word_count": 108,
+            "estimated_token_count": 175,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "8e4a7f070f22b36eecfc4bcd53902f87f4bf952d71d757436acfe51eaeb3dc8e",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0013_c61e40bd",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0005_2f88a517",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Fats"
+            ],
+            "chunk_index": 13,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0020"
+            ],
+            "original_source_locations": [
+                "html:ul[22]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Fats]\n- No more than 10% of total energy intake should come from saturated fat and no more than 1% of total energy from trans fat of any type. Lower intakes of saturated and trans fat may have additional health benefits. Saturated and trans fat can be replaced with polyunsaturated fat or monounsaturated fat from plant sources. Saturated fat can also be replaced by carbohydrates from foods containing naturally-occurring dietary fibre, such as whole grains, fruits, vegetables and pulses. In particular, industrially-produced trans fats are not part of a healthy diet and should be avoided.",
+            "character_count": 640,
+            "word_count": 104,
+            "estimated_token_count": 164,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "55b6295ba7632e8892391da9a1fdd6cc4148768dd9186a292d51ee32668dd955",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0014_586fe1a0",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0005_2f88a517",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Fats"
+            ],
+            "chunk_index": 14,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0020"
+            ],
+            "original_source_locations": [
+                "html:ul[22]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Fats]\n- Fat intake, especially saturated and trans fat, can be reduced by: steaming or boiling instead of frying when cooking; replacing butter, lard and ghee with oils rich in polyunsaturated fat, such as soybean, canola (rapeseed), corn, safflower and sunflower oils; eating reduced-fat dairy foods and lean meats, or trimming visible fat from meat; and limiting the consumption of baked and fried foods, and pre-packaged snacks and foods (e.g. doughnuts, cakes, pies, cookies, biscuits and wafers) that contain industrially-produced trans fat.",
+            "character_count": 594,
+            "word_count": 91,
+            "estimated_token_count": 162,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "59f4f9131fb8e5d9702ab80024c56c8b5e72b1504fd5ba0ce6765ec651a13768",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0015_b21ce748",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0006_570d8695",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Protein"
+            ],
+            "chunk_index": 15,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0021",
+                "who_healthy_diet_blk_0022"
+            ],
+            "original_source_locations": [
+                "html:h3[23]",
+                "html:p[24]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Protein]\nProteins provide the building blocks for many of the structural elements of the body, such as muscle, as well as functional molecules such as hormones and enzymes. Protein intake at 10–15% of total daily energy intake is generally sufficient to meet the needs of adults (approximately 50–75 grams for a person of healthy body weight consuming about 2000 calories per day).",
+            "character_count": 429,
+            "word_count": 71,
+            "estimated_token_count": 115,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "624792093948f1c666afa7992a1697041c72e55a4bd3a8da48bc822b6368bebd",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0016_4b7376e3",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0006_570d8695",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Protein"
+            ],
+            "chunk_index": 16,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0023"
+            ],
+            "original_source_locations": [
+                "html:ul[25]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Protein]\n- Protein intake may be greater than 15% of total daily energy intake during adolescence, and for athletes, body builders and others actively building and/or maintaining significant amounts of muscle mass. Consuming excessive amounts of protein, however, can place a metabolic burden on the body, particularly the kidneys.\n- Protein can come from a mix of animal and plant sources. Protein digestibility and quality should also be considered, particularly in childhood and adolescence. In some contexts, switching to more plant-based sources of protein may be preferable to decrease risk of diet-related noncommunicable diseases in adults. In other contexts, consumption of animal source foods is still important to favour nutrient intakes, particularly in children and pregnant/lactating women.",
+            "character_count": 852,
+            "word_count": 126,
+            "estimated_token_count": 222,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "a91d152fc2b4fadb5d75bb9ff64b6e635fc1711c5ce718d0be4265735bb2256f",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0017_ac6dfe07",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0007_9e71a51c",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Salt/sodium and potassium"
+            ],
+            "chunk_index": 17,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0024",
+                "who_healthy_diet_blk_0025"
+            ],
+            "original_source_locations": [
+                "html:h3[26]",
+                "html:p[27]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Salt/sodium and potassium]\nSodium and potassium are essential minerals but high intake of sodium (salt) is associated with increased blood pressure which can lead to cardiovascular disease. Salt intake is high in many parts of the world and people are often unaware of the amount of salt they consume. Potassium can mitigate the negative effects of elevated sodium consumption on blood pressure.",
+            "character_count": 443,
+            "word_count": 71,
+            "estimated_token_count": 110,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "07c588671078a8c7cd924da135e8759a85ecdad1314f93a6d547e2a1fa22d474",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0018_1d766b6f",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0007_9e71a51c",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Salt/sodium and potassium"
+            ],
+            "chunk_index": 18,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0026"
+            ],
+            "original_source_locations": [
+                "html:ul[28]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Salt/sodium and potassium]\n- In many countries, most salt comes from processed foods (e.g. ready meals; processed meats such as bacon, ham and salami; cheese; and salty snacks) or from foods consumed frequently in large amounts (e.g. bread). Salt is also added to foods during cooking (e.g. bouillon, stock cubes, soy sauce and fish sauce) or at the point of consumption (e.g. table salt).\n- In adults, salt intake should be limited to less than 5 grams per day (2 grams per day sodium). For children the maximum amount of sodium is less and needs to be estimated based on energy intake.\n- Salt intake can be reduced by limiting the amount of salt and high-sodium condiments (e.g. soy sauce, fish sauce and bouillon) when cooking and preparing foods; not having salt or high-sodium sauces on the table; limiting the consumption of salty snacks; and choosing products with lower sodium content.",
+            "character_count": 941,
+            "word_count": 160,
+            "estimated_token_count": 250,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "0e9abbead772422fa5a9b4dcfce810bb98f65bfd8df35a5ed4fbd68cdf33a954",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0019_7777840b",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0007_9e71a51c",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Salt/sodium and potassium"
+            ],
+            "chunk_index": 19,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0026"
+            ],
+            "original_source_locations": [
+                "html:ul[28]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Salt/sodium and potassium]\n- A potassium intake of at least 90 mmol/day (3510 mg/day) for adults may be beneficial. For children the amount of potassium is less and needs to be estimated based on energy intake. Intake of potassium can be increased by consuming fresh fruit and vegetables.\n- Lower-sodium salt substitutes (LSSS), in which a proportion of the sodium is typically replaced with potassium, are alternatives to regular table salt.. These products can contribute to reducing sodium intake in people not at risk of hyperkalaemia (elevated potassium levels in the blood), especially in populations where discretionary salt is a major source of sodium intake and can therefore help reduce cardiovascular disease through both lower sodium intake and higher potassium intake. WHO recommends this intervention for settings where health systems have the capacity to detect promptly and manage potential cases of kidney disease.",
+            "character_count": 979,
+            "word_count": 152,
+            "estimated_token_count": 250,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "d68a968ac55a9faab1dc89287e1bbf289ead111259f11fe33f92f25c8a7f8a4c",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0020_5b1fc6c5",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0008_96c1ffd4",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Vitamins and minerals (micronutrients)"
+            ],
+            "chunk_index": 20,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0027",
+                "who_healthy_diet_blk_0028"
+            ],
+            "original_source_locations": [
+                "html:h3[29]",
+                "html:p[30]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Vitamins and minerals (micronutrients)]\nMicronutrients are essential vitamins and minerals – there are about 30 in total, including 13 vitamins (such as A, B-complex, C, D, E, and K) and 16 minerals (like iron, iodine, zinc, and calcium) – that the body needs in small amounts for proper growth and health. Deficiencies in these nutrients can lead to serious health issues, from anaemia and scurvy to cognitive impairment and neural tube defects. Globally, micronutrient deficiencies are highly prevalent: more than half of children under five and over two‑thirds of non‑pregnant women of reproductive age are deficient in at least one key micronutrient (typically iron, zinc, vitamin A, or folate).",
+            "character_count": 747,
+            "word_count": 118,
+            "estimated_token_count": 209,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "f521d6f81dce1e8e3c2d688b4f34d405277473a19d3f501526ac6e8992a38cb2",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0021_ab84d4d3",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0008_96c1ffd4",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Vitamins and minerals (micronutrients)"
+            ],
+            "chunk_index": 21,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0029"
+            ],
+            "original_source_locations": [
+                "html:ul[31]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Vitamins and minerals (micronutrients)]\n- Encourage a diet with a wide variety of nutrient‑dense foods, including fruits, vegetables, whole grains, legumes, nuts, seeds, and lean animal‑source foods, to ensure adequate intake of key vitamins and minerals.\n- Promote the consumption of micronutrient‑rich foods regularly – for example, beans or lean meats to support iron intake; dark‑green leafy vegetables to improve vitamin A status; or iodized salt to avoid iodine deficiency.\n- In countries where micronutrient deficiencies are highly prevalent (20% or higher), integrate large‑scale food fortification into national public health strategies by fortifying widely-consumed staples and condiments – such as flour, rice, oil, salt, or sugar – with key micronutrients (e.g., iron, folic acid, vitamin A, iodine, and zinc).",
+            "character_count": 870,
+            "word_count": 128,
+            "estimated_token_count": 248,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "ec979e0b63457d1363e58bdede761bf3abad3d204d355f3463ac4388e116c8cc",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0022_28425242",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0009_4d2feb5b",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Foods"
+            ],
+            "chunk_index": 22,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0030",
+                "who_healthy_diet_blk_0031",
+                "who_healthy_diet_blk_0032"
+            ],
+            "original_source_locations": [
+                "html:h3[32]",
+                "html:p[33]",
+                "html:p[34]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > Foods]\nA wide variety of foods, including a variety of fruits, vegetables, pulses, wholegrains and lean sources of protein, help ensure a healthy diet. Diverse diets, based on a wide variety of foods, between and within food groups, are associated with a greater likelihood of meeting vitamin and mineral requirements and reduced risk of diet-related noncommunicable diseases. For many adults, a shift towards more plant-based sources of protein may bring health benefits, particularly when the shift is away from red meat. Foods high in unhealthy fats, free sugars and sodium should be limited.\n\nAdditionally, diets containing significant amounts of highly processed foods, which are often high in sodium, sugar or unhealthy fats, are associated with negative health outcomes.",
+            "character_count": 825,
+            "word_count": 127,
+            "estimated_token_count": 210,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "40f06ff11aa5f6bb6c15a16e8cbb3009ecd7830953b6e65daf8e34a88afd2662",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0023_631c3875",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0010_c1259d74",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "For infants and young children"
+            ],
+            "chunk_index": 23,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0033",
+                "who_healthy_diet_blk_0034"
+            ],
+            "original_source_locations": [
+                "html:h3[35]",
+                "html:p[36]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > For infants and young children]\nIn the first 2 years of a child’s life, optimal nutrition fosters healthy growth and improves cognitive development. It also reduces the risk of becoming overweight or obese and developing NCDs later in life.",
+            "character_count": 288,
+            "word_count": 48,
+            "estimated_token_count": 77,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "b7d90a0d31e47f740a4d0f3142c11c514d4233eb128bf78b9c0eb75c1b006b03",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0024_dcd2f4f5",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0010_c1259d74",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "For infants and young children"
+            ],
+            "chunk_index": 24,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0035",
+                "who_healthy_diet_blk_0036"
+            ],
+            "original_source_locations": [
+                "html:p[37]",
+                "html:ul[38]"
+            ],
+            "chunk_text": "[Healthy diet > WHO guidance on healthy diets > For infants and young children]\nIt also reduces the risk of becoming overweight or obese and developing NCDs later in life.\n\nAdvice on a healthy diet for infants and children is similar to that for adults, but the following elements are also important:\n- infants should be breastfed exclusively during the first 6 months of life;\n- infants should be breastfed continuously until 2 years of age and beyond;\n- from 6 months of age, breast milk should be complemented with a variety of adequate, safe and nutrient-dense foods. Salt and sugars should not be added to complementary foods;\n- infants and young children of 6–23 months of age should consume a diverse diet that includes animal source foods, such as meat, fish, or eggs, as well as fruits and vegetables;\n- consumption of starchy staple foods should be minimized; and\n- foods high in sugar, salt and trans fats as well as sweet beverages should be avoided.",
+            "character_count": 962,
+            "word_count": 167,
+            "estimated_token_count": 244,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "who_healthy_diet_chk_0023_631c3875",
+                "overlap_estimated_tokens": 23,
+                "overlap_preview": "It also reduces the risk of becoming overweight or obese and developing NCDs later in life."
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "8f327a098c23dd7ceb8231998e2b699661e2c2f03d39d60f738b329c15d25875",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0025_eaff940d",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0011_fa8678b9",
+            "heading_path": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "chunk_index": 25,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0037",
+                "who_healthy_diet_blk_0038"
+            ],
+            "original_source_locations": [
+                "html:h2[39]",
+                "html:p[40]"
+            ],
+            "chunk_text": "[Healthy diet > How to promote healthy diets]\nDiet evolves over time, being influenced by many social and economic factors that interact in a complex manner to shape individual dietary patterns. These factors include income, food prices (which will affect the availability and affordability of healthy foods), individual preferences and beliefs, cultural traditions, and geographical and environmental aspects (including climate change). Therefore, creating a healthy food environment – that promotes a diversified, balanced and healthy diet – requires the involvement of multiple sectors and stakeholders, including government, and the public and private sectors.",
+            "character_count": 664,
+            "word_count": 93,
+            "estimated_token_count": 176,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "6a2293c3845816666c693eec469c9ad4917b0a4a108cd1a0bbbc66ee15a8ee5c",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0026_55aace83",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0011_fa8678b9",
+            "heading_path": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "chunk_index": 26,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0039",
+                "who_healthy_diet_blk_0040"
+            ],
+            "original_source_locations": [
+                "html:p[41]",
+                "html:ul[42]"
+            ],
+            "chunk_text": "[Healthy diet > How to promote healthy diets]\nGovernments have a central role in creating a healthy food environment that enables people to adopt and maintain healthy dietary practices. Evidence-based, cost-effective and other recommended actions by policy-makers to create a healthy food environment include the following:\n- creating coherence in national policies and investment plans – including health, food and agricultural, education, fiscal and trade policies – to promote a healthy diet and protect public health through:\n- increasing incentives (e.g. through subsidies) for producers and retailers to grow, use and sell fresh fruit and vegetables;\n- establishing taxes and reducing incentives for the food industry to decrease production of processed foods containing high levels of saturated fat, trans fat, free sugars and salt/sodium;",
+            "character_count": 846,
+            "word_count": 124,
+            "estimated_token_count": 227,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "56e96abe3a213de2b869e49539e65c602461af300a6130b9cbc759abd8caeaa9",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0027_57a4a87c",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0011_fa8678b9",
+            "heading_path": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "chunk_index": 27,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0039",
+                "who_healthy_diet_blk_0040"
+            ],
+            "original_source_locations": [
+                "html:p[41]",
+                "html:ul[42]"
+            ],
+            "chunk_text": "[Healthy diet > How to promote healthy diets]\nGovernments have a central role in creating a healthy food environment that enables people to adopt and maintain healthy dietary practices. Evidence-based, cost-effective and other recommended actions by policy-makers to create a healthy food environment include the following:\n- encouraging reformulation of food products to reduce the contents of saturated fat, trans fat, free sugars and salt/sodium, with the goal of eliminating industrially-produced trans fat;\n- implementing mandatory instruments to protect children from the harmful impact of food marketing;\n- establishing standards to foster healthy dietary practices through ensuring the availability of healthy, nutritious, safe and affordable foods in pre-schools, schools, other public institutions and the workplace; and",
+            "character_count": 830,
+            "word_count": 116,
+            "estimated_token_count": 219,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "338f81cf0e471a7fe9b943b9d0be5cd8d49a88cffd2f6e2a1e30306ef06aa38b",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0028_85cd4f75",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0011_fa8678b9",
+            "heading_path": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "chunk_index": 28,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0039",
+                "who_healthy_diet_blk_0040"
+            ],
+            "original_source_locations": [
+                "html:p[41]",
+                "html:ul[42]"
+            ],
+            "chunk_text": "[Healthy diet > How to promote healthy diets]\nGovernments have a central role in creating a healthy food environment that enables people to adopt and maintain healthy dietary practices. Evidence-based, cost-effective and other recommended actions by policy-makers to create a healthy food environment include the following:\n- encouraging transnational, national and local food services and catering outlets to improve the nutritional quality of their foods – ensuring the availability and affordability of healthy options – and to review portion sizes and pricing;",
+            "character_count": 564,
+            "word_count": 82,
+            "estimated_token_count": 148,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "4a005f7f251e9a274b9171bdd98183a3d345198c0ff8b8422b1b9a0e84716559",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0029_a5b8122c",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0011_fa8678b9",
+            "heading_path": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "chunk_index": 29,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0041"
+            ],
+            "original_source_locations": [
+                "html:ul[43]"
+            ],
+            "chunk_text": "[Healthy diet > How to promote healthy diets]\n- encouraging consumer demand for healthy foods and meals through:\n- promoting consumer awareness of a healthy diet;\n- developing school policies and programmes that encourage and enable children to adopt and maintain a healthy diet;\n- nudging interventions that deliberately adjust the choice architecture and the context within which consumers make dietary decisions, including how options are presented, placed and priced;\n- educating children, adolescents and adults about nutrition and healthy dietary practices;\n- encouraging culinary skills, including in children through schools;\n- supporting point-of-sale information, including through nutrition labelling that ensures accurate, standardized and comprehensible information on nutrient contents in foods (in line with the Codex Alimentarius Commission guidelines);",
+            "character_count": 869,
+            "word_count": 119,
+            "estimated_token_count": 230,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "5d6b51c2ed8e4f8f2ca1c53e133a7e8e119143a3a69168b8718b6ddc103a2e03",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0030_b02a894a",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0011_fa8678b9",
+            "heading_path": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "chunk_index": 30,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0041"
+            ],
+            "original_source_locations": [
+                "html:ul[43]"
+            ],
+            "chunk_text": "[Healthy diet > How to promote healthy diets]\n- implementing interpretive front-of-pack labelling to facilitate consumer understanding; and\n- providing nutrition and dietary counselling at primary health-care facilities;",
+            "character_count": 220,
+            "word_count": 28,
+            "estimated_token_count": 63,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "e8642e2380e30dcd544ed0f117d873d0819ca59a648c05b31f2fcf9ad502fe5f",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0031_c70c66e6",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0011_fa8678b9",
+            "heading_path": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "chunk_index": 31,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0042"
+            ],
+            "original_source_locations": [
+                "html:ul[44]"
+            ],
+            "chunk_text": "[Healthy diet > How to promote healthy diets]\n- promoting appropriate infant and young child feeding practices through:\n- implementing the International Code of Marketing of Breast-milk Substitutes and subsequent relevant World Health Assembly resolutions;\n- implementing policies and practices to promote protection of working mothers;\n- ensuring access to quality counselling on infant and young child feeding during pregnancy and the first two years of life; and\n- promoting, protecting and supporting breastfeeding in health services and the community, including through the Baby-friendly Hospital Initiative.",
+            "character_count": 613,
+            "word_count": 86,
+            "estimated_token_count": 161,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "d6077d547e06a52e781edaa1ea64fa92e76de1d698fa6cb38d20ff133bee9b90",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0032_b04962b4",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0012_42abbaf7",
+            "heading_path": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "chunk_index": 32,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0043",
+                "who_healthy_diet_blk_0044",
+                "who_healthy_diet_blk_0045",
+                "who_healthy_diet_blk_0046"
+            ],
+            "original_source_locations": [
+                "html:h2[45]",
+                "html:p[46]",
+                "html:p[47]",
+                "html:ul[48]"
+            ],
+            "chunk_text": "[Healthy diet > WHO response]\nWHO’s work to improve diets and nutrition is rooted in mandates from its Member States through resolutions of the World Health Assembly (WHA) and the United Nations General Assembly (UNGA). Momentum started with the WHO Global Strategy on Diet, Physical Activity and Health in 2004, which called for coordinated action across governments, civil society, the private sector and WHO to promote healthy diets and physical activity.\n\nOver time, further resolutions, including the Comprehensive implementation plan on maternal, infant and young child nutrition and its global targets, have shaped WHO’s work around three core areas:\n- target‑focused action;\n- protecting people from harmful dietary components and commercial practices; and\n- multisectoral action across systems.",
+            "character_count": 803,
+            "word_count": 118,
+            "estimated_token_count": 206,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "b32cbe057d4918ce7c272f7422f44b44de36ec8e08c59832cc0939957c33562c",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0033_575089d4",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0012_42abbaf7",
+            "heading_path": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "chunk_index": 33,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0047",
+                "who_healthy_diet_blk_0048"
+            ],
+            "original_source_locations": [
+                "html:p[49]",
+                "html:p[50]"
+            ],
+            "chunk_text": "[Healthy diet > WHO response]\nTogether, these resolutions require WHO to support all countries in ensuring that everyone, everywhere, can access healthy, safe and affordable diets throughout life.\n\n1. Building the evidence: guidelines, standards and tools To fulfil these mandates, WHO turns nutrition science into practical, evidence‑based guidance. WHO has produced more than 15 guidelines over the last decade, including recommendations on reducing salt, sugars and unhealthy fats; eliminating industrially produced trans fats; improving complementary feeding; and supporting breastfeeding, among others.",
+            "character_count": 607,
+            "word_count": 81,
+            "estimated_token_count": 163,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "2c00c3a47901387d01255764d87b5cb0a76dfdd4ed21a91f13132785be8a1884",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0034_b83f4e0a",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0012_42abbaf7",
+            "heading_path": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "chunk_index": 34,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0049"
+            ],
+            "original_source_locations": [
+                "html:p[51]"
+            ],
+            "chunk_text": "[Healthy diet > WHO response]\n2. Supporting action: turning evidence into impact WHO supports countries in implementing these policies through multiple initiatives. The REPLACE action package offers a roadmap to eliminate industrial trans fats and has already helped protect more than 50% of the global population. WHO also co‑leads major global efforts – including the Global Action Plan on Child Wasting, the Framework to Accelerate Anaemia Reduction and the Acceleration Plan to Stop Obesity – to support countries in developing national roadmaps and strengthening primary health‑care services",
+            "character_count": 596,
+            "word_count": 87,
+            "estimated_token_count": 156,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "685cf65a00b050031c22b9d46e1e8f6ea621ea5628dbe114c94c956de7626e0a",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0035_f3158d99",
+            "source_id": "who_healthy_diet",
+            "organization_id": "who",
+            "document_title": "Healthy diet",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+            "document_version": "official-web-edition",
+            "publication_date": "2026-01-26",
+            "last_updated_date": "2026-01-26",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "ncd_prevention"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_healthy_diet_sec_0012_42abbaf7",
+            "heading_path": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "chunk_index": 35,
+            "original_block_ids": [
+                "who_healthy_diet_blk_0050"
+            ],
+            "original_source_locations": [
+                "html:p[52]"
+            ],
+            "chunk_text": "[Healthy diet > WHO response]\n3. Monitoring progress: data for accountability WHO collaborates with FAO, UNICEF and academic partners to strengthen global monitoring of dietary patterns and food‑policy implementation. WHO uses low‑burden tools and standardized metrics to assess dietary intake at population level, enabling more frequent and comparable data collection . WHO also maintains the Global Database for Food and Nutrition Actions (GIFNA), which tracks more than 3100 food and nutrition policies worldwide, helping monitor progress and identify policy gaps.",
+            "character_count": 567,
+            "word_count": 80,
+            "estimated_token_count": 147,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+            "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+            "chunk_sha256": "36d41f3c9237372465291a2148a7a70d42928c3fb53c4ae3ba3822512ab5603f",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

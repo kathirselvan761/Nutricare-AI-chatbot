@@ -1,0 +1,322 @@
+{
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-12-17T02:00:45.476704+00:00",
+    "review_classification": "TECHNICAL_EXTRACTION_COMPARISON_ONLY",
+    "clinical_review_performed": false,
+    "organizations_compared": [
+        "who",
+        "niddk",
+        "cdc",
+        "medlineplus",
+        "nhs"
+    ],
+    "samples": [
+        {
+            "organization_id": "who",
+            "source_id": "who_healthy_diet",
+            "document_title": "Healthy diet",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "quality_status": "PASS",
+            "raw_file_path": "raw/who_healthy_diet.html",
+            "output_file": "processed/candidate_review/who_healthy_diet.json",
+            "attribution_preserved": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+            "sample_headings": [
+                "Key facts",
+                "Overview",
+                "WHO guidance on healthy diets",
+                "Carbohydrates",
+                "Sugars",
+                "Fats"
+            ],
+            "sample_excerpts": [
+                {
+                    "block_id": "who_healthy_diet_blk_0001",
+                    "block_type": "note",
+                    "source_location": "html:.sf-item-header-wrapper .timestamp",
+                    "excerpt": "26 January 2026"
+                },
+                {
+                    "block_id": "who_healthy_diet_blk_0003",
+                    "block_type": "unordered_list",
+                    "source_location": "html:ul[3]",
+                    "excerpt": "Diet plays a critical role in shaping the health and well-being of both individuals and populations, and unhealthy diets are a major risk factor for disease and disability.\nHealthy"
+                },
+                {
+                    "block_id": "who_healthy_diet_blk_0005",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[7]",
+                    "excerpt": "Consuming a healthy diet throughout the life-course helps to prevent malnutrition in all its forms as well as a range of noncommunicable diseases (NCDs) and conditions."
+                },
+                {
+                    "block_id": "who_healthy_diet_blk_0006",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[8]",
+                    "excerpt": "However, change in food production and food systems, rapid urbanization and changing lifestyles have led to a shift in dietary patterns. People are now consuming more highly proces"
+                }
+            ],
+            "statistics": {
+                "raw_file_size_bytes": 236923,
+                "extracted_char_count": 19952,
+                "extracted_word_count": 3002,
+                "heading_count": 14,
+                "paragraph_count": 23,
+                "list_count": 13,
+                "table_count": 0,
+                "warning_count": 1,
+                "reference_count": 0,
+                "footnote_count": 0,
+                "content_block_count": 51,
+                "page_count": null,
+                "extraction_duration_seconds": 0.969,
+                "extraction_warning_count": 0
+            },
+            "warnings": []
+        },
+        {
+            "organization_id": "niddk",
+            "source_id": "niddk_diabetes_living",
+            "document_title": "Healthy Living with Diabetes",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "quality_status": "REVIEW_REQUIRED",
+            "raw_file_path": "raw/niddk_diabetes_living.html",
+            "output_file": "processed/candidate_review/niddk_diabetes_living.json",
+            "attribution_preserved": "Source: National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), NIH.",
+            "sample_headings": [
+                "How can I plan what to eat or drink when I have diabetes?",
+                "Choose healthy foods and drinks",
+                "Find the best times to eat or drink",
+                "Plan how much to eat or drink",
+                "Carb counting",
+                "Plate method"
+            ],
+            "sample_excerpts": [
+                {
+                    "block_id": "niddk_diabetes_living_blk_0001",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[3]",
+                    "excerpt": "Healthy living is a way to manage diabetes . To have a healthy lifestyle, take steps now to plan healthy meals and snacks, do physical activities, get enough sleep, and quit smokin"
+                },
+                {
+                    "block_id": "niddk_diabetes_living_blk_0002",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[4]",
+                    "excerpt": "Healthy living may help keep your body’s blood pressure , cholesterol , and blood glucose level, also called blood sugar level, in the range your primary health care professional r"
+                },
+                {
+                    "block_id": "niddk_diabetes_living_blk_0003",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[5]",
+                    "excerpt": "Making lifestyle changes can be hard, but starting with small changes and building from there may benefit your health. You may want to get help from family, loved ones, friends, an"
+                },
+                {
+                    "block_id": "niddk_diabetes_living_blk_0005",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[7]",
+                    "excerpt": "What you choose to eat, how much you eat, and when you eat are parts of a meal plan. Having healthy foods and drinks can help keep your blood glucose, blood pressure, and cholester"
+                }
+            ],
+            "statistics": {
+                "raw_file_size_bytes": 72002,
+                "extracted_char_count": 18007,
+                "extracted_word_count": 3025,
+                "heading_count": 25,
+                "paragraph_count": 58,
+                "list_count": 8,
+                "table_count": 0,
+                "warning_count": 2,
+                "reference_count": 3,
+                "footnote_count": 0,
+                "content_block_count": 96,
+                "page_count": null,
+                "extraction_duration_seconds": 0.687,
+                "extraction_warning_count": 1
+            },
+            "warnings": [
+                "Missing exact publication_date and/or document_version in upstream source metadata."
+            ]
+        },
+        {
+            "organization_id": "cdc",
+            "source_id": "cdc_healthy_eating",
+            "document_title": "Tips for Healthy Eating for a Healthy Weight",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "quality_status": "PASS",
+            "raw_file_path": "raw/cdc_healthy_eating.html",
+            "output_file": "processed/candidate_review/cdc_healthy_eating.json",
+            "attribution_preserved": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "sample_headings": [
+                "Key points",
+                "Why it's important",
+                "Vegetables",
+                "Fruits",
+                "Protein foods",
+                "Dairy with no added sugars"
+            ],
+            "sample_excerpts": [
+                {
+                    "block_id": "cdc_healthy_eating_blk_0002",
+                    "block_type": "unordered_list",
+                    "source_location": "html:ul[4]",
+                    "excerpt": "An eating plan that helps promote health and manage weight includes a variety of nutrient-dense foods.\nHealthy eating patterns can help lower the risk for serious health problems."
+                },
+                {
+                    "block_id": "cdc_healthy_eating_blk_0004",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[15]",
+                    "excerpt": "People with healthy eating patterns live longer and are at lower risk for serious health problems such as heart disease, type 2 diabetes, and obesity. For people with chronic disea"
+                },
+                {
+                    "block_id": "cdc_healthy_eating_blk_0005",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[16]",
+                    "excerpt": "According to the Dietary Guidelines for Americans , a healthy eating plan:"
+                },
+                {
+                    "block_id": "cdc_healthy_eating_blk_0006",
+                    "block_type": "unordered_list",
+                    "source_location": "html:ul[17]",
+                    "excerpt": "Emphasizes vegetables, fruits, protein, diary without added sugars, healthy fats, and whole grains.\nIncludes healthful protein options, such as seafood, meats, poultry, eggs, legum"
+                }
+            ],
+            "statistics": {
+                "raw_file_size_bytes": 53138,
+                "extracted_char_count": 3039,
+                "extracted_word_count": 486,
+                "heading_count": 9,
+                "paragraph_count": 14,
+                "list_count": 2,
+                "table_count": 0,
+                "warning_count": 2,
+                "reference_count": 0,
+                "footnote_count": 0,
+                "content_block_count": 27,
+                "page_count": null,
+                "extraction_duration_seconds": 0.468,
+                "extraction_warning_count": 0
+            },
+            "warnings": []
+        },
+        {
+            "organization_id": "medlineplus",
+            "source_id": "medlineplus_cholesterol",
+            "document_title": "Cholesterol",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "quality_status": "PASS",
+            "raw_file_path": "raw/medlineplus_cholesterol.html",
+            "output_file": "processed/candidate_review/medlineplus_cholesterol.json",
+            "attribution_preserved": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "sample_headings": [
+                "What is cholesterol?",
+                "What are HDL, LDL, and VLDL?",
+                "What causes high cholesterol?",
+                "What can raise my risk of high cholesterol?",
+                "What other health problems can high cholesterol cause?",
+                "How is high cholesterol diagnosed?"
+            ],
+            "sample_excerpts": [
+                {
+                    "block_id": "medlineplus_cholesterol_blk_0001",
+                    "block_type": "note",
+                    "source_location": "html:#mplus-content article .page-info .alsocalled",
+                    "excerpt": "Also called: Hypercholesterolemia, Hyperlipidemia, Hyperlipoproteinemia"
+                },
+                {
+                    "block_id": "medlineplus_cholesterol_blk_0003",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[2]",
+                    "excerpt": "Cholesterol is a waxy, fat-like substance that's found in all the cells in your body. Your body needs some cholesterol to make hormones , vitamin D , and substances that help you d"
+                },
+                {
+                    "block_id": "medlineplus_cholesterol_blk_0004",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[3]",
+                    "excerpt": "If you have too much cholesterol in your blood, it can combine with other substances in the blood to form plaque. Plaque sticks to the walls of your arteries. This buildup of plaqu"
+                },
+                {
+                    "block_id": "medlineplus_cholesterol_blk_0006",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[5]",
+                    "excerpt": "HDL, LDL, and VLDL are lipoproteins. They are a combination of fat (lipid) and protein. The lipids need to be attached to the proteins so they can move through the blood. Different"
+                }
+            ],
+            "statistics": {
+                "raw_file_size_bytes": 137532,
+                "extracted_char_count": 6492,
+                "extracted_word_count": 1071,
+                "heading_count": 8,
+                "paragraph_count": 15,
+                "list_count": 7,
+                "table_count": 0,
+                "warning_count": 1,
+                "reference_count": 0,
+                "footnote_count": 0,
+                "content_block_count": 31,
+                "page_count": null,
+                "extraction_duration_seconds": 0.344,
+                "extraction_warning_count": 0
+            },
+            "warnings": []
+        },
+        {
+            "organization_id": "nhs",
+            "source_id": "nhs_balanced_diet",
+            "document_title": "Eating a balanced diet",
+            "review_classification": "TECHNICAL_COMPARISON_NOT_CLINICAL_REVIEW",
+            "quality_status": "PASS",
+            "raw_file_path": "raw/nhs_balanced_diet.html",
+            "output_file": "processed/candidate_review/nhs_balanced_diet.json",
+            "attribution_preserved": "Information from the NHS website (as at 2026-12-17), licensed under the Open Government Licence v3.0.",
+            "sample_headings": [
+                "Food groups in your diet",
+                "Fruit and vegetables: are you getting your 5 A Day?",
+                "Starchy foods in your diet",
+                "Milk and dairy foods (and alternatives)",
+                "Beans, pulses, fish, eggs, meat and other proteins",
+                "Oils and spreads"
+            ],
+            "sample_excerpts": [
+                {
+                    "block_id": "nhs_balanced_diet_blk_0001",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[3]",
+                    "excerpt": "Eating a healthy, balanced diet is an important part of maintaining good health and can help you feel your best."
+                },
+                {
+                    "block_id": "nhs_balanced_diet_blk_0002",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[4]",
+                    "excerpt": "This means eating a wide variety of foods in the right proportions, and consuming the right amount of food and drink to achieve and maintain a healthy body weight."
+                },
+                {
+                    "block_id": "nhs_balanced_diet_blk_0003",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[5]",
+                    "excerpt": "This page covers healthy eating advice for the general population."
+                },
+                {
+                    "block_id": "nhs_balanced_diet_blk_0004",
+                    "block_type": "paragraph",
+                    "source_location": "html:p[6]",
+                    "excerpt": "People with special dietary needs or a medical condition should ask their doctor or a registered dietitian for advice."
+                }
+            ],
+            "statistics": {
+                "raw_file_size_bytes": 35683,
+                "extracted_char_count": 7339,
+                "extracted_word_count": 1334,
+                "heading_count": 11,
+                "paragraph_count": 58,
+                "list_count": 2,
+                "table_count": 0,
+                "warning_count": 2,
+                "reference_count": 0,
+                "footnote_count": 0,
+                "content_block_count": 73,
+                "page_count": null,
+                "extraction_duration_seconds": 0.25,
+                "extraction_warning_count": 0
+            },
+            "warnings": []
+        }
+    ]
+}

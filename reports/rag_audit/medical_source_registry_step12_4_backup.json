@@ -1,0 +1,45 @@
+{
+    "schema_version": "1.0.0",
+    "registry_purpose": "Controlled fail-closed registry tracking candidate, reviewed, and approved medical source documents for NutriCare AI offline RAG governance. No documents are pre-populated or pre-approved.",
+    "document_approval_requirements": {
+        "require_verified_organization": true,
+        "require_https_official_domain": true,
+        "require_source_authenticity_verified": true,
+        "require_license_and_usage_permission": true,
+        "require_publication_metadata": true,
+        "require_human_clinical_review": true,
+        "require_non_expired_review": true,
+        "require_local_file_sha256_integrity": true
+    },
+    "default_ingestion_restrictions": {
+        "fail_closed": true,
+        "automatic_approval_allowed": false,
+        "patient_facing_allowed": false,
+        "clinical_use_allowed": false,
+        "initial_eligible_document_count": 0
+    },
+    "planned_medical_domains": [
+        "general_nutrition",
+        "diabetes",
+        "prediabetes",
+        "hypertension",
+        "masld",
+        "obesity",
+        "cardiovascular_disease",
+        "dyslipidemia",
+        "thyroid_disorders",
+        "chronic_kidney_disease",
+        "pcos",
+        "anemia",
+        "digestive_disorders",
+        "food_allergies",
+        "food_intolerances",
+        "seasonal_nutrition",
+        "hydration",
+        "physical_activity",
+        "general_medication_education",
+        "emergency_guidance",
+        "ncd_prevention"
+    ],
+    "documents": []
+}

@@ -1,0 +1,2282 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "who_healthy_diet",
+    "organization_id": "who",
+    "document_title": "Healthy diet",
+    "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+    "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58",
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "cleaned_timestamp": "2026-12-17T02:24:03.298940+00:00",
+    "cleaned_blocks": [
+        {
+            "block_id": "who_healthy_diet_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Healthy diet"
+            ],
+            "source_location": "html:#content h1",
+            "original_text": "Healthy diet",
+            "cleaned_text": "Healthy diet",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 1,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0000",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 12,
+                    "chars_after": 12,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0001",
+            "block_type": "note",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Healthy diet"
+            ],
+            "source_location": "html:.sf-item-header-wrapper .timestamp",
+            "original_text": "26 January 2026",
+            "cleaned_text": "26 January 2026",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": "provenance_note",
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0001",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 15,
+                    "chars_after": 15,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0002",
+            "block_type": "heading",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "Key facts"
+            ],
+            "source_location": "html:h2[2]",
+            "original_text": "Key facts",
+            "cleaned_text": "Key facts",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0002",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 9,
+                    "chars_after": 9,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0003",
+            "block_type": "unordered_list",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "Key facts"
+            ],
+            "source_location": "html:ul[3]",
+            "original_text": "Diet plays a critical role in shaping the health and well-being of both individuals and populations, and unhealthy diets are a major risk factor for disease and disability.\nHealthy diets help to protect against malnutrition in all its forms, as well as noncommunicable diseases (NCDs), including diabetes, heart disease, stroke and cancer.\nHealthy dietary practices start early in life – breastfeeding fosters healthy growth and improves cognitive development.\nDietary behaviours and preferences established in childhood and adolescence often extend into adulthood.\nHealthy diets come in many forms, but the four core principles of adequacy, balance, moderation and diversity should be the foundation of any healthy diet.\nA diet must also be safe to be healthy, i.e. free from microbial and chemical contaminants.\nA variety of minimally processed and unprocessed foods low in unhealthy fats, free sugars and sodium are the foundation of any healthy diet.",
+            "cleaned_text": "Diet plays a critical role in shaping the health and well-being of both individuals and populations, and unhealthy diets are a major risk factor for disease and disability.\nHealthy diets help to protect against malnutrition in all its forms, as well as noncommunicable diseases (NCDs), including diabetes, heart disease, stroke and cancer.\nHealthy dietary practices start early in life – breastfeeding fosters healthy growth and improves cognitive development.\nDietary behaviours and preferences established in childhood and adolescence often extend into adulthood.\nHealthy diets come in many forms, but the four core principles of adequacy, balance, moderation and diversity should be the foundation of any healthy diet.\nA diet must also be safe to be healthy, i.e. free from microbial and chemical contaminants.\nA variety of minimally processed and unprocessed foods low in unhealthy fats, free sugars and sodium are the foundation of any healthy diet.",
+            "cleaned_items": [
+                "Diet plays a critical role in shaping the health and well-being of both individuals and populations, and unhealthy diets are a major risk factor for disease and disability.",
+                "Healthy diets help to protect against malnutrition in all its forms, as well as noncommunicable diseases (NCDs), including diabetes, heart disease, stroke and cancer.",
+                "Healthy dietary practices start early in life – breastfeeding fosters healthy growth and improves cognitive development.",
+                "Dietary behaviours and preferences established in childhood and adolescence often extend into adulthood.",
+                "Healthy diets come in many forms, but the four core principles of adequacy, balance, moderation and diversity should be the foundation of any healthy diet.",
+                "A diet must also be safe to be healthy, i.e. free from microbial and chemical contaminants.",
+                "A variety of minimally processed and unprocessed foods low in unhealthy fats, free sugars and sodium are the foundation of any healthy diet."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0003",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 954,
+                    "chars_after": 954,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0004",
+            "block_type": "heading",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "Overview"
+            ],
+            "source_location": "html:h2[6]",
+            "original_text": "Overview",
+            "cleaned_text": "Overview",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0004",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 8,
+                    "chars_after": 8,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0005",
+            "block_type": "paragraph",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "Overview"
+            ],
+            "source_location": "html:p[7]",
+            "original_text": "Consuming a healthy diet throughout the life-course helps to prevent malnutrition in all its forms as well as a range of noncommunicable diseases (NCDs) and conditions.",
+            "cleaned_text": "Consuming a healthy diet throughout the life-course helps to prevent malnutrition in all its forms as well as a range of noncommunicable diseases (NCDs) and conditions.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0005",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 168,
+                    "chars_after": 168,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "Overview"
+            ],
+            "source_location": "html:p[8]",
+            "original_text": "However, change in food production and food systems, rapid urbanization and changing lifestyles have led to a shift in dietary patterns. People are now consuming more highly processed foods high in unhealthy fats, free sugars and salt/sodium, and many people do not eat enough fruit and vegetables or consume sufficient dietary fibre.",
+            "cleaned_text": "However, change in food production and food systems, rapid urbanization and changing lifestyles have led to a shift in dietary patterns. People are now consuming more highly processed foods high in unhealthy fats, free sugars and salt/sodium, and many people do not eat enough fruit and vegetables or consume sufficient dietary fibre.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0006",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 334,
+                    "chars_after": 334,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0007",
+            "block_type": "paragraph",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "Overview"
+            ],
+            "source_location": "html:p[9]",
+            "original_text": "The exact make-up of a diversified, balanced and healthy diet will vary depending on individual characteristics (e.g. age, gender, lifestyle and degree of physical activity), cultural context, locally-available foods and dietary customs.",
+            "cleaned_text": "The exact make-up of a diversified, balanced and healthy diet will vary depending on individual characteristics (e.g. age, gender, lifestyle and degree of physical activity), cultural context, locally-available foods and dietary customs.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0007",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 237,
+                    "chars_after": 237,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0008",
+            "block_type": "paragraph",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "Overview"
+            ],
+            "source_location": "html:p[10]",
+            "original_text": "However, the basic principles of what constitutes a healthy diet remain the same and are described in four principles:",
+            "cleaned_text": "However, the basic principles of what constitutes a healthy diet remain the same and are described in four principles:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0008",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 118,
+                    "chars_after": 118,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0009",
+            "block_type": "unordered_list",
+            "block_order": 9,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "Overview"
+            ],
+            "source_location": "html:ul[11]",
+            "original_text": "adequacy : meets, without exceeding, micronutrient and macronutrient needs such that deficiencies are prevented;\nbalance : total energy intake is balanced with energy expenditure, with an adequate balance across the three primary sources of energy, protein, fats and carbohydrates;\nmoderation : limited intake of nutrients, ingredients, and foods that may be detrimental to health;\ndiversity : inclusion of a wide variety of nutritious foods within and across food groups.",
+            "cleaned_text": "adequacy : meets, without exceeding, micronutrient and macronutrient needs such that deficiencies are prevented;\nbalance : total energy intake is balanced with energy expenditure, with an adequate balance across the three primary sources of energy, protein, fats and carbohydrates;\nmoderation : limited intake of nutrients, ingredients, and foods that may be detrimental to health;\ndiversity : inclusion of a wide variety of nutritious foods within and across food groups.",
+            "cleaned_items": [
+                "adequacy : meets, without exceeding, micronutrient and macronutrient needs such that deficiencies are prevented;",
+                "balance : total energy intake is balanced with energy expenditure, with an adequate balance across the three primary sources of energy, protein, fats and carbohydrates;",
+                "moderation : limited intake of nutrients, ingredients, and foods that may be detrimental to health;",
+                "diversity : inclusion of a wide variety of nutritious foods within and across food groups."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0009",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 472,
+                    "chars_after": 472,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0010",
+            "block_type": "paragraph",
+            "block_order": 10,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "Overview"
+            ],
+            "source_location": "html:p[12]",
+            "original_text": "Diets embracing these four core principles promote health throughout the life course.",
+            "cleaned_text": "Diets embracing these four core principles promote health throughout the life course.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0010",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 85,
+                    "chars_after": 85,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0011",
+            "block_type": "heading",
+            "block_order": 11,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets"
+            ],
+            "source_location": "html:h2[13]",
+            "original_text": "WHO guidance on healthy diets",
+            "cleaned_text": "WHO guidance on healthy diets",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0011",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 29,
+                    "chars_after": 29,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0012",
+            "block_type": "heading",
+            "block_order": 12,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Carbohydrates"
+            ],
+            "source_location": "html:h3[14]",
+            "original_text": "Carbohydrates",
+            "cleaned_text": "Carbohydrates",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0012",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 13,
+                    "chars_after": 13,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0013",
+            "block_type": "paragraph",
+            "block_order": 13,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Carbohydrates"
+            ],
+            "source_location": "html:p[15]",
+            "original_text": "Carbohydrates provide the primary energy source for the body. The amount of carbohydrate in the diet can vary and although low and very low carbohydrate diets are used to treat certain conditions, for most people a variety of unrefined carbohydrates should represent a significant portion of the diet, approximately 45–75% of total daily energy.",
+            "cleaned_text": "Carbohydrates provide the primary energy source for the body. The amount of carbohydrate in the diet can vary and although low and very low carbohydrate diets are used to treat certain conditions, for most people a variety of unrefined carbohydrates should represent a significant portion of the diet, approximately 45–75% of total daily energy.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0013",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 345,
+                    "chars_after": 345,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0014",
+            "block_type": "unordered_list",
+            "block_order": 14,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Carbohydrates"
+            ],
+            "source_location": "html:ul[16]",
+            "original_text": "Carbohydrates in the diet should come primarily from whole grains, vegetables, fruits and pulses. Examples of whole grains include unprocessed maize, millet, oats, wheat and brown rice. Examples of pulses include lentils, chickpeas, beans, and dried peas.\nFresh fruit and vegetables are great choices but frozen and canned are also good, provided they don’t have added sugars or excess sodium. While fruit juice can be consumed, most varieties including those without added sugars contain significant amounts of free sugars, the consumption of which should be limited.\nEveryone older than 10 years of age should aim for at least 400 grams of fruits and vegetables per day, with lesser amounts for children under 10: at least 250 or 350 grams for children 2–5 or 6–9 years of age, respectively.",
+            "cleaned_text": "Carbohydrates in the diet should come primarily from whole grains, vegetables, fruits and pulses. Examples of whole grains include unprocessed maize, millet, oats, wheat and brown rice. Examples of pulses include lentils, chickpeas, beans, and dried peas.\nFresh fruit and vegetables are great choices but frozen and canned are also good, provided they don’t have added sugars or excess sodium. While fruit juice can be consumed, most varieties including those without added sugars contain significant amounts of free sugars, the consumption of which should be limited.\nEveryone older than 10 years of age should aim for at least 400 grams of fruits and vegetables per day, with lesser amounts for children under 10: at least 250 or 350 grams for children 2–5 or 6–9 years of age, respectively.",
+            "cleaned_items": [
+                "Carbohydrates in the diet should come primarily from whole grains, vegetables, fruits and pulses. Examples of whole grains include unprocessed maize, millet, oats, wheat and brown rice. Examples of pulses include lentils, chickpeas, beans, and dried peas.",
+                "Fresh fruit and vegetables are great choices but frozen and canned are also good, provided they don’t have added sugars or excess sodium. While fruit juice can be consumed, most varieties including those without added sugars contain significant amounts of free sugars, the consumption of which should be limited.",
+                "Everyone older than 10 years of age should aim for at least 400 grams of fruits and vegetables per day, with lesser amounts for children under 10: at least 250 or 350 grams for children 2–5 or 6–9 years of age, respectively."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0014",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 793,
+                    "chars_after": 793,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0015",
+            "block_type": "paragraph",
+            "block_order": 15,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Carbohydrates"
+            ],
+            "source_location": "html:p[17]",
+            "original_text": "Everyone older than 10 years of age should also aim for a daily intake of at least 25 grams of naturally-occurring dietary fibre as found in foods, with lesser amounts for children under 10: at least 15 or 21 grams for children 2–5 or 6–9 years of age, respectively.",
+            "cleaned_text": "Everyone older than 10 years of age should also aim for a daily intake of at least 25 grams of naturally-occurring dietary fibre as found in foods, with lesser amounts for children under 10: at least 15 or 21 grams for children 2–5 or 6–9 years of age, respectively.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0015",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 266,
+                    "chars_after": 266,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0016",
+            "block_type": "heading",
+            "block_order": 16,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Sugars"
+            ],
+            "source_location": "html:h3[18]",
+            "original_text": "Sugars",
+            "cleaned_text": "Sugars",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0016",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 6,
+                    "chars_after": 6,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0017",
+            "block_type": "unordered_list",
+            "block_order": 17,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Sugars"
+            ],
+            "source_location": "html:ul[19]",
+            "original_text": "The consumption of free sugars should be limited to less than 10% of total daily energy intake, which is equivalent to 50 g (or about 12 level teaspoons) for a person of healthy body weight consuming about 2000 calories per day. Limiting further to 5% or less of total daily energy intake may provide additional health benefits.\nConsumption of free sugars should be limited throughout the life course. Free sugars include monosaccharides and disaccharides (e.g. sucrose, fructose, glucose) added to foods and beverages by the manufacturer, cook or consumer, and sugars naturally present in honey, syrups, fruit juices and fruit juice concentrates.\nReducing consumption of free sugars (and maintaining low levels of intake) should be accomplished without the use of non-sugar sweeteners. Examples of common non-sugar sweeteners include acesulfame K, aspartame, advantame, cyclamates, neotame, saccharin, sucralose, stevia and stevia derivatives.",
+            "cleaned_text": "The consumption of free sugars should be limited to less than 10% of total daily energy intake, which is equivalent to 50 g (or about 12 level teaspoons) for a person of healthy body weight consuming about 2000 calories per day. Limiting further to 5% or less of total daily energy intake may provide additional health benefits.\nConsumption of free sugars should be limited throughout the life course. Free sugars include monosaccharides and disaccharides (e.g. sucrose, fructose, glucose) added to foods and beverages by the manufacturer, cook or consumer, and sugars naturally present in honey, syrups, fruit juices and fruit juice concentrates.\nReducing consumption of free sugars (and maintaining low levels of intake) should be accomplished without the use of non-sugar sweeteners. Examples of common non-sugar sweeteners include acesulfame K, aspartame, advantame, cyclamates, neotame, saccharin, sucralose, stevia and stevia derivatives.",
+            "cleaned_items": [
+                "The consumption of free sugars should be limited to less than 10% of total daily energy intake, which is equivalent to 50 g (or about 12 level teaspoons) for a person of healthy body weight consuming about 2000 calories per day. Limiting further to 5% or less of total daily energy intake may provide additional health benefits.",
+                "Consumption of free sugars should be limited throughout the life course. Free sugars include monosaccharides and disaccharides (e.g. sucrose, fructose, glucose) added to foods and beverages by the manufacturer, cook or consumer, and sugars naturally present in honey, syrups, fruit juices and fruit juice concentrates.",
+                "Reducing consumption of free sugars (and maintaining low levels of intake) should be accomplished without the use of non-sugar sweeteners. Examples of common non-sugar sweeteners include acesulfame K, aspartame, advantame, cyclamates, neotame, saccharin, sucralose, stevia and stevia derivatives."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0017",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 944,
+                    "chars_after": 944,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0018",
+            "block_type": "heading",
+            "block_order": 18,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Fats"
+            ],
+            "source_location": "html:h3[20]",
+            "original_text": "Fats",
+            "cleaned_text": "Fats",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0018",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 4,
+                    "chars_after": 4,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0019",
+            "block_type": "paragraph",
+            "block_order": 19,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Fats"
+            ],
+            "source_location": "html:p[21]",
+            "original_text": "Fat is an essential nutrient for proper functioning of cells in the body, and two fatty acids – linoleic acid and α-linolenic acid – can only be obtained from the diet. Therefore, in adults, a minimum of 15% of the energy consumed per day should be from fat, up to 30% of total daily calories or more as described below.",
+            "cleaned_text": "Fat is an essential nutrient for proper functioning of cells in the body, and two fatty acids – linoleic acid and α-linolenic acid – can only be obtained from the diet. Therefore, in adults, a minimum of 15% of the energy consumed per day should be from fat, up to 30% of total daily calories or more as described below.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0019",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 320,
+                    "chars_after": 320,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0020",
+            "block_type": "unordered_list",
+            "block_order": 20,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Fats"
+            ],
+            "source_location": "html:ul[22]",
+            "original_text": "For adults, limiting the amount of total fat in the diet to 30% or less of total daily energy intake may help to prevent unhealthy weight gain in the adult population. Children have unique energy requirements for optimal growth and development throughout childhood and adolescence and therefore higher total fat intakes may also be acceptable.\nThe quality of dietary fat is important. Unsaturated fat (found in fish, avocado and nuts, and in sunflower, soybean, canola and olive oils) is preferable to saturated fat (found in fatty meat, butter, palm and coconut oil, cream, cheese, ghee and lard) and trans fat of all kinds, including both industrially-produced trans fat (found in baked and fried foods, and pre-packaged snacks and foods, such as frozen pizza, pies, cookies, biscuits, wafers, and cooking oils and spreads) and ruminant trans fat (found in meat and dairy foods from ruminant animals, such as cows, sheep, goats and camels).\nNo more than 10% of total energy intake should come from saturated fat and no more than 1% of total energy from trans fat of any type. Lower intakes of saturated and trans fat may have additional health benefits. Saturated and trans fat can be replaced with polyunsaturated fat or monounsaturated fat from plant sources. Saturated fat can also be replaced by carbohydrates from foods containing naturally-occurring dietary fibre, such as whole grains, fruits, vegetables and pulses. In particular, industrially-produced trans fats are not part of a healthy diet and should be avoided.\nFat intake, especially saturated and trans fat, can be reduced by: steaming or boiling instead of frying when cooking; replacing butter, lard and ghee with oils rich in polyunsaturated fat, such as soybean, canola (rapeseed), corn, safflower and sunflower oils; eating reduced-fat dairy foods and lean meats, or trimming visible fat from meat; and limiting the consumption of baked and fried foods, and pre-packaged snacks and foods (e.g. doughnuts, cakes, pies, cookies, biscuits and wafers) that contain industrially-produced trans fat.",
+            "cleaned_text": "For adults, limiting the amount of total fat in the diet to 30% or less of total daily energy intake may help to prevent unhealthy weight gain in the adult population. Children have unique energy requirements for optimal growth and development throughout childhood and adolescence and therefore higher total fat intakes may also be acceptable.\nThe quality of dietary fat is important. Unsaturated fat (found in fish, avocado and nuts, and in sunflower, soybean, canola and olive oils) is preferable to saturated fat (found in fatty meat, butter, palm and coconut oil, cream, cheese, ghee and lard) and trans fat of all kinds, including both industrially-produced trans fat (found in baked and fried foods, and pre-packaged snacks and foods, such as frozen pizza, pies, cookies, biscuits, wafers, and cooking oils and spreads) and ruminant trans fat (found in meat and dairy foods from ruminant animals, such as cows, sheep, goats and camels).\nNo more than 10% of total energy intake should come from saturated fat and no more than 1% of total energy from trans fat of any type. Lower intakes of saturated and trans fat may have additional health benefits. Saturated and trans fat can be replaced with polyunsaturated fat or monounsaturated fat from plant sources. Saturated fat can also be replaced by carbohydrates from foods containing naturally-occurring dietary fibre, such as whole grains, fruits, vegetables and pulses. In particular, industrially-produced trans fats are not part of a healthy diet and should be avoided.\nFat intake, especially saturated and trans fat, can be reduced by: steaming or boiling instead of frying when cooking; replacing butter, lard and ghee with oils rich in polyunsaturated fat, such as soybean, canola (rapeseed), corn, safflower and sunflower oils; eating reduced-fat dairy foods and lean meats, or trimming visible fat from meat; and limiting the consumption of baked and fried foods, and pre-packaged snacks and foods (e.g. doughnuts, cakes, pies, cookies, biscuits and wafers) that contain industrially-produced trans fat.",
+            "cleaned_items": [
+                "For adults, limiting the amount of total fat in the diet to 30% or less of total daily energy intake may help to prevent unhealthy weight gain in the adult population. Children have unique energy requirements for optimal growth and development throughout childhood and adolescence and therefore higher total fat intakes may also be acceptable.",
+                "The quality of dietary fat is important. Unsaturated fat (found in fish, avocado and nuts, and in sunflower, soybean, canola and olive oils) is preferable to saturated fat (found in fatty meat, butter, palm and coconut oil, cream, cheese, ghee and lard) and trans fat of all kinds, including both industrially-produced trans fat (found in baked and fried foods, and pre-packaged snacks and foods, such as frozen pizza, pies, cookies, biscuits, wafers, and cooking oils and spreads) and ruminant trans fat (found in meat and dairy foods from ruminant animals, such as cows, sheep, goats and camels).",
+                "No more than 10% of total energy intake should come from saturated fat and no more than 1% of total energy from trans fat of any type. Lower intakes of saturated and trans fat may have additional health benefits. Saturated and trans fat can be replaced with polyunsaturated fat or monounsaturated fat from plant sources. Saturated fat can also be replaced by carbohydrates from foods containing naturally-occurring dietary fibre, such as whole grains, fruits, vegetables and pulses. In particular, industrially-produced trans fats are not part of a healthy diet and should be avoided.",
+                "Fat intake, especially saturated and trans fat, can be reduced by: steaming or boiling instead of frying when cooking; replacing butter, lard and ghee with oils rich in polyunsaturated fat, such as soybean, canola (rapeseed), corn, safflower and sunflower oils; eating reduced-fat dairy foods and lean meats, or trimming visible fat from meat; and limiting the consumption of baked and fried foods, and pre-packaged snacks and foods (e.g. doughnuts, cakes, pies, cookies, biscuits and wafers) that contain industrially-produced trans fat."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0020",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 2066,
+                    "chars_after": 2066,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0021",
+            "block_type": "heading",
+            "block_order": 21,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Protein"
+            ],
+            "source_location": "html:h3[23]",
+            "original_text": "Protein",
+            "cleaned_text": "Protein",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0021",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 7,
+                    "chars_after": 7,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0022",
+            "block_type": "paragraph",
+            "block_order": 22,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Protein"
+            ],
+            "source_location": "html:p[24]",
+            "original_text": "Proteins provide the building blocks for many of the structural elements of the body, such as muscle, as well as functional molecules such as hormones and enzymes. Protein intake at 10–15% of total daily energy intake is generally sufficient to meet the needs of adults (approximately 50–75 grams for a person of healthy body weight consuming about 2000 calories per day).",
+            "cleaned_text": "Proteins provide the building blocks for many of the structural elements of the body, such as muscle, as well as functional molecules such as hormones and enzymes. Protein intake at 10–15% of total daily energy intake is generally sufficient to meet the needs of adults (approximately 50–75 grams for a person of healthy body weight consuming about 2000 calories per day).",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0022",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 372,
+                    "chars_after": 372,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0023",
+            "block_type": "unordered_list",
+            "block_order": 23,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Protein"
+            ],
+            "source_location": "html:ul[25]",
+            "original_text": "Protein intake may be greater than 15% of total daily energy intake during adolescence, and for athletes, body builders and others actively building and/or maintaining significant amounts of muscle mass. Consuming excessive amounts of protein, however, can place a metabolic burden on the body, particularly the kidneys.\nProtein can come from a mix of animal and plant sources. Protein digestibility and quality should also be considered, particularly in childhood and adolescence. In some contexts, switching to more plant-based sources of protein may be preferable to decrease risk of diet-related noncommunicable diseases in adults. In other contexts, consumption of animal source foods is still important to favour nutrient intakes, particularly in children and pregnant/lactating women.",
+            "cleaned_text": "Protein intake may be greater than 15% of total daily energy intake during adolescence, and for athletes, body builders and others actively building and/or maintaining significant amounts of muscle mass. Consuming excessive amounts of protein, however, can place a metabolic burden on the body, particularly the kidneys.\nProtein can come from a mix of animal and plant sources. Protein digestibility and quality should also be considered, particularly in childhood and adolescence. In some contexts, switching to more plant-based sources of protein may be preferable to decrease risk of diet-related noncommunicable diseases in adults. In other contexts, consumption of animal source foods is still important to favour nutrient intakes, particularly in children and pregnant/lactating women.",
+            "cleaned_items": [
+                "Protein intake may be greater than 15% of total daily energy intake during adolescence, and for athletes, body builders and others actively building and/or maintaining significant amounts of muscle mass. Consuming excessive amounts of protein, however, can place a metabolic burden on the body, particularly the kidneys.",
+                "Protein can come from a mix of animal and plant sources. Protein digestibility and quality should also be considered, particularly in childhood and adolescence. In some contexts, switching to more plant-based sources of protein may be preferable to decrease risk of diet-related noncommunicable diseases in adults. In other contexts, consumption of animal source foods is still important to favour nutrient intakes, particularly in children and pregnant/lactating women."
+            ],
+            "nesting_depths": [
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0023",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 791,
+                    "chars_after": 791,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0024",
+            "block_type": "heading",
+            "block_order": 24,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Salt/sodium and potassium"
+            ],
+            "source_location": "html:h3[26]",
+            "original_text": "Salt/sodium and potassium",
+            "cleaned_text": "Salt/sodium and potassium",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0024",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 25,
+                    "chars_after": 25,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0025",
+            "block_type": "paragraph",
+            "block_order": 25,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Salt/sodium and potassium"
+            ],
+            "source_location": "html:p[27]",
+            "original_text": "Sodium and potassium are essential minerals but high intake of sodium (salt) is associated with increased blood pressure which can lead to cardiovascular disease. Salt intake is high in many parts of the world and people are often unaware of the amount of salt they consume. Potassium can mitigate the negative effects of elevated sodium consumption on blood pressure.",
+            "cleaned_text": "Sodium and potassium are essential minerals but high intake of sodium (salt) is associated with increased blood pressure which can lead to cardiovascular disease. Salt intake is high in many parts of the world and people are often unaware of the amount of salt they consume. Potassium can mitigate the negative effects of elevated sodium consumption on blood pressure.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0025",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 368,
+                    "chars_after": 368,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0026",
+            "block_type": "unordered_list",
+            "block_order": 26,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Salt/sodium and potassium"
+            ],
+            "source_location": "html:ul[28]",
+            "original_text": "In many countries, most salt comes from processed foods (e.g. ready meals; processed meats such as bacon, ham and salami; cheese; and salty snacks) or from foods consumed frequently in large amounts (e.g. bread). Salt is also added to foods during cooking (e.g. bouillon, stock cubes, soy sauce and fish sauce) or at the point of consumption (e.g. table salt).\nIn adults, salt intake should be limited to less than 5 grams per day (2 grams per day sodium). For children the maximum amount of sodium is less and needs to be estimated based on energy intake.\nSalt intake can be reduced by limiting the amount of salt and high-sodium condiments (e.g. soy sauce, fish sauce and bouillon) when cooking and preparing foods; not having salt or high-sodium sauces on the table; limiting the consumption of salty snacks; and choosing products with lower sodium content.\nA potassium intake of at least 90 mmol/day (3510 mg/day) for adults may be beneficial. For children the amount of potassium is less and needs to be estimated based on energy intake. Intake of potassium can be increased by consuming fresh fruit and vegetables.\nLower-sodium salt substitutes (LSSS), in which a proportion of the sodium is typically replaced with potassium, are alternatives to regular table salt.. These products can contribute to reducing sodium intake in people not at risk of hyperkalaemia (elevated potassium levels in the blood), especially in populations where discretionary salt is a major source of sodium intake and can therefore help reduce cardiovascular disease through both lower sodium intake and higher potassium intake. WHO recommends this intervention for settings where health systems have the capacity to detect promptly and manage potential cases of kidney disease.",
+            "cleaned_text": "In many countries, most salt comes from processed foods (e.g. ready meals; processed meats such as bacon, ham and salami; cheese; and salty snacks) or from foods consumed frequently in large amounts (e.g. bread). Salt is also added to foods during cooking (e.g. bouillon, stock cubes, soy sauce and fish sauce) or at the point of consumption (e.g. table salt).\nIn adults, salt intake should be limited to less than 5 grams per day (2 grams per day sodium). For children the maximum amount of sodium is less and needs to be estimated based on energy intake.\nSalt intake can be reduced by limiting the amount of salt and high-sodium condiments (e.g. soy sauce, fish sauce and bouillon) when cooking and preparing foods; not having salt or high-sodium sauces on the table; limiting the consumption of salty snacks; and choosing products with lower sodium content.\nA potassium intake of at least 90 mmol/day (3510 mg/day) for adults may be beneficial. For children the amount of potassium is less and needs to be estimated based on energy intake. Intake of potassium can be increased by consuming fresh fruit and vegetables.\nLower-sodium salt substitutes (LSSS), in which a proportion of the sodium is typically replaced with potassium, are alternatives to regular table salt.. These products can contribute to reducing sodium intake in people not at risk of hyperkalaemia (elevated potassium levels in the blood), especially in populations where discretionary salt is a major source of sodium intake and can therefore help reduce cardiovascular disease through both lower sodium intake and higher potassium intake. WHO recommends this intervention for settings where health systems have the capacity to detect promptly and manage potential cases of kidney disease.",
+            "cleaned_items": [
+                "In many countries, most salt comes from processed foods (e.g. ready meals; processed meats such as bacon, ham and salami; cheese; and salty snacks) or from foods consumed frequently in large amounts (e.g. bread). Salt is also added to foods during cooking (e.g. bouillon, stock cubes, soy sauce and fish sauce) or at the point of consumption (e.g. table salt).",
+                "In adults, salt intake should be limited to less than 5 grams per day (2 grams per day sodium). For children the maximum amount of sodium is less and needs to be estimated based on energy intake.",
+                "Salt intake can be reduced by limiting the amount of salt and high-sodium condiments (e.g. soy sauce, fish sauce and bouillon) when cooking and preparing foods; not having salt or high-sodium sauces on the table; limiting the consumption of salty snacks; and choosing products with lower sodium content.",
+                "A potassium intake of at least 90 mmol/day (3510 mg/day) for adults may be beneficial. For children the amount of potassium is less and needs to be estimated based on energy intake. Intake of potassium can be increased by consuming fresh fruit and vegetables.",
+                "Lower-sodium salt substitutes (LSSS), in which a proportion of the sodium is typically replaced with potassium, are alternatives to regular table salt.. These products can contribute to reducing sodium intake in people not at risk of hyperkalaemia (elevated potassium levels in the blood), especially in populations where discretionary salt is a major source of sodium intake and can therefore help reduce cardiovascular disease through both lower sodium intake and higher potassium intake. WHO recommends this intervention for settings where health systems have the capacity to detect promptly and manage potential cases of kidney disease."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0026",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 1761,
+                    "chars_after": 1761,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0027",
+            "block_type": "heading",
+            "block_order": 27,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Vitamins and minerals (micronutrients)"
+            ],
+            "source_location": "html:h3[29]",
+            "original_text": "Vitamins and minerals (micronutrients)",
+            "cleaned_text": "Vitamins and minerals (micronutrients)",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0027",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 38,
+                    "chars_after": 38,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0028",
+            "block_type": "paragraph",
+            "block_order": 28,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Vitamins and minerals (micronutrients)"
+            ],
+            "source_location": "html:p[30]",
+            "original_text": "Micronutrients are essential vitamins and minerals – there are about 30 in total, including 13 vitamins (such as A, B-complex, C, D, E, and K) and 16 minerals (like iron, iodine, zinc, and calcium) – that the body needs in small amounts for proper growth and health. Deficiencies in these nutrients can lead to serious health issues, from anaemia and scurvy to cognitive impairment and neural tube defects. Globally, micronutrient deficiencies are highly prevalent: more than half of children under five and over two‑thirds of non‑pregnant women of reproductive age are deficient in at least one key micronutrient (typically iron, zinc, vitamin A, or folate).",
+            "cleaned_text": "Micronutrients are essential vitamins and minerals – there are about 30 in total, including 13 vitamins (such as A, B-complex, C, D, E, and K) and 16 minerals (like iron, iodine, zinc, and calcium) – that the body needs in small amounts for proper growth and health. Deficiencies in these nutrients can lead to serious health issues, from anaemia and scurvy to cognitive impairment and neural tube defects. Globally, micronutrient deficiencies are highly prevalent: more than half of children under five and over two‑thirds of non‑pregnant women of reproductive age are deficient in at least one key micronutrient (typically iron, zinc, vitamin A, or folate).",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0028",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 659,
+                    "chars_after": 659,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0029",
+            "block_type": "unordered_list",
+            "block_order": 29,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Vitamins and minerals (micronutrients)"
+            ],
+            "source_location": "html:ul[31]",
+            "original_text": "Encourage a diet with a wide variety of nutrient‑dense foods, including fruits, vegetables, whole grains, legumes, nuts, seeds, and lean animal‑source foods, to ensure adequate intake of key vitamins and minerals.\nPromote the consumption of micronutrient‑rich foods regularly – for example, beans or lean meats to support iron intake; dark‑green leafy vegetables to improve vitamin A status; or iodized salt to avoid iodine deficiency.\nIn countries where micronutrient deficiencies are highly prevalent (20% or higher), integrate large‑scale food fortification into national public health strategies by fortifying widely-consumed staples and condiments – such as flour, rice, oil, salt, or sugar – with key micronutrients (e.g., iron, folic acid, vitamin A, iodine, and zinc).",
+            "cleaned_text": "Encourage a diet with a wide variety of nutrient‑dense foods, including fruits, vegetables, whole grains, legumes, nuts, seeds, and lean animal‑source foods, to ensure adequate intake of key vitamins and minerals.\nPromote the consumption of micronutrient‑rich foods regularly – for example, beans or lean meats to support iron intake; dark‑green leafy vegetables to improve vitamin A status; or iodized salt to avoid iodine deficiency.\nIn countries where micronutrient deficiencies are highly prevalent (20% or higher), integrate large‑scale food fortification into national public health strategies by fortifying widely-consumed staples and condiments – such as flour, rice, oil, salt, or sugar – with key micronutrients (e.g., iron, folic acid, vitamin A, iodine, and zinc).",
+            "cleaned_items": [
+                "Encourage a diet with a wide variety of nutrient‑dense foods, including fruits, vegetables, whole grains, legumes, nuts, seeds, and lean animal‑source foods, to ensure adequate intake of key vitamins and minerals.",
+                "Promote the consumption of micronutrient‑rich foods regularly – for example, beans or lean meats to support iron intake; dark‑green leafy vegetables to improve vitamin A status; or iodized salt to avoid iodine deficiency.",
+                "In countries where micronutrient deficiencies are highly prevalent (20% or higher), integrate large‑scale food fortification into national public health strategies by fortifying widely-consumed staples and condiments – such as flour, rice, oil, salt, or sugar – with key micronutrients (e.g., iron, folic acid, vitamin A, iodine, and zinc)."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0029",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 776,
+                    "chars_after": 776,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0030",
+            "block_type": "heading",
+            "block_order": 30,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Foods"
+            ],
+            "source_location": "html:h3[32]",
+            "original_text": "Foods",
+            "cleaned_text": "Foods",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0030",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 5,
+                    "chars_after": 5,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0031",
+            "block_type": "paragraph",
+            "block_order": 31,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Foods"
+            ],
+            "source_location": "html:p[33]",
+            "original_text": "A wide variety of foods, including a variety of fruits, vegetables, pulses, wholegrains and lean sources of protein, help ensure a healthy diet. Diverse diets, based on a wide variety of foods, between and within food groups, are associated with a greater likelihood of meeting vitamin and mineral requirements and reduced risk of diet-related noncommunicable diseases. For many adults, a shift towards more plant-based sources of protein may bring health benefits, particularly when the shift is away from red meat. Foods high in unhealthy fats, free sugars and sodium should be limited.",
+            "cleaned_text": "A wide variety of foods, including a variety of fruits, vegetables, pulses, wholegrains and lean sources of protein, help ensure a healthy diet. Diverse diets, based on a wide variety of foods, between and within food groups, are associated with a greater likelihood of meeting vitamin and mineral requirements and reduced risk of diet-related noncommunicable diseases. For many adults, a shift towards more plant-based sources of protein may bring health benefits, particularly when the shift is away from red meat. Foods high in unhealthy fats, free sugars and sodium should be limited.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0031",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 588,
+                    "chars_after": 588,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0032",
+            "block_type": "paragraph",
+            "block_order": 32,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Foods"
+            ],
+            "source_location": "html:p[34]",
+            "original_text": "Additionally, diets containing significant amounts of highly processed foods, which are often high in sodium, sugar or unhealthy fats, are associated with negative health outcomes.",
+            "cleaned_text": "Additionally, diets containing significant amounts of highly processed foods, which are often high in sodium, sugar or unhealthy fats, are associated with negative health outcomes.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0032",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 180,
+                    "chars_after": 180,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0033",
+            "block_type": "heading",
+            "block_order": 33,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "For infants and young children"
+            ],
+            "source_location": "html:h3[35]",
+            "original_text": "For infants and young children",
+            "cleaned_text": "For infants and young children",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0033",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 30,
+                    "chars_after": 30,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0034",
+            "block_type": "paragraph",
+            "block_order": 34,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "For infants and young children"
+            ],
+            "source_location": "html:p[36]",
+            "original_text": "In the first 2 years of a child’s life, optimal nutrition fosters healthy growth and improves cognitive development. It also reduces the risk of becoming overweight or obese and developing NCDs later in life.",
+            "cleaned_text": "In the first 2 years of a child’s life, optimal nutrition fosters healthy growth and improves cognitive development. It also reduces the risk of becoming overweight or obese and developing NCDs later in life.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0034",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 208,
+                    "chars_after": 208,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0035",
+            "block_type": "paragraph",
+            "block_order": 35,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "For infants and young children"
+            ],
+            "source_location": "html:p[37]",
+            "original_text": "Advice on a healthy diet for infants and children is similar to that for adults, but the following elements are also important:",
+            "cleaned_text": "Advice on a healthy diet for infants and children is similar to that for adults, but the following elements are also important:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0035",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 127,
+                    "chars_after": 127,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0036",
+            "block_type": "unordered_list",
+            "block_order": 36,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "For infants and young children"
+            ],
+            "source_location": "html:ul[38]",
+            "original_text": "infants should be breastfed exclusively during the first 6 months of life;\ninfants should be breastfed continuously until 2 years of age and beyond;\nfrom 6 months of age, breast milk should be complemented with a variety of adequate, safe and nutrient-dense foods. Salt and sugars should not be added to complementary foods;\ninfants and young children of 6–23 months of age should consume a diverse diet that includes animal source foods, such as meat, fish, or eggs, as well as fruits and vegetables;\nconsumption of starchy staple foods should be minimized; and\nfoods high in sugar, salt and trans fats as well as sweet beverages should be avoided.",
+            "cleaned_text": "infants should be breastfed exclusively during the first 6 months of life;\ninfants should be breastfed continuously until 2 years of age and beyond;\nfrom 6 months of age, breast milk should be complemented with a variety of adequate, safe and nutrient-dense foods. Salt and sugars should not be added to complementary foods;\ninfants and young children of 6–23 months of age should consume a diverse diet that includes animal source foods, such as meat, fish, or eggs, as well as fruits and vegetables;\nconsumption of starchy staple foods should be minimized; and\nfoods high in sugar, salt and trans fats as well as sweet beverages should be avoided.",
+            "cleaned_items": [
+                "infants should be breastfed exclusively during the first 6 months of life;",
+                "infants should be breastfed continuously until 2 years of age and beyond;",
+                "from 6 months of age, breast milk should be complemented with a variety of adequate, safe and nutrient-dense foods. Salt and sugars should not be added to complementary foods;",
+                "infants and young children of 6–23 months of age should consume a diverse diet that includes animal source foods, such as meat, fish, or eggs, as well as fruits and vegetables;",
+                "consumption of starchy staple foods should be minimized; and",
+                "foods high in sugar, salt and trans fats as well as sweet beverages should be avoided."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0036",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 649,
+                    "chars_after": 649,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0037",
+            "block_type": "heading",
+            "block_order": 37,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "source_location": "html:h2[39]",
+            "original_text": "How to promote healthy diets",
+            "cleaned_text": "How to promote healthy diets",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0037",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 28,
+                    "chars_after": 28,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0038",
+            "block_type": "paragraph",
+            "block_order": 38,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "source_location": "html:p[40]",
+            "original_text": "Diet evolves over time, being influenced by many social and economic factors that interact in a complex manner to shape individual dietary patterns. These factors include income, food prices (which will affect the availability and affordability of healthy foods), individual preferences and beliefs, cultural traditions, and geographical and environmental aspects (including climate change). Therefore, creating a healthy food environment – that promotes a diversified, balanced and healthy diet – requires the involvement of multiple sectors and stakeholders, including government, and the public and private sectors.",
+            "cleaned_text": "Diet evolves over time, being influenced by many social and economic factors that interact in a complex manner to shape individual dietary patterns. These factors include income, food prices (which will affect the availability and affordability of healthy foods), individual preferences and beliefs, cultural traditions, and geographical and environmental aspects (including climate change). Therefore, creating a healthy food environment – that promotes a diversified, balanced and healthy diet – requires the involvement of multiple sectors and stakeholders, including government, and the public and private sectors.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0038",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 618,
+                    "chars_after": 618,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0039",
+            "block_type": "paragraph",
+            "block_order": 39,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "source_location": "html:p[41]",
+            "original_text": "Governments have a central role in creating a healthy food environment that enables people to adopt and maintain healthy dietary practices. Evidence-based, cost-effective and other recommended actions by policy-makers to create a healthy food environment include the following:",
+            "cleaned_text": "Governments have a central role in creating a healthy food environment that enables people to adopt and maintain healthy dietary practices. Evidence-based, cost-effective and other recommended actions by policy-makers to create a healthy food environment include the following:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0039",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 277,
+                    "chars_after": 277,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0040",
+            "block_type": "unordered_list",
+            "block_order": 40,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "source_location": "html:ul[42]",
+            "original_text": "creating coherence in national policies and investment plans – including health, food and agricultural, education, fiscal and trade policies – to promote a healthy diet and protect public health through:\nincreasing incentives (e.g. through subsidies) for producers and retailers to grow, use and sell fresh fruit and vegetables;\nestablishing taxes and reducing incentives for the food industry to decrease production of processed foods containing high levels of saturated fat, trans fat, free sugars and salt/sodium;\nencouraging reformulation of food products to reduce the contents of saturated fat, trans fat, free sugars and salt/sodium, with the goal of eliminating industrially-produced trans fat;\nimplementing mandatory instruments to protect children from the harmful impact of food marketing;\nestablishing standards to foster healthy dietary practices through ensuring the availability of healthy, nutritious, safe and affordable foods in pre-schools, schools, other public institutions and the workplace; and\nencouraging transnational, national and local food services and catering outlets to improve the nutritional quality of their foods – ensuring the availability and affordability of healthy options – and to review portion sizes and pricing;",
+            "cleaned_text": "creating coherence in national policies and investment plans – including health, food and agricultural, education, fiscal and trade policies – to promote a healthy diet and protect public health through:\nincreasing incentives (e.g. through subsidies) for producers and retailers to grow, use and sell fresh fruit and vegetables;\nestablishing taxes and reducing incentives for the food industry to decrease production of processed foods containing high levels of saturated fat, trans fat, free sugars and salt/sodium;\nencouraging reformulation of food products to reduce the contents of saturated fat, trans fat, free sugars and salt/sodium, with the goal of eliminating industrially-produced trans fat;\nimplementing mandatory instruments to protect children from the harmful impact of food marketing;\nestablishing standards to foster healthy dietary practices through ensuring the availability of healthy, nutritious, safe and affordable foods in pre-schools, schools, other public institutions and the workplace; and\nencouraging transnational, national and local food services and catering outlets to improve the nutritional quality of their foods – ensuring the availability and affordability of healthy options – and to review portion sizes and pricing;",
+            "cleaned_items": [
+                "creating coherence in national policies and investment plans – including health, food and agricultural, education, fiscal and trade policies – to promote a healthy diet and protect public health through:",
+                "increasing incentives (e.g. through subsidies) for producers and retailers to grow, use and sell fresh fruit and vegetables;",
+                "establishing taxes and reducing incentives for the food industry to decrease production of processed foods containing high levels of saturated fat, trans fat, free sugars and salt/sodium;",
+                "encouraging reformulation of food products to reduce the contents of saturated fat, trans fat, free sugars and salt/sodium, with the goal of eliminating industrially-produced trans fat;",
+                "implementing mandatory instruments to protect children from the harmful impact of food marketing;",
+                "establishing standards to foster healthy dietary practices through ensuring the availability of healthy, nutritious, safe and affordable foods in pre-schools, schools, other public institutions and the workplace; and",
+                "encouraging transnational, national and local food services and catering outlets to improve the nutritional quality of their foods – ensuring the availability and affordability of healthy options – and to review portion sizes and pricing;"
+            ],
+            "nesting_depths": [
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0040",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 1256,
+                    "chars_after": 1256,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0041",
+            "block_type": "unordered_list",
+            "block_order": 41,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "source_location": "html:ul[43]",
+            "original_text": "encouraging consumer demand for healthy foods and meals through:\npromoting consumer awareness of a healthy diet;\ndeveloping school policies and programmes that encourage and enable children to adopt and maintain a healthy diet;\nnudging interventions that deliberately adjust the choice architecture and the context within which consumers make dietary decisions, including how options are presented, placed and priced;\neducating children, adolescents and adults about nutrition and healthy dietary practices;\nencouraging culinary skills, including in children through schools;\nsupporting point-of-sale information, including through nutrition labelling that ensures accurate, standardized and comprehensible information on nutrient contents in foods (in line with the Codex Alimentarius Commission guidelines);\nimplementing interpretive front-of-pack labelling to facilitate consumer understanding; and\nproviding nutrition and dietary counselling at primary health-care facilities;",
+            "cleaned_text": "encouraging consumer demand for healthy foods and meals through:\npromoting consumer awareness of a healthy diet;\ndeveloping school policies and programmes that encourage and enable children to adopt and maintain a healthy diet;\nnudging interventions that deliberately adjust the choice architecture and the context within which consumers make dietary decisions, including how options are presented, placed and priced;\neducating children, adolescents and adults about nutrition and healthy dietary practices;\nencouraging culinary skills, including in children through schools;\nsupporting point-of-sale information, including through nutrition labelling that ensures accurate, standardized and comprehensible information on nutrient contents in foods (in line with the Codex Alimentarius Commission guidelines);\nimplementing interpretive front-of-pack labelling to facilitate consumer understanding; and\nproviding nutrition and dietary counselling at primary health-care facilities;",
+            "cleaned_items": [
+                "encouraging consumer demand for healthy foods and meals through:",
+                "promoting consumer awareness of a healthy diet;",
+                "developing school policies and programmes that encourage and enable children to adopt and maintain a healthy diet;",
+                "nudging interventions that deliberately adjust the choice architecture and the context within which consumers make dietary decisions, including how options are presented, placed and priced;",
+                "educating children, adolescents and adults about nutrition and healthy dietary practices;",
+                "encouraging culinary skills, including in children through schools;",
+                "supporting point-of-sale information, including through nutrition labelling that ensures accurate, standardized and comprehensible information on nutrient contents in foods (in line with the Codex Alimentarius Commission guidelines);",
+                "implementing interpretive front-of-pack labelling to facilitate consumer understanding; and",
+                "providing nutrition and dietary counselling at primary health-care facilities;"
+            ],
+            "nesting_depths": [
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0041",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 980,
+                    "chars_after": 980,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0042",
+            "block_type": "unordered_list",
+            "block_order": 42,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "source_location": "html:ul[44]",
+            "original_text": "promoting appropriate infant and young child feeding practices through:\nimplementing the International Code of Marketing of Breast-milk Substitutes and subsequent relevant World Health Assembly resolutions;\nimplementing policies and practices to promote protection of working mothers;\nensuring access to quality counselling on infant and young child feeding during pregnancy and the first two years of life; and\npromoting, protecting and supporting breastfeeding in health services and the community, including through the Baby-friendly Hospital Initiative.",
+            "cleaned_text": "promoting appropriate infant and young child feeding practices through:\nimplementing the International Code of Marketing of Breast-milk Substitutes and subsequent relevant World Health Assembly resolutions;\nimplementing policies and practices to promote protection of working mothers;\nensuring access to quality counselling on infant and young child feeding during pregnancy and the first two years of life; and\npromoting, protecting and supporting breastfeeding in health services and the community, including through the Baby-friendly Hospital Initiative.",
+            "cleaned_items": [
+                "promoting appropriate infant and young child feeding practices through:",
+                "implementing the International Code of Marketing of Breast-milk Substitutes and subsequent relevant World Health Assembly resolutions;",
+                "implementing policies and practices to promote protection of working mothers;",
+                "ensuring access to quality counselling on infant and young child feeding during pregnancy and the first two years of life; and",
+                "promoting, protecting and supporting breastfeeding in health services and the community, including through the Baby-friendly Hospital Initiative."
+            ],
+            "nesting_depths": [
+                0,
+                1,
+                1,
+                1,
+                1
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0042",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 557,
+                    "chars_after": 557,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0043",
+            "block_type": "heading",
+            "block_order": 43,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "source_location": "html:h2[45]",
+            "original_text": "WHO response",
+            "cleaned_text": "WHO response",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0043",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 12,
+                    "chars_after": 12,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0044",
+            "block_type": "paragraph",
+            "block_order": 44,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "source_location": "html:p[46]",
+            "original_text": "WHO’s work to improve diets and nutrition is rooted in mandates from its Member States through resolutions of the World Health Assembly (WHA) and the United Nations General Assembly (UNGA). Momentum started with the WHO Global Strategy on Diet, Physical Activity and Health in 2004, which called for coordinated action across governments, civil society, the private sector and WHO to promote healthy diets and physical activity.",
+            "cleaned_text": "WHO’s work to improve diets and nutrition is rooted in mandates from its Member States through resolutions of the World Health Assembly (WHA) and the United Nations General Assembly (UNGA). Momentum started with the WHO Global Strategy on Diet, Physical Activity and Health in 2004, which called for coordinated action across governments, civil society, the private sector and WHO to promote healthy diets and physical activity.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0044",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 428,
+                    "chars_after": 428,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0045",
+            "block_type": "paragraph",
+            "block_order": 45,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "source_location": "html:p[47]",
+            "original_text": "Over time, further resolutions, including the Comprehensive implementation plan on maternal, infant and young child nutrition and its global targets, have shaped WHO’s work around three core areas:",
+            "cleaned_text": "Over time, further resolutions, including the Comprehensive implementation plan on maternal, infant and young child nutrition and its global targets, have shaped WHO’s work around three core areas:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0045",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 197,
+                    "chars_after": 197,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0046",
+            "block_type": "unordered_list",
+            "block_order": 46,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "source_location": "html:ul[48]",
+            "original_text": "target‑focused action;\nprotecting people from harmful dietary components and commercial practices; and\nmultisectoral action across systems.",
+            "cleaned_text": "target‑focused action;\nprotecting people from harmful dietary components and commercial practices; and\nmultisectoral action across systems.",
+            "cleaned_items": [
+                "target‑focused action;",
+                "protecting people from harmful dietary components and commercial practices; and",
+                "multisectoral action across systems."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0046",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 139,
+                    "chars_after": 139,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0047",
+            "block_type": "paragraph",
+            "block_order": 47,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "source_location": "html:p[49]",
+            "original_text": "Together, these resolutions require WHO to support all countries in ensuring that everyone, everywhere, can access healthy, safe and affordable diets throughout life.",
+            "cleaned_text": "Together, these resolutions require WHO to support all countries in ensuring that everyone, everywhere, can access healthy, safe and affordable diets throughout life.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0047",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 166,
+                    "chars_after": 166,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0048",
+            "block_type": "paragraph",
+            "block_order": 48,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "source_location": "html:p[50]",
+            "original_text": "1. Building the evidence: guidelines, standards and tools To fulfil these mandates, WHO turns nutrition science into practical, evidence‑based guidance. WHO has produced more than 15 guidelines over the last decade, including recommendations on reducing salt, sugars and unhealthy fats; eliminating industrially produced trans fats; improving complementary feeding; and supporting breastfeeding, among others.",
+            "cleaned_text": "1. Building the evidence: guidelines, standards and tools To fulfil these mandates, WHO turns nutrition science into practical, evidence‑based guidance. WHO has produced more than 15 guidelines over the last decade, including recommendations on reducing salt, sugars and unhealthy fats; eliminating industrially produced trans fats; improving complementary feeding; and supporting breastfeeding, among others.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0048",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 409,
+                    "chars_after": 409,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0049",
+            "block_type": "paragraph",
+            "block_order": 49,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "source_location": "html:p[51]",
+            "original_text": "2. Supporting action: turning evidence into impact WHO supports countries in implementing these policies through multiple initiatives. The REPLACE action package offers a roadmap to eliminate industrial trans fats and has already helped protect more than 50% of the global population. WHO also co‑leads major global efforts – including the Global Action Plan on Child Wasting, the Framework to Accelerate Anaemia Reduction and the Acceleration Plan to Stop Obesity – to support countries in developing national roadmaps and strengthening primary health‑care services",
+            "cleaned_text": "2. Supporting action: turning evidence into impact WHO supports countries in implementing these policies through multiple initiatives. The REPLACE action package offers a roadmap to eliminate industrial trans fats and has already helped protect more than 50% of the global population. WHO also co‑leads major global efforts – including the Global Action Plan on Child Wasting, the Framework to Accelerate Anaemia Reduction and the Acceleration Plan to Stop Obesity – to support countries in developing national roadmaps and strengthening primary health‑care services",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0049",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 566,
+                    "chars_after": 566,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_healthy_diet_blk_0050",
+            "block_type": "paragraph",
+            "block_order": 50,
+            "heading_hierarchy": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "source_location": "html:p[52]",
+            "original_text": "3. Monitoring progress: data for accountability WHO collaborates with FAO, UNICEF and academic partners to strengthen global monitoring of dietary patterns and food‑policy implementation. WHO uses low‑burden tools and standardized metrics to assess dietary intake at population level, enabling more frequent and comparable data collection . WHO also maintains the Global Database for Food and Nutrition Actions (GIFNA), which tracks more than 3100 food and nutrition policies worldwide, helping monitor progress and identify policy gaps.",
+            "cleaned_text": "3. Monitoring progress: data for accountability WHO collaborates with FAO, UNICEF and academic partners to strengthen global monitoring of dietary patterns and food‑policy implementation. WHO uses low‑burden tools and standardized metrics to assess dietary intake at population level, enabling more frequent and comparable data collection . WHO also maintains the Global Database for Food and Nutrition Actions (GIFNA), which tracks more than 3100 food and nutrition policies worldwide, helping monitor progress and identify policy gaps.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_healthy_diet_blk_0050",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 537,
+                    "chars_after": 537,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        }
+    ],
+    "operations": [
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0000",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 12,
+            "chars_after": 12,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0001",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 15,
+            "chars_after": 15,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0002",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 9,
+            "chars_after": 9,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0003",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 954,
+            "chars_after": 954,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0004",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 8,
+            "chars_after": 8,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0005",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 168,
+            "chars_after": 168,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0006",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 334,
+            "chars_after": 334,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0007",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 237,
+            "chars_after": 237,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0008",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 118,
+            "chars_after": 118,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0009",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 472,
+            "chars_after": 472,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0010",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 85,
+            "chars_after": 85,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0011",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 29,
+            "chars_after": 29,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0012",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 13,
+            "chars_after": 13,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0013",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 345,
+            "chars_after": 345,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0014",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 793,
+            "chars_after": 793,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0015",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 266,
+            "chars_after": 266,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0016",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 6,
+            "chars_after": 6,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0017",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 944,
+            "chars_after": 944,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0018",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 4,
+            "chars_after": 4,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0019",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 320,
+            "chars_after": 320,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0020",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 2066,
+            "chars_after": 2066,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0021",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 7,
+            "chars_after": 7,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0022",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 372,
+            "chars_after": 372,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0023",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 791,
+            "chars_after": 791,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0024",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 25,
+            "chars_after": 25,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0025",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 368,
+            "chars_after": 368,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0026",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 1761,
+            "chars_after": 1761,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0027",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 38,
+            "chars_after": 38,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0028",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 659,
+            "chars_after": 659,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0029",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 776,
+            "chars_after": 776,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0030",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 5,
+            "chars_after": 5,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0031",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 588,
+            "chars_after": 588,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0032",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 180,
+            "chars_after": 180,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0033",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 30,
+            "chars_after": 30,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0034",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 208,
+            "chars_after": 208,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0035",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 127,
+            "chars_after": 127,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0036",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 649,
+            "chars_after": 649,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0037",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 28,
+            "chars_after": 28,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0038",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 618,
+            "chars_after": 618,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0039",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 277,
+            "chars_after": 277,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0040",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 1256,
+            "chars_after": 1256,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0041",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 980,
+            "chars_after": 980,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0042",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 557,
+            "chars_after": 557,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0043",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 12,
+            "chars_after": 12,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0044",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 428,
+            "chars_after": 428,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0045",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 197,
+            "chars_after": 197,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0046",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 139,
+            "chars_after": 139,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0047",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 166,
+            "chars_after": 166,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0048",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 409,
+            "chars_after": 409,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0049",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 566,
+            "chars_after": 566,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_healthy_diet_blk_0050",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 537,
+            "chars_after": 537,
+            "changed": false
+        }
+    ],
+    "preservation_result": {
+        "source_id": "who_healthy_diet",
+        "passed": true,
+        "checks": [
+            [
+                "block_alignment",
+                true
+            ],
+            [
+                "numbers_ranges_decimals",
+                true
+            ],
+            [
+                "inequality_symbols",
+                true
+            ],
+            [
+                "measurement_units",
+                true
+            ],
+            [
+                "medical_negations",
+                true
+            ],
+            [
+                "tamil_unicode",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "lists_preserved",
+                true
+            ],
+            [
+                "tables_preserved",
+                true
+            ],
+            [
+                "references_and_footnotes",
+                true
+            ]
+        ],
+        "flags": [],
+        "missing_numbers_or_units": [],
+        "missing_negations": [],
+        "missing_warnings": [],
+        "tamil_script_preserved": true,
+        "block_count_matched": true
+    },
+    "requires_review": false,
+    "cleaning_warnings": [],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

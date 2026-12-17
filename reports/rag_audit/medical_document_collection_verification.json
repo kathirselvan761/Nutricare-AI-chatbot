@@ -1,0 +1,159 @@
+{
+    "project": "NutriCare AI Chatbot",
+    "step": "12.5",
+    "timestamp_utc": "2026-12-17T01:18:46.833234+00:00",
+    "overall_status": "PASS",
+    "total_checks": 13,
+    "passed_checks": 13,
+    "failed_checks": 0,
+    "offline_checks": [
+        {
+            "section": "OFFLINE",
+            "name": "Correct Python environment",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Python 3.12.0 in .venv312"
+        },
+        {
+            "section": "OFFLINE",
+            "name": "Existing source registry compatibility",
+            "status": "PASS",
+            "passed": true,
+            "detail": "11 orgs, 20 docs"
+        },
+        {
+            "section": "OFFLINE",
+            "name": "Collection configuration & limits",
+            "status": "PASS",
+            "passed": true,
+            "detail": "max_doc=26214400, max_total=262144000, max_docs=25, max_redirects=3"
+        },
+        {
+            "section": "OFFLINE",
+            "name": "License verification & download permission enforcement",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Unknown/missing license blocked from download"
+        },
+        {
+            "section": "OFFLINE",
+            "name": "Secure URL validation",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Rejected 7 unsafe URL patterns"
+        },
+        {
+            "section": "OFFLINE",
+            "name": "DNS pinning and redirect protection",
+            "status": "PASS",
+            "passed": true,
+            "detail": "DNS rebinding and unsafe redirects blocked"
+        },
+        {
+            "section": "OFFLINE",
+            "name": "File integrity & duplicate protection",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Integrity & masquerade detection verified"
+        },
+        {
+            "section": "OFFLINE",
+            "name": "Existing ML safety restrictions",
+            "status": "PASS",
+            "passed": true,
+            "detail": "ML research disabled, clinical_use_allowed=False"
+        },
+        {
+            "section": "OFFLINE",
+            "name": "Existing production file preservation",
+            "status": "PASS",
+            "passed": true,
+            "detail": "All 51 baseline production/ML/STEP-12.4 files unchanged"
+        }
+    ],
+    "live_artifact_checks": [
+        {
+            "section": "LIVE_ARTIFACTS",
+            "name": "Organization verification evidence consistency",
+            "status": "PASS",
+            "passed": true,
+            "detail": "11 orgs (9 verified, 2 pending)"
+        },
+        {
+            "section": "LIVE_ARTIFACTS",
+            "name": "Candidate discovery metadata manifest",
+            "status": "PASS",
+            "passed": true,
+            "detail": "25 candidate documents recorded"
+        },
+        {
+            "section": "LIVE_ARTIFACTS",
+            "name": "Collection manifest, raw file integrity, and duplicate hashes",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Verified 20 raw files & metadata JSONs cleanly"
+        },
+        {
+            "section": "LIVE_ARTIFACTS",
+            "name": "Pending clinical review, zero unauthorized ingestion, zero patient-facing",
+            "status": "PASS",
+            "passed": true,
+            "detail": "20 pending clinical reviews, 0 approved, 0 eligible, patient_facing=False"
+        }
+    ],
+    "live_collection_summary": {
+        "total_organizations": 11,
+        "verified_organizations": 9,
+        "pending_organizations": 2,
+        "discovered_documents": 25,
+        "downloaded_documents": 20,
+        "blocked_documents": 5,
+        "registered_documents": 20,
+        "eligible_documents": 0,
+        "english_documents": 20,
+        "tamil_documents": 0,
+        "represented_domains": [
+            "general_nutrition",
+            "diabetes",
+            "prediabetes",
+            "hypertension",
+            "masld",
+            "obesity",
+            "cardiovascular_disease",
+            "dyslipidemia",
+            "thyroid_disorders",
+            "chronic_kidney_disease",
+            "pcos",
+            "anemia",
+            "digestive_disorders",
+            "food_allergies",
+            "food_intolerances",
+            "seasonal_nutrition",
+            "hydration",
+            "physical_activity",
+            "general_medication_education",
+            "ncd_prevention"
+        ],
+        "domains_with_eligible_docs": [],
+        "missing_domains": [
+            "emergency_guidance"
+        ],
+        "download_permissions_verified": 20,
+        "rag_permissions_verified": 20,
+        "unknown_licenses": 0,
+        "pending_clinical_reviews": 20,
+        "approved_clinical_reviews": 0,
+        "total_downloaded_bytes": 2590609,
+        "clinical_use_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "safety": {
+        "gemini_api_requests": 0,
+        "live_ml_prediction_requests": 0,
+        "embedding_models_downloaded": 0,
+        "real_patient_data_used": false,
+        "clinical_use_allowed": false,
+        "patient_facing_medical_use_allowed": false,
+        "existing_ml_models_modified": false
+    }
+}

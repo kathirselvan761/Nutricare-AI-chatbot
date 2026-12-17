@@ -1,0 +1,1241 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_pcos",
+    "organization_id": "medlineplus",
+    "document_title": "Polycystic Ovary Syndrome",
+    "raw_file_sha256": "4f50f4a73ad26efe41b5e3de99e1f3942b589c99c8997af06b474449146235cf",
+    "extracted_document_sha256": "880f98a3cc0fb1898c4cd04d91a55352daa519da4d65f5f23e9e824139a7e327",
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "cleaned_timestamp": "2026-12-17T02:24:04.094051+00:00",
+    "cleaned_blocks": [
+        {
+            "block_id": "medlineplus_pcos_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome"
+            ],
+            "source_location": "html:#mplus-content article .page-info h1",
+            "original_text": "Polycystic Ovary Syndrome",
+            "cleaned_text": "Polycystic Ovary Syndrome",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 1,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0000",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 25,
+                    "chars_after": 25,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0001",
+            "block_type": "note",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome"
+            ],
+            "source_location": "html:#mplus-content article .page-info .alsocalled",
+            "original_text": "Also called: PCOS, Stein-Leventhal Syndrome",
+            "cleaned_text": "Also called: PCOS, Stein-Leventhal Syndrome",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": "provenance_note",
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0001",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 43,
+                    "chars_after": 43,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0002",
+            "block_type": "heading",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What is polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:h3[1]",
+            "original_text": "What is polycystic ovary syndrome (PCOS)?",
+            "cleaned_text": "What is polycystic ovary syndrome (PCOS)?",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0002",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 41,
+                    "chars_after": 41,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0003",
+            "block_type": "paragraph",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What is polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:p[2]",
+            "original_text": "Polycystic ovary syndrome (PCOS), also known as polyendocrine metabolic ovary syndrome (PMOS), is the name of a hormonal disorder . PCOS affects the ovaries, as well as many other parts of the body.",
+            "cleaned_text": "Polycystic ovary syndrome (PCOS), also known as polyendocrine metabolic ovary syndrome (PMOS), is the name of a hormonal disorder . PCOS affects the ovaries, as well as many other parts of the body.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0003",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 198,
+                    "chars_after": 198,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What is polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:p[3]",
+            "original_text": "If you have PCOS, you usually have at least two of these problems:",
+            "cleaned_text": "If you have PCOS, you usually have at least two of these problems:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0004",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 66,
+                    "chars_after": 66,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0005",
+            "block_type": "unordered_list",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What is polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:ul[4]",
+            "original_text": "Not ovulating. Normally, your ovaries make the egg that is released each month as part of a healthy menstrual cycle . This is called ovulation. But with PCOS, the egg may not develop as it should, or it may not be released during ovulation. Your periods may be irregular, or you may not have them at all.\nHigh levels of androgens. Androgens are hormones that are important for normal male sexual development. Women normally make smaller amounts of androgens. Having higher levels of androgens can cause you to have extra body or facial hair (called hirsutism).\nGrowths in one or both ovaries . These growths are often clumps of ovarian follicles that have stopped developing. They may appear as cysts , which are small fluid-filled sacs",
+            "cleaned_text": "Not ovulating. Normally, your ovaries make the egg that is released each month as part of a healthy menstrual cycle . This is called ovulation. But with PCOS, the egg may not develop as it should, or it may not be released during ovulation. Your periods may be irregular, or you may not have them at all.\nHigh levels of androgens. Androgens are hormones that are important for normal male sexual development. Women normally make smaller amounts of androgens. Having higher levels of androgens can cause you to have extra body or facial hair (called hirsutism).\nGrowths in one or both ovaries . These growths are often clumps of ovarian follicles that have stopped developing. They may appear as cysts , which are small fluid-filled sacs",
+            "cleaned_items": [
+                "Not ovulating. Normally, your ovaries make the egg that is released each month as part of a healthy menstrual cycle . This is called ovulation. But with PCOS, the egg may not develop as it should, or it may not be released during ovulation. Your periods may be irregular, or you may not have them at all.",
+                "High levels of androgens. Androgens are hormones that are important for normal male sexual development. Women normally make smaller amounts of androgens. Having higher levels of androgens can cause you to have extra body or facial hair (called hirsutism).",
+                "Growths in one or both ovaries . These growths are often clumps of ovarian follicles that have stopped developing. They may appear as cysts , which are small fluid-filled sacs"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0005",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 736,
+                    "chars_after": 736,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What is polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:p[5]",
+            "original_text": "Although it's less common, you may not have growths in your ovaries. You may only have symptoms of PCOS, not ovulate, and have high levels of androgens.",
+            "cleaned_text": "Although it's less common, you may not have growths in your ovaries. You may only have symptoms of PCOS, not ovulate, and have high levels of androgens.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0006",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 152,
+                    "chars_after": 152,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0007",
+            "block_type": "heading",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What causes polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:h3[6]",
+            "original_text": "What causes polycystic ovary syndrome (PCOS)?",
+            "cleaned_text": "What causes polycystic ovary syndrome (PCOS)?",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0007",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 45,
+                    "chars_after": 45,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0008",
+            "block_type": "paragraph",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What causes polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:p[7]",
+            "original_text": "The exact cause of PCOS is unknown. Research has shown that different factors may play a role, including:",
+            "cleaned_text": "The exact cause of PCOS is unknown. Research has shown that different factors may play a role, including:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0008",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 105,
+                    "chars_after": 105,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0009",
+            "block_type": "unordered_list",
+            "block_order": 9,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What causes polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:ul[8]",
+            "original_text": "Genetics . PCOS tends to run in families.\nImbalances in androgen levels.\nInsulin resistance. This is a condition in which your body can't use insulin properly. Insulin is a hormone that helps move blood glucose (also called blood sugar) into your cells to give them energy. Insulin resistance can lead to high blood glucose levels.",
+            "cleaned_text": "Genetics . PCOS tends to run in families.\nImbalances in androgen levels.\nInsulin resistance. This is a condition in which your body can't use insulin properly. Insulin is a hormone that helps move blood glucose (also called blood sugar) into your cells to give them energy. Insulin resistance can lead to high blood glucose levels.",
+            "cleaned_items": [
+                "Genetics . PCOS tends to run in families.",
+                "Imbalances in androgen levels.",
+                "Insulin resistance. This is a condition in which your body can't use insulin properly. Insulin is a hormone that helps move blood glucose (also called blood sugar) into your cells to give them energy. Insulin resistance can lead to high blood glucose levels."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0009",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 331,
+                    "chars_after": 331,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0010",
+            "block_type": "heading",
+            "block_order": 10,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What are the symptoms of polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:h3[9]",
+            "original_text": "What are the symptoms of polycystic ovary syndrome (PCOS)?",
+            "cleaned_text": "What are the symptoms of polycystic ovary syndrome (PCOS)?",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0010",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 58,
+                    "chars_after": 58,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0011",
+            "block_type": "paragraph",
+            "block_order": 11,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What are the symptoms of polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:p[10]",
+            "original_text": "PCOS often develops as young as age 11 or 12, around the time of your first period. But you can develop it later.",
+            "cleaned_text": "PCOS often develops as young as age 11 or 12, around the time of your first period. But you can develop it later.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0011",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 113,
+                    "chars_after": 113,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0012",
+            "block_type": "paragraph",
+            "block_order": 12,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What are the symptoms of polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:p[11]",
+            "original_text": "The symptoms can vary from person to person. Some women have few or even no symptoms. They may not realize they have PCOS until they have trouble getting pregnant. Other women may have more severe symptoms.",
+            "cleaned_text": "The symptoms can vary from person to person. Some women have few or even no symptoms. They may not realize they have PCOS until they have trouble getting pregnant. Other women may have more severe symptoms.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0012",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 206,
+                    "chars_after": 206,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0013",
+            "block_type": "paragraph",
+            "block_order": 13,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What are the symptoms of polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:p[12]",
+            "original_text": "The symptoms of PCOS may include:",
+            "cleaned_text": "The symptoms of PCOS may include:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0013",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 33,
+                    "chars_after": 33,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0014",
+            "block_type": "unordered_list",
+            "block_order": 14,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What are the symptoms of polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:ul[13]",
+            "original_text": "Irregular or missed menstrual periods.\nToo much hair on the face, chest, stomach, or thighs.\nObesity , weight gain, or trouble losing weight.\nSevere acne which may be hard to treat.\nOily skin.\nPatches of thickened dark skin (called acanthosis nigricans).\nInfertility . PCOS is one of the most common causes of infertility. But many women with PCOS can still get pregnant.",
+            "cleaned_text": "Irregular or missed menstrual periods.\nToo much hair on the face, chest, stomach, or thighs.\nObesity , weight gain, or trouble losing weight.\nSevere acne which may be hard to treat.\nOily skin.\nPatches of thickened dark skin (called acanthosis nigricans).\nInfertility . PCOS is one of the most common causes of infertility. But many women with PCOS can still get pregnant.",
+            "cleaned_items": [
+                "Irregular or missed menstrual periods.",
+                "Too much hair on the face, chest, stomach, or thighs.",
+                "Obesity , weight gain, or trouble losing weight.",
+                "Severe acne which may be hard to treat.",
+                "Oily skin.",
+                "Patches of thickened dark skin (called acanthosis nigricans).",
+                "Infertility . PCOS is one of the most common causes of infertility. But many women with PCOS can still get pregnant."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0014",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 371,
+                    "chars_after": 371,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0015",
+            "block_type": "heading",
+            "block_order": 15,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What other health problems are linked to polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:h3[14]",
+            "original_text": "What other health problems are linked to polycystic ovary syndrome (PCOS)?",
+            "cleaned_text": "What other health problems are linked to polycystic ovary syndrome (PCOS)?",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0015",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 74,
+                    "chars_after": 74,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0016",
+            "block_type": "paragraph",
+            "block_order": 16,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What other health problems are linked to polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:p[15]",
+            "original_text": "PCOS is linked to many other health problems, including:",
+            "cleaned_text": "PCOS is linked to many other health problems, including:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0016",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 56,
+                    "chars_after": 56,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0017",
+            "block_type": "unordered_list",
+            "block_order": 17,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What other health problems are linked to polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:ul[16]",
+            "original_text": "Insulin resistance, which can lead to prediabetes and type 2 diabetes .\nHeart disease . Having PCOS increases your risk, and this risk goes up as you age.\nHigh blood pressure .\nHigh LDL (\"bad\") cholesterol and low HDL (\"good\") cholesterol . This increases your risk of heart disease .\nEndometrial hyperplasia, a condition in which the lining of your uterus, or womb, becomes too thick. This can increase your risk for endometrial cancer, also called uterine cancer .\nSleep apnea , a disorder that causes you to repeatedly stop breathing during sleep.\nDepression and anxiety .",
+            "cleaned_text": "Insulin resistance, which can lead to prediabetes and type 2 diabetes .\nHeart disease . Having PCOS increases your risk, and this risk goes up as you age.\nHigh blood pressure .\nHigh LDL (\"bad\") cholesterol and low HDL (\"good\") cholesterol . This increases your risk of heart disease .\nEndometrial hyperplasia, a condition in which the lining of your uterus, or womb, becomes too thick. This can increase your risk for endometrial cancer, also called uterine cancer .\nSleep apnea , a disorder that causes you to repeatedly stop breathing during sleep.\nDepression and anxiety .",
+            "cleaned_items": [
+                "Insulin resistance, which can lead to prediabetes and type 2 diabetes .",
+                "Heart disease . Having PCOS increases your risk, and this risk goes up as you age.",
+                "High blood pressure .",
+                "High LDL (\"bad\") cholesterol and low HDL (\"good\") cholesterol . This increases your risk of heart disease .",
+                "Endometrial hyperplasia, a condition in which the lining of your uterus, or womb, becomes too thick. This can increase your risk for endometrial cancer, also called uterine cancer .",
+                "Sleep apnea , a disorder that causes you to repeatedly stop breathing during sleep.",
+                "Depression and anxiety ."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0017",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 575,
+                    "chars_after": 575,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0018",
+            "block_type": "paragraph",
+            "block_order": 18,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What other health problems are linked to polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:p[17]",
+            "original_text": "Although there are links between PCOS and these conditions, researchers do not know whether:",
+            "cleaned_text": "Although there are links between PCOS and these conditions, researchers do not know whether:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0018",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 92,
+                    "chars_after": 92,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0019",
+            "block_type": "unordered_list",
+            "block_order": 19,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What other health problems are linked to polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:ul[18]",
+            "original_text": "PCOS causes some of these problems\nSome of these problems cause PCOS, OR\nThere are other conditions that cause both PCOS and these other health problems",
+            "cleaned_text": "PCOS causes some of these problems\nSome of these problems cause PCOS, OR\nThere are other conditions that cause both PCOS and these other health problems",
+            "cleaned_items": [
+                "PCOS causes some of these problems",
+                "Some of these problems cause PCOS, OR",
+                "There are other conditions that cause both PCOS and these other health problems"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0019",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 152,
+                    "chars_after": 152,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0020",
+            "block_type": "paragraph",
+            "block_order": 20,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What other health problems are linked to polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:p[19]",
+            "original_text": "Not everyone who has PCOS will have all these problems. However, you and your health care provider may want to monitor your health for signs of them, so they can be treated early.",
+            "cleaned_text": "Not everyone who has PCOS will have all these problems. However, you and your health care provider may want to monitor your health for signs of them, so they can be treated early.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0020",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 179,
+                    "chars_after": 179,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0021",
+            "block_type": "heading",
+            "block_order": 21,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "How is polycystic ovary syndrome (PCOS) diagnosed?"
+            ],
+            "source_location": "html:h3[20]",
+            "original_text": "How is polycystic ovary syndrome (PCOS) diagnosed?",
+            "cleaned_text": "How is polycystic ovary syndrome (PCOS) diagnosed?",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0021",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 50,
+                    "chars_after": 50,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0022",
+            "block_type": "paragraph",
+            "block_order": 22,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "How is polycystic ovary syndrome (PCOS) diagnosed?"
+            ],
+            "source_location": "html:p[21]",
+            "original_text": "There is no specific test for PCOS. To find out if you have PCOS, your provider:",
+            "cleaned_text": "There is no specific test for PCOS. To find out if you have PCOS, your provider:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0022",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 80,
+                    "chars_after": 80,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0023",
+            "block_type": "unordered_list",
+            "block_order": 23,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "How is polycystic ovary syndrome (PCOS) diagnosed?"
+            ],
+            "source_location": "html:ul[22]",
+            "original_text": "Will do a physical exam, which will include looking for the physical signs of PCOS.\nWill ask about your medical history and family health history.\nMay do a pelvic exam to check for signs of extra male hormones and to see if your ovaries are enlarged or swollen.\nMay order a pelvic ultrasound to look for growths on your ovaries and check the thickness of your endometrium (the lining of your uterus, or womb).\nMay order blood tests, including tests to check your hormone levels.",
+            "cleaned_text": "Will do a physical exam, which will include looking for the physical signs of PCOS.\nWill ask about your medical history and family health history.\nMay do a pelvic exam to check for signs of extra male hormones and to see if your ovaries are enlarged or swollen.\nMay order a pelvic ultrasound to look for growths on your ovaries and check the thickness of your endometrium (the lining of your uterus, or womb).\nMay order blood tests, including tests to check your hormone levels.",
+            "cleaned_items": [
+                "Will do a physical exam, which will include looking for the physical signs of PCOS.",
+                "Will ask about your medical history and family health history.",
+                "May do a pelvic exam to check for signs of extra male hormones and to see if your ovaries are enlarged or swollen.",
+                "May order a pelvic ultrasound to look for growths on your ovaries and check the thickness of your endometrium (the lining of your uterus, or womb).",
+                "May order blood tests, including tests to check your hormone levels."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0023",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 478,
+                    "chars_after": 478,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0024",
+            "block_type": "heading",
+            "block_order": 24,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What are the treatments for polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:h3[23]",
+            "original_text": "What are the treatments for polycystic ovary syndrome (PCOS)?",
+            "cleaned_text": "What are the treatments for polycystic ovary syndrome (PCOS)?",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0024",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 61,
+                    "chars_after": 61,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0025",
+            "block_type": "paragraph",
+            "block_order": 25,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What are the treatments for polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:p[24]",
+            "original_text": "Treatments for PCOS can help you manage your symptoms. The treatments may include:",
+            "cleaned_text": "Treatments for PCOS can help you manage your symptoms. The treatments may include:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0025",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 82,
+                    "chars_after": 82,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "medlineplus_pcos_blk_0026",
+            "block_type": "unordered_list",
+            "block_order": 26,
+            "heading_hierarchy": [
+                "Polycystic Ovary Syndrome",
+                "What are the treatments for polycystic ovary syndrome (PCOS)?"
+            ],
+            "source_location": "html:ul[25]",
+            "original_text": "Lifestyle changes, which can help reduce many symptoms. They can also lower your risk for or help manage related health problems. These changes include:\nMaintaining a healthy weight\nGetting regular physical activity\nEating healthy foods\nMedicines:\nHormonal birth control , such as pills, shots, and IUDs, can make your period more regular. They may also help remove acne and extra facial and body hair. But it's only an option if you're not currently trying to get pregnant.\nAnti-androgen medicines, which block the effect of androgens. This can help reduce hair loss on your head, the growth of facial and body hair, and acne. Providers do use them to help with these symptoms, but anti-androgen medicines are not approved by the U.S. Food and Drug Administration (FDA) to treat PCOS. These medicines can cause problems during pregnancy. Your provider may have you take them with birth control (to prevent pregnancy).\nInsulin-sensitizing medicines, which are medicines that are used to treat type 2 diabetes. They improve insulin resistance and keep your blood glucose levels steady. They may also lower your androgen levels. They are not approved by the FDA to treat PCOS. But they may help with your symptoms.\nMedicines for acne. These medicines come in pills, creams, or gels.\nTreatments for hair removal, such as facial hair removal creams, laser hair removal, and electrolysis.\nFertility treatments if you are having trouble getting pregnant. They include medicines and procedures such as in vitro fertilization (IVF) .",
+            "cleaned_text": "Lifestyle changes, which can help reduce many symptoms. They can also lower your risk for or help manage related health problems. These changes include:\nMaintaining a healthy weight\nGetting regular physical activity\nEating healthy foods\nMedicines:\nHormonal birth control , such as pills, shots, and IUDs, can make your period more regular. They may also help remove acne and extra facial and body hair. But it's only an option if you're not currently trying to get pregnant.\nAnti-androgen medicines, which block the effect of androgens. This can help reduce hair loss on your head, the growth of facial and body hair, and acne. Providers do use them to help with these symptoms, but anti-androgen medicines are not approved by the U.S. Food and Drug Administration (FDA) to treat PCOS. These medicines can cause problems during pregnancy. Your provider may have you take them with birth control (to prevent pregnancy).\nInsulin-sensitizing medicines, which are medicines that are used to treat type 2 diabetes. They improve insulin resistance and keep your blood glucose levels steady. They may also lower your androgen levels. They are not approved by the FDA to treat PCOS. But they may help with your symptoms.\nMedicines for acne. These medicines come in pills, creams, or gels.\nTreatments for hair removal, such as facial hair removal creams, laser hair removal, and electrolysis.\nFertility treatments if you are having trouble getting pregnant. They include medicines and procedures such as in vitro fertilization (IVF) .",
+            "cleaned_items": [
+                "Lifestyle changes, which can help reduce many symptoms. They can also lower your risk for or help manage related health problems. These changes include:",
+                "Maintaining a healthy weight",
+                "Getting regular physical activity",
+                "Eating healthy foods",
+                "Medicines:",
+                "Hormonal birth control , such as pills, shots, and IUDs, can make your period more regular. They may also help remove acne and extra facial and body hair. But it's only an option if you're not currently trying to get pregnant.",
+                "Anti-androgen medicines, which block the effect of androgens. This can help reduce hair loss on your head, the growth of facial and body hair, and acne. Providers do use them to help with these symptoms, but anti-androgen medicines are not approved by the U.S. Food and Drug Administration (FDA) to treat PCOS. These medicines can cause problems during pregnancy. Your provider may have you take them with birth control (to prevent pregnancy).",
+                "Insulin-sensitizing medicines, which are medicines that are used to treat type 2 diabetes. They improve insulin resistance and keep your blood glucose levels steady. They may also lower your androgen levels. They are not approved by the FDA to treat PCOS. But they may help with your symptoms.",
+                "Medicines for acne. These medicines come in pills, creams, or gels.",
+                "Treatments for hair removal, such as facial hair removal creams, laser hair removal, and electrolysis.",
+                "Fertility treatments if you are having trouble getting pregnant. They include medicines and procedures such as in vitro fertilization (IVF) ."
+            ],
+            "nesting_depths": [
+                0,
+                1,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "medlineplus_pcos_blk_0026",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 1525,
+                    "chars_after": 1525,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        }
+    ],
+    "operations": [
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0000",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 25,
+            "chars_after": 25,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0001",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 43,
+            "chars_after": 43,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0002",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 41,
+            "chars_after": 41,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0003",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 198,
+            "chars_after": 198,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0004",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 66,
+            "chars_after": 66,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0005",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 736,
+            "chars_after": 736,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0006",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 152,
+            "chars_after": 152,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0007",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 45,
+            "chars_after": 45,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0008",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 105,
+            "chars_after": 105,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0009",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 331,
+            "chars_after": 331,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0010",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 58,
+            "chars_after": 58,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0011",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 113,
+            "chars_after": 113,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0012",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 206,
+            "chars_after": 206,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0013",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 33,
+            "chars_after": 33,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0014",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 371,
+            "chars_after": 371,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0015",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 74,
+            "chars_after": 74,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0016",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 56,
+            "chars_after": 56,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0017",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 575,
+            "chars_after": 575,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0018",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 92,
+            "chars_after": 92,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0019",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 152,
+            "chars_after": 152,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0020",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 179,
+            "chars_after": 179,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0021",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 50,
+            "chars_after": 50,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0022",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 80,
+            "chars_after": 80,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0023",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 478,
+            "chars_after": 478,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0024",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 61,
+            "chars_after": 61,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0025",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 82,
+            "chars_after": 82,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "medlineplus_pcos_blk_0026",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 1525,
+            "chars_after": 1525,
+            "changed": false
+        }
+    ],
+    "preservation_result": {
+        "source_id": "medlineplus_pcos",
+        "passed": true,
+        "checks": [
+            [
+                "block_alignment",
+                true
+            ],
+            [
+                "numbers_ranges_decimals",
+                true
+            ],
+            [
+                "inequality_symbols",
+                true
+            ],
+            [
+                "measurement_units",
+                true
+            ],
+            [
+                "medical_negations",
+                true
+            ],
+            [
+                "tamil_unicode",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "lists_preserved",
+                true
+            ],
+            [
+                "tables_preserved",
+                true
+            ],
+            [
+                "references_and_footnotes",
+                true
+            ]
+        ],
+        "flags": [],
+        "missing_numbers_or_units": [],
+        "missing_negations": [],
+        "missing_warnings": [],
+        "tamil_script_preserved": true,
+        "block_count_matched": true
+    },
+    "requires_review": false,
+    "cleaning_warnings": [],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

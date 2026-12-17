@@ -1,0 +1,84 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "cdc_healthy_eating",
+    "discovery": {
+        "source_id": "cdc_healthy_eating",
+        "organization_id": "cdc",
+        "document_title": "Tips for Healthy Eating for a Healthy Weight",
+        "document_type": "html",
+        "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+        "official_document_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+        "publication_date": "2024-05-15",
+        "last_updated_date": "2026-04-29",
+        "document_version": "official-web-edition",
+        "language": "en",
+        "medical_domains": [
+            "general_nutrition",
+            "obesity"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United States",
+        "license_reference": "CDC Public Domain Agency Materials",
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "usage_permission_status": "VERIFIED_ALLOWED",
+        "discovery_date": "2026-12-17",
+        "relevance_notes": "CDC guidance on balanced eating patterns and healthy weight.",
+        "known_limitations": [
+            "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+        ]
+    },
+    "license_evidence": {
+        "source_id": "cdc_healthy_eating",
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "license_reference": "CDC Public Domain Agency Materials",
+        "license_evidence_url": "https://www.cdc.gov/other/agencymaterials.html",
+        "verified_date": "2026-12-17",
+        "attribution_text": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+        "commercial_use_allowed": true,
+        "redistribution_allowed": true,
+        "restrictions": [
+            "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+        ],
+        "notes": "Verified directly against https://www.cdc.gov/other/agencymaterials.html."
+    },
+    "usage_permission": {
+        "source_id": "cdc_healthy_eating",
+        "public_reading_permitted": true,
+        "local_download_permitted": true,
+        "local_storage_permitted": true,
+        "text_extraction_permitted": true,
+        "indexing_embedding_permitted": true,
+        "rag_processing_permitted": true,
+        "quotation_permitted": true,
+        "redistribution_permitted": true,
+        "commercial_use_permitted": true,
+        "download_permission_status": "VERIFIED_ALLOWED",
+        "rag_permission_status": "VERIFIED_ALLOWED",
+        "attribution_required": true,
+        "attribution_text": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+        "missing_permissions": [],
+        "restrictions": [
+            "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+        ]
+    },
+    "download_result": {
+        "source_id": "cdc_healthy_eating",
+        "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+        "final_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+        "status": "DOWNLOADED",
+        "http_status": 200,
+        "content_type": "text/html",
+        "resolved_ip": "2600:140f:3:8a0::2461",
+        "local_file_path": "raw/cdc_healthy_eating.html",
+        "file_size_bytes": 53138,
+        "decompressed_size_bytes": 53138,
+        "file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+        "redirect_count": 0,
+        "downloaded_at_utc": "2026-12-17T01:01:03.842132+00:00",
+        "error_reason": null
+    },
+    "verified_file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

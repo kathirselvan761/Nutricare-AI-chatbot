@@ -1,0 +1,299 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_cholesterol",
+    "provenance": {
+        "source_id": "medlineplus_cholesterol",
+        "organization_id": "medlineplus",
+        "document_title": "Cholesterol",
+        "source_url": "https://medlineplus.gov/cholesterol.html",
+        "official_document_url": "https://medlineplus.gov/cholesterol.html",
+        "document_version": "official-web-edition",
+        "publication_date": "1998-10-22",
+        "last_updated_date": "2025-03-18",
+        "language": "en",
+        "medical_domains": [
+            "dyslipidemia",
+            "cardiovascular_disease"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "United States",
+        "raw_file_sha256": "3a3ac394bc20a42ba54db26cbb3e83b413d81e2a203878b2d66da69c5a46ddf9",
+        "extracted_document_sha256": "d64380060cfdf3c9d9a6069eaccfe8fd1377d9c8c5a956a9f5386dfcb9ebb9d5"
+    },
+    "permissions": {
+        "license_status": "PUBLIC_DOMAIN_VERIFIED",
+        "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+        "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+        "usage_restrictions": [
+            "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+        ],
+        "refresh_requirements": null,
+        "freshness_status": "FRESH",
+        "cleaning_permitted": true,
+        "chunking_permitted": true,
+        "candidate_review_storage_permitted": true,
+        "rag_processing_permitted": true,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false,
+        "clinical_use_allowed": false
+    },
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "chunking_version": "nutricare-section-chunker/1.0.0",
+    "token_estimator_version": "nutricare-offline-token-estimator/1.0.0",
+    "exact_embedding_tokenizer_verified": false,
+    "cleaned_candidate_review_path": "processed/cleaned_candidate_review/medlineplus_cholesterol.json",
+    "chunks_candidate_review_path": "chunks/candidate_review/medlineplus_cholesterol.json",
+    "section_count": 8,
+    "chunk_count": 10,
+    "quality_result": {
+        "source_id": "medlineplus_cholesterol",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "nonempty_chunks_generated",
+                true
+            ],
+            [
+                "unique_deterministic_chunk_ids",
+                true
+            ],
+            [
+                "chunk_sha256_integrity",
+                true
+            ],
+            [
+                "source_provenance_consistent",
+                true
+            ],
+            [
+                "original_block_references_valid",
+                true
+            ],
+            [
+                "source_content_coverage_complete",
+                true
+            ],
+            [
+                "numerical_values_preserved",
+                true
+            ],
+            [
+                "medical_negations_preserved",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "tables_and_lists_preserved",
+                true
+            ],
+            [
+                "overlap_constraints_valid",
+                true
+            ],
+            [
+                "license_and_attribution_inherited",
+                true
+            ],
+            [
+                "clinical_and_ingestion_safety",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "total_chunks": 10,
+        "unique_chunks": 10,
+        "duplicate_chunks": 0,
+        "oversized_chunks": 0,
+        "original_block_count": 31,
+        "covered_block_count": 31,
+        "excluded_block_ids": [],
+        "source_coverage_ratio": 1.0,
+        "is_technically_valid": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "chunk_index_map": [
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0000_f4893cd7",
+            "chunk_index": 0,
+            "section_id": "medlineplus_cholesterol_sec_0000_19136752",
+            "heading_path": [
+                "Cholesterol"
+            ],
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0000",
+                "medlineplus_cholesterol_blk_0001"
+            ],
+            "estimated_token_count": 24,
+            "chunk_sha256": "76a32e359ebe81cdf5661af9a5756f07a50abb47bcf2238b854821d1e6c912bf",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0001_10cea439",
+            "chunk_index": 1,
+            "section_id": "medlineplus_cholesterol_sec_0001_7259c12a",
+            "heading_path": [
+                "Cholesterol",
+                "What is cholesterol?"
+            ],
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0002",
+                "medlineplus_cholesterol_blk_0003",
+                "medlineplus_cholesterol_blk_0004"
+            ],
+            "estimated_token_count": 176,
+            "chunk_sha256": "8df47003f794f388837ea5e792344fee1564e7878b0c2ddcba7688b3c7c27330",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0002_33164a02",
+            "chunk_index": 2,
+            "section_id": "medlineplus_cholesterol_sec_0002_6460c909",
+            "heading_path": [
+                "Cholesterol",
+                "What are HDL, LDL, and VLDL?"
+            ],
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0005",
+                "medlineplus_cholesterol_blk_0006",
+                "medlineplus_cholesterol_blk_0007"
+            ],
+            "estimated_token_count": 254,
+            "chunk_sha256": "c7c8308a20d389e01fb1ff4e80bdea884bc82b4f3e7e60f611c7d9c6f22d0d2b",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0003_db5a78a4",
+            "chunk_index": 3,
+            "section_id": "medlineplus_cholesterol_sec_0003_e52d005c",
+            "heading_path": [
+                "Cholesterol",
+                "What causes high cholesterol?"
+            ],
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0008",
+                "medlineplus_cholesterol_blk_0009",
+                "medlineplus_cholesterol_blk_0010"
+            ],
+            "estimated_token_count": 209,
+            "chunk_sha256": "b970a338552c92eccb351df45ad842b9db761d0af45d6968f3c8bd95cf15edf8",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0004_bfdc37cd",
+            "chunk_index": 4,
+            "section_id": "medlineplus_cholesterol_sec_0003_e52d005c",
+            "heading_path": [
+                "Cholesterol",
+                "What causes high cholesterol?"
+            ],
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0011"
+            ],
+            "estimated_token_count": 119,
+            "chunk_sha256": "a45564e3672f79081fa41c2cbe48060084f58e1effbdeed91e4cd7b9e3fda93c",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0005_a8d95a92",
+            "chunk_index": 5,
+            "section_id": "medlineplus_cholesterol_sec_0004_070ca249",
+            "heading_path": [
+                "Cholesterol",
+                "What can raise my risk of high cholesterol?"
+            ],
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0012",
+                "medlineplus_cholesterol_blk_0013",
+                "medlineplus_cholesterol_blk_0014"
+            ],
+            "estimated_token_count": 246,
+            "chunk_sha256": "7f84883d34cd97ce9f8da7cdcc5e9f462eb6905d7ddf165b646e626cdbcfb5e7",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0006_2708b561",
+            "chunk_index": 6,
+            "section_id": "medlineplus_cholesterol_sec_0004_070ca249",
+            "heading_path": [
+                "Cholesterol",
+                "What can raise my risk of high cholesterol?"
+            ],
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0012",
+                "medlineplus_cholesterol_blk_0013",
+                "medlineplus_cholesterol_blk_0014"
+            ],
+            "estimated_token_count": 143,
+            "chunk_sha256": "873f3d2c331f2c4b4083a3d44369a92e2ef85fc752995ae693144175bab7d5a0",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0007_85e1cff6",
+            "chunk_index": 7,
+            "section_id": "medlineplus_cholesterol_sec_0005_28b4f097",
+            "heading_path": [
+                "Cholesterol",
+                "What other health problems can high cholesterol cause?"
+            ],
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0015",
+                "medlineplus_cholesterol_blk_0016",
+                "medlineplus_cholesterol_blk_0017"
+            ],
+            "estimated_token_count": 195,
+            "chunk_sha256": "dab8a949a15dc55a95d89f30d7b72de288a2bc7819cd199f372c6f1324c72585",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0008_fba847fe",
+            "chunk_index": 8,
+            "section_id": "medlineplus_cholesterol_sec_0006_cdb5dde6",
+            "heading_path": [
+                "Cholesterol",
+                "How is high cholesterol diagnosed?"
+            ],
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0018",
+                "medlineplus_cholesterol_blk_0019",
+                "medlineplus_cholesterol_blk_0020",
+                "medlineplus_cholesterol_blk_0021",
+                "medlineplus_cholesterol_blk_0022",
+                "medlineplus_cholesterol_blk_0023",
+                "medlineplus_cholesterol_blk_0024",
+                "medlineplus_cholesterol_blk_0025"
+            ],
+            "estimated_token_count": 196,
+            "chunk_sha256": "cde1a31baae84b84f0fc1135c7e5e05da23c8d246b09aafa130bd72ed978ebfa",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "medlineplus_cholesterol_chk_0009_8c5f37c9",
+            "chunk_index": 9,
+            "section_id": "medlineplus_cholesterol_sec_0007_ccf8c613",
+            "heading_path": [
+                "Cholesterol",
+                "How can I lower my cholesterol?"
+            ],
+            "original_block_ids": [
+                "medlineplus_cholesterol_blk_0026",
+                "medlineplus_cholesterol_blk_0027",
+                "medlineplus_cholesterol_blk_0028",
+                "medlineplus_cholesterol_blk_0029",
+                "medlineplus_cholesterol_blk_0030"
+            ],
+            "estimated_token_count": 214,
+            "chunk_sha256": "38a3dd3ef842ea7436ffba5b27b188eb487d4fcd936308a2d87b55853b333684",
+            "quality_status": "PASS"
+        }
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

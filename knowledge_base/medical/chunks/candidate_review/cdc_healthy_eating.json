@@ -1,0 +1,581 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "cdc_healthy_eating",
+    "chunk_count": 9,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0000_9f1813b3",
+            "source_id": "cdc_healthy_eating",
+            "organization_id": "cdc",
+            "document_title": "Tips for Healthy Eating for a Healthy Weight",
+            "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "official_document_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-04-29",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "obesity"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_healthy_eating_sec_0000_c22ea483",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Key points"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0000",
+                "cdc_healthy_eating_blk_0001",
+                "cdc_healthy_eating_blk_0002"
+            ],
+            "original_source_locations": [
+                "html:main h1",
+                "html:#heading-xqbm-jyi-b[2]",
+                "html:ul[4]"
+            ],
+            "chunk_text": "[Tips for Healthy Eating for a Healthy Weight > Key points]\n- An eating plan that helps promote health and manage weight includes a variety of nutrient-dense foods.\n- Healthy eating patterns can help lower the risk for serious health problems.",
+            "character_count": 243,
+            "word_count": 41,
+            "estimated_token_count": 57,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+            "extracted_document_sha256": "3ebcfc87c554820971e406c84332013ff1dc983aca1f01eb366451b009354921",
+            "chunk_sha256": "10eb42836199a2f2cd8f5f5d9eeb355fe2822114f2ef104b682dd5b8075bdc4b",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0001_d7c37288",
+            "source_id": "cdc_healthy_eating",
+            "organization_id": "cdc",
+            "document_title": "Tips for Healthy Eating for a Healthy Weight",
+            "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "official_document_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-04-29",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "obesity"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_healthy_eating_sec_0001_718bf12e",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Why it's important"
+            ],
+            "chunk_index": 1,
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0003",
+                "cdc_healthy_eating_blk_0004"
+            ],
+            "original_source_locations": [
+                "html:#heading-kxi5189xgh[14]",
+                "html:p[15]"
+            ],
+            "chunk_text": "[Tips for Healthy Eating for a Healthy Weight > Why it's important]\nPeople with healthy eating patterns live longer and are at lower risk for serious health problems such as heart disease, type 2 diabetes, and obesity. For people with chronic diseases, healthy eating can help manage these conditions and prevent complications.",
+            "character_count": 327,
+            "word_count": 52,
+            "estimated_token_count": 81,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+            "extracted_document_sha256": "3ebcfc87c554820971e406c84332013ff1dc983aca1f01eb366451b009354921",
+            "chunk_sha256": "f9366d4dcbb2d43b745be51a25c58d3bf1e8a5a68087223fdeee2139b55b2bb9",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0002_c1eae3b5",
+            "source_id": "cdc_healthy_eating",
+            "organization_id": "cdc",
+            "document_title": "Tips for Healthy Eating for a Healthy Weight",
+            "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "official_document_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-04-29",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "obesity"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_healthy_eating_sec_0001_718bf12e",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Why it's important"
+            ],
+            "chunk_index": 2,
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0005",
+                "cdc_healthy_eating_blk_0006",
+                "cdc_healthy_eating_blk_0007"
+            ],
+            "original_source_locations": [
+                "html:p[16]",
+                "html:ul[17]",
+                "html:p[18]"
+            ],
+            "chunk_text": "[Tips for Healthy Eating for a Healthy Weight > Why it's important]\nFor people with chronic diseases, healthy eating can help manage these conditions and prevent complications.\n\nAccording to the Dietary Guidelines for Americans , a healthy eating plan:\n- Emphasizes vegetables, fruits, protein, diary without added sugars, healthy fats, and whole grains.\n- Includes healthful protein options, such as seafood, meats, poultry, eggs, legumes (beans and peas), soy products, nuts, and seeds.\n- Is low in added sugars , sodium (salt) , saturated fats, trans fats, and cholesterol.\n- Stays within your daily calorie needs . You can calculate your daily calorie needs by your age, sex, height, weight, and activity level.\n\nKeep reading for specific tips for vegetables, fruits, protein foods, and dairy with no added sugars.",
+            "character_count": 818,
+            "word_count": 129,
+            "estimated_token_count": 218,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "cdc_healthy_eating_chk_0001_d7c37288",
+                "overlap_estimated_tokens": 26,
+                "overlap_preview": "For people with chronic diseases, healthy eating can help manage these conditions and prevent complications."
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+            "extracted_document_sha256": "3ebcfc87c554820971e406c84332013ff1dc983aca1f01eb366451b009354921",
+            "chunk_sha256": "cac216fc44d923798a0824aedd14ea3afe53325b111c04fdaf682a2178425dd1",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0003_ce01d3ae",
+            "source_id": "cdc_healthy_eating",
+            "organization_id": "cdc",
+            "document_title": "Tips for Healthy Eating for a Healthy Weight",
+            "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "official_document_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-04-29",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "obesity"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_healthy_eating_sec_0002_4f6594b2",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Vegetables"
+            ],
+            "chunk_index": 3,
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0008",
+                "cdc_healthy_eating_blk_0009",
+                "cdc_healthy_eating_blk_0010"
+            ],
+            "original_source_locations": [
+                "html:#heading-z5ibzaohmz[21]",
+                "html:p[22]",
+                "html:p[23]"
+            ],
+            "chunk_text": "[Tips for Healthy Eating for a Healthy Weight > Vegetables]\nAdd variety to grilled or steamed vegetables with an herb such as rosemary. You can also sauté (pan-fry) vegetables in a non-stick pan with a small amount of olive oil cooking spray. Or try frozen or canned vegetables for a quick side dish—just microwave and serve. Frozen peppers, broccoli, or onions can give stews and omelets a quick and convenient boost of color and nutrients.\n\nLook for frozen and canned vegetables without added salt.",
+            "character_count": 500,
+            "word_count": 84,
+            "estimated_token_count": 131,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+            "extracted_document_sha256": "3ebcfc87c554820971e406c84332013ff1dc983aca1f01eb366451b009354921",
+            "chunk_sha256": "f73ab6e8b8c188e66b58470a394dfff4a3e7a0286fb9dc972987742b20f0b8d8",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0004_edd5c1a4",
+            "source_id": "cdc_healthy_eating",
+            "organization_id": "cdc",
+            "document_title": "Tips for Healthy Eating for a Healthy Weight",
+            "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "official_document_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-04-29",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "obesity"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_healthy_eating_sec_0003_ed8e8653",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Fruits"
+            ],
+            "chunk_index": 4,
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0011",
+                "cdc_healthy_eating_blk_0012"
+            ],
+            "original_source_locations": [
+                "html:#heading-jktxtqnjaa[31]",
+                "html:p[32]"
+            ],
+            "chunk_text": "[Tips for Healthy Eating for a Healthy Weight > Fruits]\nFresh, frozen, or canned fruits are great choices. Try fruits beyond apples and bananas, such as mangos, pineapples, or kiwis. When fresh fruit is not in season, try a frozen, canned, or dried variety. Be aware that dried and canned fruit may contain added sugars or syrups. Choose canned varieties of fruit packed in water or in its own juice.",
+            "character_count": 400,
+            "word_count": 70,
+            "estimated_token_count": 95,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+            "extracted_document_sha256": "3ebcfc87c554820971e406c84332013ff1dc983aca1f01eb366451b009354921",
+            "chunk_sha256": "7cb3530a4131712db1e9e78ddb90675e918bb6d5ea9ad185296dd47529cfd3cc",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0005_0d8a5352",
+            "source_id": "cdc_healthy_eating",
+            "organization_id": "cdc",
+            "document_title": "Tips for Healthy Eating for a Healthy Weight",
+            "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "official_document_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-04-29",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "obesity"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_healthy_eating_sec_0004_ec858a47",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Protein foods"
+            ],
+            "chunk_index": 5,
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0013",
+                "cdc_healthy_eating_blk_0014"
+            ],
+            "original_source_locations": [
+                "html:#heading-z4yvl1qtz_[35]",
+                "html:p[36]"
+            ],
+            "chunk_text": "[Tips for Healthy Eating for a Healthy Weight > Protein foods]\nIf your favorite recipe calls for frying fish or breading chicken, try healthier variations by baking or grilling. Maybe even try beans in place of meats. Ask friends or search the internet and magazines for recipes with fewer calories. You might be surprised to find you have a new favorite dish!",
+            "character_count": 360,
+            "word_count": 62,
+            "estimated_token_count": 89,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+            "extracted_document_sha256": "3ebcfc87c554820971e406c84332013ff1dc983aca1f01eb366451b009354921",
+            "chunk_sha256": "dc063391230439aef7d9e04b6b9d8a04cec4d124f04fefb347f845448b5d4420",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0006_fa55d281",
+            "source_id": "cdc_healthy_eating",
+            "organization_id": "cdc",
+            "document_title": "Tips for Healthy Eating for a Healthy Weight",
+            "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "official_document_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-04-29",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "obesity"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_healthy_eating_sec_0005_472a42ca",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Dairy with no added sugars"
+            ],
+            "chunk_index": 6,
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0015",
+                "cdc_healthy_eating_blk_0016"
+            ],
+            "original_source_locations": [
+                "html:#heading-8gh_b_7ikh[39]",
+                "html:p[40]"
+            ],
+            "chunk_text": "[Tips for Healthy Eating for a Healthy Weight > Dairy with no added sugars]\nDairy is an excellent source of protein, healthy fats, vitamins, and minerals. In addition to milk, consider regular or Greek-style yogurt without added sugars. These come in a variety of flavors and can be a great dessert substitute. Lactose-free and lactose-reduced products, as well as fortified dairy alternatives, are also options.",
+            "character_count": 412,
+            "word_count": 65,
+            "estimated_token_count": 109,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+            "extracted_document_sha256": "3ebcfc87c554820971e406c84332013ff1dc983aca1f01eb366451b009354921",
+            "chunk_sha256": "4f431065d2cdee27849b470c0360f2c5a4b14a835ececb940446131119bc811c",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0007_7b8ba8b9",
+            "source_id": "cdc_healthy_eating",
+            "organization_id": "cdc",
+            "document_title": "Tips for Healthy Eating for a Healthy Weight",
+            "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "official_document_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-04-29",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "obesity"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_healthy_eating_sec_0006_6f08601c",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources"
+            ],
+            "chunk_index": 7,
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0017",
+                "cdc_healthy_eating_blk_0018",
+                "cdc_healthy_eating_blk_0019",
+                "cdc_healthy_eating_blk_0020",
+                "cdc_healthy_eating_blk_0021",
+                "cdc_healthy_eating_blk_0022",
+                "cdc_healthy_eating_blk_0023"
+            ],
+            "original_source_locations": [
+                "html:#heading-s34ovjzz9j[43]",
+                "html:p[44]",
+                "html:p[45]",
+                "html:p[46]",
+                "html:p[47]",
+                "html:p[48]",
+                "html:p[49]"
+            ],
+            "chunk_text": "[Tips for Healthy Eating for a Healthy Weight > Resources]\nRethink Your Drink\n\nHow to Reduce Sodium\n\nHealthy Eating Tips\n\nGood Nutrition Starts Early\n\nPlanning Meals\n\nGet Enough Sleep",
+            "character_count": 183,
+            "word_count": 29,
+            "estimated_token_count": 40,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+            "extracted_document_sha256": "3ebcfc87c554820971e406c84332013ff1dc983aca1f01eb366451b009354921",
+            "chunk_sha256": "4f819f9e9df0c09dfe3be187596ddc229b65b322cefdfd56524ca55992cbbee6",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "cdc_healthy_eating_chk_0008_4a1088cb",
+            "source_id": "cdc_healthy_eating",
+            "organization_id": "cdc",
+            "document_title": "Tips for Healthy Eating for a Healthy Weight",
+            "source_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "official_document_url": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/index.html",
+            "document_version": "official-web-edition",
+            "publication_date": "2024-05-15",
+            "last_updated_date": "2026-04-29",
+            "language": "en",
+            "medical_domains": [
+                "general_nutrition",
+                "obesity"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "cdc_healthy_eating_sec_0007_ae15e807",
+            "heading_path": [
+                "Tips for Healthy Eating for a Healthy Weight",
+                "Resources",
+                "Food Assistance and Food Systems Resources"
+            ],
+            "chunk_index": 8,
+            "original_block_ids": [
+                "cdc_healthy_eating_blk_0024",
+                "cdc_healthy_eating_blk_0025",
+                "cdc_healthy_eating_blk_0026"
+            ],
+            "original_source_locations": [
+                "html:h3[51]",
+                "html:div[52]",
+                "html:#content .callout-content-source"
+            ],
+            "chunk_text": "[Tips for Healthy Eating for a Healthy Weight > Resources > Food Assistance and Food Systems Resources]\nResources for food assistance in everyday situations, as well as before, during, and after emergencies and disasters. These resources are for individuals and organizations.\n\nContent Source: National Center for Chronic Disease Prevention and Health Promotion (NCCDPHP)",
+            "character_count": 371,
+            "word_count": 53,
+            "estimated_token_count": 99,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [
+                "Resources for food assistance in everyday situations, as well as before, during, and after emergencies and disasters. These resources are for individuals and organizations.",
+                "Content Source: National Center for Chronic Disease Prevention and Health Promotion (NCCDPHP)"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "CDC Public Domain Agency Materials",
+            "attribution_requirements": "Source: Centers for Disease Control and Prevention (CDC). Available free of charge at cdc.gov; use does not imply endorsement.",
+            "usage_restrictions": [
+                "CDC public domain requires agency attribution, no-endorsement disclaimer, substantive fidelity, and free-availability notice; non-U.S. copyright laws may vary."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "364dbd42acb6a9403c0361f56310c88f2676d12206890de23f39834b53c5e0c3",
+            "extracted_document_sha256": "3ebcfc87c554820971e406c84332013ff1dc983aca1f01eb366451b009354921",
+            "chunk_sha256": "379009cebd64eaa9953634aafef98833642ed7968c14b1795041dd3f8bd97d14",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

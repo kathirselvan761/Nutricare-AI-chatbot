@@ -1,0 +1,713 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "who_healthy_diet",
+    "provenance": {
+        "source_id": "who_healthy_diet",
+        "organization_id": "who",
+        "document_title": "Healthy diet",
+        "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+        "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+        "document_version": "official-web-edition",
+        "publication_date": "2026-01-26",
+        "last_updated_date": "2026-01-26",
+        "language": "en",
+        "medical_domains": [
+            "general_nutrition",
+            "ncd_prevention"
+        ],
+        "target_audience": "general_public_education",
+        "geographic_scope": "Global",
+        "raw_file_sha256": "a3e1b1eb4a624a15e01f1611e1a0018f7987c3ce981cc1d066325ed58ab6f1f8",
+        "extracted_document_sha256": "23af947a62452ef6d17e3bcc00927e524676dd5737fe858ac3eb3f327c255b58"
+    },
+    "permissions": {
+        "license_status": "CREATIVE_COMMONS_VERIFIED",
+        "license_reference": "CC BY-NC-SA 3.0 IGO",
+        "attribution_requirements": "Healthy diet. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO.",
+        "usage_restrictions": [
+            "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+        ],
+        "refresh_requirements": null,
+        "freshness_status": "FRESH",
+        "cleaning_permitted": true,
+        "chunking_permitted": true,
+        "candidate_review_storage_permitted": true,
+        "rag_processing_permitted": true,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false,
+        "clinical_use_allowed": false
+    },
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "chunking_version": "nutricare-section-chunker/1.0.0",
+    "token_estimator_version": "nutricare-offline-token-estimator/1.0.0",
+    "exact_embedding_tokenizer_verified": false,
+    "cleaned_candidate_review_path": "processed/cleaned_candidate_review/who_healthy_diet.json",
+    "chunks_candidate_review_path": "chunks/candidate_review/who_healthy_diet.json",
+    "section_count": 13,
+    "chunk_count": 36,
+    "quality_result": {
+        "source_id": "who_healthy_diet",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "nonempty_chunks_generated",
+                true
+            ],
+            [
+                "unique_deterministic_chunk_ids",
+                true
+            ],
+            [
+                "chunk_sha256_integrity",
+                true
+            ],
+            [
+                "source_provenance_consistent",
+                true
+            ],
+            [
+                "original_block_references_valid",
+                true
+            ],
+            [
+                "source_content_coverage_complete",
+                true
+            ],
+            [
+                "numerical_values_preserved",
+                true
+            ],
+            [
+                "medical_negations_preserved",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "tables_and_lists_preserved",
+                true
+            ],
+            [
+                "overlap_constraints_valid",
+                true
+            ],
+            [
+                "license_and_attribution_inherited",
+                true
+            ],
+            [
+                "clinical_and_ingestion_safety",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "total_chunks": 36,
+        "unique_chunks": 36,
+        "duplicate_chunks": 0,
+        "oversized_chunks": 0,
+        "original_block_count": 51,
+        "covered_block_count": 51,
+        "excluded_block_ids": [],
+        "source_coverage_ratio": 1.0,
+        "is_technically_valid": true,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "chunk_index_map": [
+        {
+            "chunk_id": "who_healthy_diet_chk_0000_7ed29663",
+            "chunk_index": 0,
+            "section_id": "who_healthy_diet_sec_0000_c6147285",
+            "heading_path": [
+                "Healthy diet"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0000",
+                "who_healthy_diet_blk_0001"
+            ],
+            "estimated_token_count": 10,
+            "chunk_sha256": "c601962957be8e0af32e252e65c42ed4823712d9e3b0dfb1a2c048c90c6fcd4f",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0001_a30effc3",
+            "chunk_index": 1,
+            "section_id": "who_healthy_diet_sec_0001_d2b69f6e",
+            "heading_path": [
+                "Healthy diet",
+                "Key facts"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0002",
+                "who_healthy_diet_blk_0003"
+            ],
+            "estimated_token_count": 228,
+            "chunk_sha256": "a150487029bf8436617e8981e315b7ebfc817bf12d34a7f174ddbb6fe2fa879e",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0002_53ac9ee8",
+            "chunk_index": 2,
+            "section_id": "who_healthy_diet_sec_0001_d2b69f6e",
+            "heading_path": [
+                "Healthy diet",
+                "Key facts"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0002",
+                "who_healthy_diet_blk_0003"
+            ],
+            "estimated_token_count": 46,
+            "chunk_sha256": "1afbe40c42c803a7db18f519abe6ff12017a305fa143a5143a773494dbd87c76",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0003_c0445a38",
+            "chunk_index": 3,
+            "section_id": "who_healthy_diet_sec_0002_c655d246",
+            "heading_path": [
+                "Healthy diet",
+                "Overview"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0004",
+                "who_healthy_diet_blk_0005",
+                "who_healthy_diet_blk_0006",
+                "who_healthy_diet_blk_0007"
+            ],
+            "estimated_token_count": 205,
+            "chunk_sha256": "f31bc70a29a09e802d3d22734fab361e2d61173654886c6ce0214af357ec6e62",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0004_1d33e935",
+            "chunk_index": 4,
+            "section_id": "who_healthy_diet_sec_0002_c655d246",
+            "heading_path": [
+                "Healthy diet",
+                "Overview"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0008",
+                "who_healthy_diet_blk_0009",
+                "who_healthy_diet_blk_0010"
+            ],
+            "estimated_token_count": 185,
+            "chunk_sha256": "cd52b594fd1da7e2b92055e371114386cc29846839249633078957be5d07156a",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0005_0acd8bb7",
+            "chunk_index": 5,
+            "section_id": "who_healthy_diet_sec_0003_be8c2c41",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Carbohydrates"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0011",
+                "who_healthy_diet_blk_0012",
+                "who_healthy_diet_blk_0013"
+            ],
+            "estimated_token_count": 107,
+            "chunk_sha256": "d94847338d9a1580d8c77d9e27676a29b1996b44e22873c12902a3b84e3c43b6",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0006_9b81a46b",
+            "chunk_index": 6,
+            "section_id": "who_healthy_diet_sec_0003_be8c2c41",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Carbohydrates"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0014"
+            ],
+            "estimated_token_count": 219,
+            "chunk_sha256": "fde4a617b859a26d699ed50b136bd20563ff6c82df261f5de0380206304b3ece",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0007_05ada9eb",
+            "chunk_index": 7,
+            "section_id": "who_healthy_diet_sec_0003_be8c2c41",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Carbohydrates"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0015"
+            ],
+            "estimated_token_count": 90,
+            "chunk_sha256": "3d4171cb4934942d5b93ce91a1e7de5e78442db20219d8c9d9923bbbf36f2dba",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0008_3c730934",
+            "chunk_index": 8,
+            "section_id": "who_healthy_diet_sec_0004_14f8ac7e",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Sugars"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0016",
+                "who_healthy_diet_blk_0017"
+            ],
+            "estimated_token_count": 182,
+            "chunk_sha256": "1b7ed0dea3035c20c33d9b42ac71a900123377e3e2e138863479308e504223a4",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0009_6739e7be",
+            "chunk_index": 9,
+            "section_id": "who_healthy_diet_sec_0004_14f8ac7e",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Sugars"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0016",
+                "who_healthy_diet_blk_0017"
+            ],
+            "estimated_token_count": 98,
+            "chunk_sha256": "83d68242319eed199b2de1b6386c0a23a95aa61df084ab7b78e71ae5a39de2e8",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0010_2784f33e",
+            "chunk_index": 10,
+            "section_id": "who_healthy_diet_sec_0005_2f88a517",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Fats"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0018",
+                "who_healthy_diet_blk_0019"
+            ],
+            "estimated_token_count": 104,
+            "chunk_sha256": "95b0a251784b88a5bfbab6f87a141f82b1b1563a8669e5327a6c8094855a99f5",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0011_b321b7b4",
+            "chunk_index": 11,
+            "section_id": "who_healthy_diet_sec_0005_2f88a517",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Fats"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0020"
+            ],
+            "estimated_token_count": 98,
+            "chunk_sha256": "49e619778cdf7f151e48deb81dddd77f011cc3e3e76f5c7d8419063130699839",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0012_b1acc265",
+            "chunk_index": 12,
+            "section_id": "who_healthy_diet_sec_0005_2f88a517",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Fats"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0020"
+            ],
+            "estimated_token_count": 175,
+            "chunk_sha256": "8e4a7f070f22b36eecfc4bcd53902f87f4bf952d71d757436acfe51eaeb3dc8e",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0013_c61e40bd",
+            "chunk_index": 13,
+            "section_id": "who_healthy_diet_sec_0005_2f88a517",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Fats"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0020"
+            ],
+            "estimated_token_count": 164,
+            "chunk_sha256": "55b6295ba7632e8892391da9a1fdd6cc4148768dd9186a292d51ee32668dd955",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0014_586fe1a0",
+            "chunk_index": 14,
+            "section_id": "who_healthy_diet_sec_0005_2f88a517",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Fats"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0020"
+            ],
+            "estimated_token_count": 162,
+            "chunk_sha256": "59f4f9131fb8e5d9702ab80024c56c8b5e72b1504fd5ba0ce6765ec651a13768",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0015_b21ce748",
+            "chunk_index": 15,
+            "section_id": "who_healthy_diet_sec_0006_570d8695",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Protein"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0021",
+                "who_healthy_diet_blk_0022"
+            ],
+            "estimated_token_count": 115,
+            "chunk_sha256": "624792093948f1c666afa7992a1697041c72e55a4bd3a8da48bc822b6368bebd",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0016_4b7376e3",
+            "chunk_index": 16,
+            "section_id": "who_healthy_diet_sec_0006_570d8695",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Protein"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0023"
+            ],
+            "estimated_token_count": 222,
+            "chunk_sha256": "a91d152fc2b4fadb5d75bb9ff64b6e635fc1711c5ce718d0be4265735bb2256f",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0017_ac6dfe07",
+            "chunk_index": 17,
+            "section_id": "who_healthy_diet_sec_0007_9e71a51c",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Salt/sodium and potassium"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0024",
+                "who_healthy_diet_blk_0025"
+            ],
+            "estimated_token_count": 110,
+            "chunk_sha256": "07c588671078a8c7cd924da135e8759a85ecdad1314f93a6d547e2a1fa22d474",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0018_1d766b6f",
+            "chunk_index": 18,
+            "section_id": "who_healthy_diet_sec_0007_9e71a51c",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Salt/sodium and potassium"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0026"
+            ],
+            "estimated_token_count": 250,
+            "chunk_sha256": "0e9abbead772422fa5a9b4dcfce810bb98f65bfd8df35a5ed4fbd68cdf33a954",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0019_7777840b",
+            "chunk_index": 19,
+            "section_id": "who_healthy_diet_sec_0007_9e71a51c",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Salt/sodium and potassium"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0026"
+            ],
+            "estimated_token_count": 250,
+            "chunk_sha256": "d68a968ac55a9faab1dc89287e1bbf289ead111259f11fe33f92f25c8a7f8a4c",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0020_5b1fc6c5",
+            "chunk_index": 20,
+            "section_id": "who_healthy_diet_sec_0008_96c1ffd4",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Vitamins and minerals (micronutrients)"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0027",
+                "who_healthy_diet_blk_0028"
+            ],
+            "estimated_token_count": 209,
+            "chunk_sha256": "f521d6f81dce1e8e3c2d688b4f34d405277473a19d3f501526ac6e8992a38cb2",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0021_ab84d4d3",
+            "chunk_index": 21,
+            "section_id": "who_healthy_diet_sec_0008_96c1ffd4",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Vitamins and minerals (micronutrients)"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0029"
+            ],
+            "estimated_token_count": 248,
+            "chunk_sha256": "ec979e0b63457d1363e58bdede761bf3abad3d204d355f3463ac4388e116c8cc",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0022_28425242",
+            "chunk_index": 22,
+            "section_id": "who_healthy_diet_sec_0009_4d2feb5b",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "Foods"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0030",
+                "who_healthy_diet_blk_0031",
+                "who_healthy_diet_blk_0032"
+            ],
+            "estimated_token_count": 210,
+            "chunk_sha256": "40f06ff11aa5f6bb6c15a16e8cbb3009ecd7830953b6e65daf8e34a88afd2662",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0023_631c3875",
+            "chunk_index": 23,
+            "section_id": "who_healthy_diet_sec_0010_c1259d74",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "For infants and young children"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0033",
+                "who_healthy_diet_blk_0034"
+            ],
+            "estimated_token_count": 77,
+            "chunk_sha256": "b7d90a0d31e47f740a4d0f3142c11c514d4233eb128bf78b9c0eb75c1b006b03",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0024_dcd2f4f5",
+            "chunk_index": 24,
+            "section_id": "who_healthy_diet_sec_0010_c1259d74",
+            "heading_path": [
+                "Healthy diet",
+                "WHO guidance on healthy diets",
+                "For infants and young children"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0035",
+                "who_healthy_diet_blk_0036"
+            ],
+            "estimated_token_count": 244,
+            "chunk_sha256": "8f327a098c23dd7ceb8231998e2b699661e2c2f03d39d60f738b329c15d25875",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0025_eaff940d",
+            "chunk_index": 25,
+            "section_id": "who_healthy_diet_sec_0011_fa8678b9",
+            "heading_path": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0037",
+                "who_healthy_diet_blk_0038"
+            ],
+            "estimated_token_count": 176,
+            "chunk_sha256": "6a2293c3845816666c693eec469c9ad4917b0a4a108cd1a0bbbc66ee15a8ee5c",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0026_55aace83",
+            "chunk_index": 26,
+            "section_id": "who_healthy_diet_sec_0011_fa8678b9",
+            "heading_path": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0039",
+                "who_healthy_diet_blk_0040"
+            ],
+            "estimated_token_count": 227,
+            "chunk_sha256": "56e96abe3a213de2b869e49539e65c602461af300a6130b9cbc759abd8caeaa9",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0027_57a4a87c",
+            "chunk_index": 27,
+            "section_id": "who_healthy_diet_sec_0011_fa8678b9",
+            "heading_path": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0039",
+                "who_healthy_diet_blk_0040"
+            ],
+            "estimated_token_count": 219,
+            "chunk_sha256": "338f81cf0e471a7fe9b943b9d0be5cd8d49a88cffd2f6e2a1e30306ef06aa38b",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0028_85cd4f75",
+            "chunk_index": 28,
+            "section_id": "who_healthy_diet_sec_0011_fa8678b9",
+            "heading_path": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0039",
+                "who_healthy_diet_blk_0040"
+            ],
+            "estimated_token_count": 148,
+            "chunk_sha256": "4a005f7f251e9a274b9171bdd98183a3d345198c0ff8b8422b1b9a0e84716559",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0029_a5b8122c",
+            "chunk_index": 29,
+            "section_id": "who_healthy_diet_sec_0011_fa8678b9",
+            "heading_path": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0041"
+            ],
+            "estimated_token_count": 230,
+            "chunk_sha256": "5d6b51c2ed8e4f8f2ca1c53e133a7e8e119143a3a69168b8718b6ddc103a2e03",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0030_b02a894a",
+            "chunk_index": 30,
+            "section_id": "who_healthy_diet_sec_0011_fa8678b9",
+            "heading_path": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0041"
+            ],
+            "estimated_token_count": 63,
+            "chunk_sha256": "e8642e2380e30dcd544ed0f117d873d0819ca59a648c05b31f2fcf9ad502fe5f",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0031_c70c66e6",
+            "chunk_index": 31,
+            "section_id": "who_healthy_diet_sec_0011_fa8678b9",
+            "heading_path": [
+                "Healthy diet",
+                "How to promote healthy diets"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0042"
+            ],
+            "estimated_token_count": 161,
+            "chunk_sha256": "d6077d547e06a52e781edaa1ea64fa92e76de1d698fa6cb38d20ff133bee9b90",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0032_b04962b4",
+            "chunk_index": 32,
+            "section_id": "who_healthy_diet_sec_0012_42abbaf7",
+            "heading_path": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0043",
+                "who_healthy_diet_blk_0044",
+                "who_healthy_diet_blk_0045",
+                "who_healthy_diet_blk_0046"
+            ],
+            "estimated_token_count": 206,
+            "chunk_sha256": "b32cbe057d4918ce7c272f7422f44b44de36ec8e08c59832cc0939957c33562c",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0033_575089d4",
+            "chunk_index": 33,
+            "section_id": "who_healthy_diet_sec_0012_42abbaf7",
+            "heading_path": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0047",
+                "who_healthy_diet_blk_0048"
+            ],
+            "estimated_token_count": 163,
+            "chunk_sha256": "2c00c3a47901387d01255764d87b5cb0a76dfdd4ed21a91f13132785be8a1884",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0034_b83f4e0a",
+            "chunk_index": 34,
+            "section_id": "who_healthy_diet_sec_0012_42abbaf7",
+            "heading_path": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0049"
+            ],
+            "estimated_token_count": 156,
+            "chunk_sha256": "685cf65a00b050031c22b9d46e1e8f6ea621ea5628dbe114c94c956de7626e0a",
+            "quality_status": "PASS"
+        },
+        {
+            "chunk_id": "who_healthy_diet_chk_0035_f3158d99",
+            "chunk_index": 35,
+            "section_id": "who_healthy_diet_sec_0012_42abbaf7",
+            "heading_path": [
+                "Healthy diet",
+                "WHO response"
+            ],
+            "original_block_ids": [
+                "who_healthy_diet_blk_0050"
+            ],
+            "estimated_token_count": 147,
+            "chunk_sha256": "36d41f3c9237372465291a2148a7a70d42928c3fb53c4ae3ba3822512ab5603f",
+            "quality_status": "PASS"
+        }
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

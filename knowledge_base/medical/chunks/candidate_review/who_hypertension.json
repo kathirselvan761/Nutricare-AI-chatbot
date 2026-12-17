@@ -1,0 +1,1027 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "who_hypertension",
+    "chunk_count": 16,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "who_hypertension_chk_0000_bdee71be",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0000_2ed086ad",
+            "heading_path": [
+                "Hypertension"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "who_hypertension_blk_0000",
+                "who_hypertension_blk_0001"
+            ],
+            "original_source_locations": [
+                "html:#content h1",
+                "html:.sf-item-header-wrapper .timestamp"
+            ],
+            "chunk_text": "[Hypertension]\n25 September 2025",
+            "character_count": 32,
+            "word_count": 4,
+            "estimated_token_count": 11,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [
+                "25 September 2025"
+            ],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "97c59879be8ccc7ce54166507acc77b8cbe8d662a5927cab981de924ea4ef513",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0001_3ce38787",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0001_1e7328c3",
+            "heading_path": [
+                "Hypertension",
+                "Key facts"
+            ],
+            "chunk_index": 1,
+            "original_block_ids": [
+                "who_hypertension_blk_0002",
+                "who_hypertension_blk_0003"
+            ],
+            "original_source_locations": [
+                "html:h2[3]",
+                "html:ul[4]"
+            ],
+            "chunk_text": "[Hypertension > Key facts]\n- An estimated 1.4 billion adults aged 30–79\nyears worldwide had hypertension in 2024; this represents 33% of the population in this age range.\n- Two-thirds of adults aged 30–79 years who have hypertension live in low- and\nmiddle-income countries.\n- An estimated 600 million adults with hypertension (44%) are unaware that they have the condition.\n- Approximately 630 million adults with hypertension (44%) are diagnosed and treated.\n- Approximately 320 million adults with hypertension (23%) have it under control.\n- Hypertension is a major cause of premature death worldwide.\n- One of the global targets for noncommunicable diseases is to reduce the prevalence of uncontrolled hypertension by 25% between 2010 and 2025.",
+            "character_count": 748,
+            "word_count": 117,
+            "estimated_token_count": 211,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "10af36fcb1c4b85aa2d2c2b6a09c27e5ddcb2003ec8394f52cde87bd0322fd7e",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0002_06eb778c",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0002_415b3936",
+            "heading_path": [
+                "Hypertension",
+                "Overview"
+            ],
+            "chunk_index": 2,
+            "original_block_ids": [
+                "who_hypertension_blk_0004",
+                "who_hypertension_blk_0005",
+                "who_hypertension_blk_0006",
+                "who_hypertension_blk_0007",
+                "who_hypertension_blk_0008",
+                "who_hypertension_blk_0009"
+            ],
+            "original_source_locations": [
+                "html:h2[6]",
+                "html:p[7]",
+                "html:p[8]",
+                "html:p[9]",
+                "html:ul[10]",
+                "html:p[11]"
+            ],
+            "chunk_text": "[Hypertension > Overview]\nHypertension (high blood pressure) is when the pressure in your blood vessels is too high (140/90 mmHg or higher). It is common but can be serious if not treated.\n\nPeople with high blood pressure may not feel symptoms. The only way to know is to get your blood pressure checked.\n\nThings that increase the risk of having high blood pressure include:\n- older age\n- genetics\n- being overweight or obese\n- not being physically active\n- high-salt diet\n- drinking too much alcohol\n\nLifestyle changes like eating a healthier diet, quitting tobacco and being more active can help lower blood pressure. Some people may still need to take medicines.",
+            "character_count": 665,
+            "word_count": 113,
+            "estimated_token_count": 165,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "92d3f628eccba78d027a3fcd37798c6067f05ad3b6288e255470b86ffd5f0ec3",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0003_219421e6",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0002_415b3936",
+            "heading_path": [
+                "Hypertension",
+                "Overview"
+            ],
+            "chunk_index": 3,
+            "original_block_ids": [
+                "who_hypertension_blk_0010"
+            ],
+            "original_source_locations": [
+                "html:p[12]"
+            ],
+            "chunk_text": "[Hypertension > Overview]\nSome people may still need to take medicines.\n\nBlood pressure is written as two numbers. The first (systolic) number represents the pressure in blood vessels when the heart contracts or beats. The second (diastolic) number represents the pressure in the vessels when the heart rests between beats. Hypertension is diagnosed if, when it is measured on two different days, the systolic blood pressure readings on both days is ≥140 mmHg and/or the diastolic blood pressure readings on both days is ≥90 mmHg.",
+            "character_count": 530,
+            "word_count": 85,
+            "estimated_token_count": 140,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "who_hypertension_chk_0002_06eb778c",
+                "overlap_estimated_tokens": 11,
+                "overlap_preview": "Some people may still need to take medicines."
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "72ee0444ccba08a697cca0dde370166d4ffd8e7cbf06f8dc52e1efdc7125d322",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0004_4841c2be",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0003_343edc32",
+            "heading_path": [
+                "Hypertension",
+                "Risk factors"
+            ],
+            "chunk_index": 4,
+            "original_block_ids": [
+                "who_hypertension_blk_0011",
+                "who_hypertension_blk_0012"
+            ],
+            "original_source_locations": [
+                "html:h2[13]",
+                "html:p[14]"
+            ],
+            "chunk_text": "[Hypertension > Risk factors]\nModifiable risk factors include unhealthy diets (excessive salt consumption, a diet high in saturated fat and trans fats, low intake of fruits and vegetables), physical inactivity, consumption of tobacco and alcohol, and being overweight or obese. In addition, there are environmental risk factors for hypertension and associated diseases, where air pollution is the most significant. Non-modifiable risk factors include a family history of hypertension, age over 65 years and co-existing diseases such as diabetes or kidney disease.",
+            "character_count": 563,
+            "word_count": 81,
+            "estimated_token_count": 151,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "d49617acc19a8a39c788fed8a9e78c1886d779d0deb45f11b95e7c1b384d46c6",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0005_c0c30fbb",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0004_9a7bddd5",
+            "heading_path": [
+                "Hypertension",
+                "Symptoms"
+            ],
+            "chunk_index": 5,
+            "original_block_ids": [
+                "who_hypertension_blk_0013",
+                "who_hypertension_blk_0014",
+                "who_hypertension_blk_0015",
+                "who_hypertension_blk_0016",
+                "who_hypertension_blk_0017",
+                "who_hypertension_blk_0018"
+            ],
+            "original_source_locations": [
+                "html:h2[15]",
+                "html:p[16]",
+                "html:p[17]",
+                "html:p[18]",
+                "html:ul[19]",
+                "html:p[20]"
+            ],
+            "chunk_text": "[Hypertension > Symptoms]\nMost people with hypertension don’t feel any symptoms. Very high blood pressures can cause headaches, blurred vision, chest pain and other symptoms.\n\nChecking your blood pressure is the best way to know if you have high blood pressure. If hypertension isn’t treated, it can cause other health conditions like kidney disease, heart disease and stroke.\n\nPeople with very high blood pressure (usually 180/120 or higher) can experience symptoms including:\n- severe headaches\n- chest pain\n- dizziness\n- difficulty breathing\n- nausea\n- vomiting\n- blurred vision or other vision changes\n- anxiety\n- confusion\n- buzzing in the ears\n- nosebleeds\n- abnormal heart rhythm\n\nIf you are experiencing any of these symptoms and a high blood pressure, seek care immediately.",
+            "character_count": 783,
+            "word_count": 125,
+            "estimated_token_count": 201,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "e9bf1d8965aad518ab749aa5639eb1d8e831c041748f0c22f87ea516e76981df",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0006_a90a0975",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0004_9a7bddd5",
+            "heading_path": [
+                "Hypertension",
+                "Symptoms"
+            ],
+            "chunk_index": 6,
+            "original_block_ids": [
+                "who_hypertension_blk_0019"
+            ],
+            "original_source_locations": [
+                "html:p[21]"
+            ],
+            "chunk_text": "[Hypertension > Symptoms]\nIf you are experiencing any of these symptoms and a high blood pressure, seek care immediately.\n\nThe only way to detect hypertension is to have a health professional measure blood pressure. Having blood pressure measured is quick and painless. Although individuals can measure their own blood pressure using automated devices, an evaluation by a health professional is important for assessment of risk and associated conditions.",
+            "character_count": 454,
+            "word_count": 68,
+            "estimated_token_count": 114,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "who_hypertension_chk_0005_c0c30fbb",
+                "overlap_estimated_tokens": 24,
+                "overlap_preview": "If you are experiencing any of these symptoms and a high blood pressure, seek care immediately."
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "186b0ee7f5d4fe15684de98c154c241704dfeb1b5a870611109b261a8af5461b",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0007_56071d2b",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0005_9cf734e8",
+            "heading_path": [
+                "Hypertension",
+                "Treatment"
+            ],
+            "chunk_index": 7,
+            "original_block_ids": [
+                "who_hypertension_blk_0020",
+                "who_hypertension_blk_0021",
+                "who_hypertension_blk_0022",
+                "who_hypertension_blk_0023",
+                "who_hypertension_blk_0024",
+                "who_hypertension_blk_0025",
+                "who_hypertension_blk_0026"
+            ],
+            "original_source_locations": [
+                "html:h2[22]",
+                "html:p[23]",
+                "html:ul[24]",
+                "html:p[25]",
+                "html:p[26]",
+                "html:ul[27]",
+                "html:p[28]"
+            ],
+            "chunk_text": "[Hypertension > Treatment]\nLifestyle changes can help lower high blood pressure. These include:\n- eating a healthy, low-salt diet\n- losing weight\n- being physically active\n- quitting tobacco.\n\nIf you have high blood pressure, your doctor may recommend one or more medicines. Your recommended blood pressure goal may depend on what other health conditions you have.\n\nBlood pressure goal is less than 130/80 if you have:\n- cardiovascular disease (heart disease or stroke)\n- diabetes (high blood sugar)\n- chronic kidney disease\n- high risk for cardiovascular disease.\n\nFor most people, the goal is to have a blood pressure less than 140/90.",
+            "character_count": 637,
+            "word_count": 103,
+            "estimated_token_count": 164,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "5c8b47c323243de78d9babf1fcce2bb6e9798f14aeac11ba1e79b541457a4de2",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0008_47ea310e",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0005_9cf734e8",
+            "heading_path": [
+                "Hypertension",
+                "Treatment"
+            ],
+            "chunk_index": 8,
+            "original_block_ids": [
+                "who_hypertension_blk_0027",
+                "who_hypertension_blk_0028"
+            ],
+            "original_source_locations": [
+                "html:p[29]",
+                "html:ul[30]"
+            ],
+            "chunk_text": "[Hypertension > Treatment]\nFor most people, the goal is to have a blood pressure less than 140/90.\n\nThere are several common blood pressure medicines:\n- ACE inhibitors including enalapril and lisinopril relax blood vessels and prevent kidney damage.\n- Angiotensin-2 receptor blockers (ARBs) including losartan and telmisartan relax blood vessels and prevent kidney damage.\n- Calcium channel blockers including amlodipine and felodipine relax blood vessels.\n- Diuretics including hydrochlorothiazide and chlorthalidone eliminate extra water from the body, lowering blood pressure.",
+            "character_count": 579,
+            "word_count": 80,
+            "estimated_token_count": 151,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": true,
+                "overlap_source_chunk_id": "who_hypertension_chk_0007_56071d2b",
+                "overlap_estimated_tokens": 19,
+                "overlap_preview": "For most people, the goal is to have a blood pressure less than 140/90."
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "5a86daf6945378e440e04398d2027b9c1ec80786fc2c100b44089d1e256324cc",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0009_9e2d3445",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0006_89c84cf7",
+            "heading_path": [
+                "Hypertension",
+                "Prevention"
+            ],
+            "chunk_index": 9,
+            "original_block_ids": [
+                "who_hypertension_blk_0029",
+                "who_hypertension_blk_0030",
+                "who_hypertension_blk_0031",
+                "who_hypertension_blk_0032",
+                "who_hypertension_blk_0033"
+            ],
+            "original_source_locations": [
+                "html:h2[31]",
+                "html:p[32]",
+                "html:p[33]",
+                "html:p[34]",
+                "html:ul[35]"
+            ],
+            "chunk_text": "[Hypertension > Prevention]\nLifestyle changes can help lower high blood pressure and can help anyone with hypertension. Many who make these changes will still need to take medicine.\n\nThese lifestyle changes can help prevent and lower high blood pressure.\n\nDo:\n- Eat more vegetables and fruits.\n- Sit less.\n- Be more physically active, which can include walking, running, swimming, dancing or activities that build strength, like lifting weights.\n- Get at least 150 minutes per week of moderate-intensity aerobic activity or 75 minutes per week of vigorous aerobic activity.\n- Do strength building exercises 2 or more days each week.\n- Lose weight if you’re overweight or obese.\n- Take medicines as prescribed by your health care professional.\n- Keep appointments with your health care professional.",
+            "character_count": 798,
+            "word_count": 127,
+            "estimated_token_count": 208,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "a4ed685118a12441ad125766acccb295b69747bdd85cc0e27fb77aceb2691021",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0010_9fef3fb2",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0006_89c84cf7",
+            "heading_path": [
+                "Hypertension",
+                "Prevention"
+            ],
+            "chunk_index": 10,
+            "original_block_ids": [
+                "who_hypertension_blk_0034",
+                "who_hypertension_blk_0035",
+                "who_hypertension_blk_0036",
+                "who_hypertension_blk_0037",
+                "who_hypertension_blk_0038"
+            ],
+            "original_source_locations": [
+                "html:p[36]",
+                "html:ul[37]",
+                "html:p[38]",
+                "html:p[39]",
+                "html:ul[40]"
+            ],
+            "chunk_text": "[Hypertension > Prevention]\nDon’t:\n- eat too much salty food (try to stay under 2 grams per day)\n- eat foods high in saturated or trans fats\n- smoke or use tobacco\n- drink too much alcohol (1 drink daily max for women, 2 for men)\n- miss or share medication.\n\nReducing hypertension prevents heart attack, stroke and kidney damage, as well as other health problems.\n\nReduce the risks of hypertension by:\n- reducing and managing stress\n- regularly checking blood pressure\n- treating high blood pressure\n- managing other medical conditions\n- reducing exposure to polluted air.",
+            "character_count": 572,
+            "word_count": 98,
+            "estimated_token_count": 147,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "6bd4301cd28ae56850d55e237e53ae6688e70dd98100fc66201b9a9f1ac806e8",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0011_e9c3aac1",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0007_d42f3a7a",
+            "heading_path": [
+                "Hypertension",
+                "Complications of uncontrolled hypertension"
+            ],
+            "chunk_index": 11,
+            "original_block_ids": [
+                "who_hypertension_blk_0039",
+                "who_hypertension_blk_0040",
+                "who_hypertension_blk_0041",
+                "who_hypertension_blk_0042",
+                "who_hypertension_blk_0043"
+            ],
+            "original_source_locations": [
+                "html:h2[41]",
+                "html:p[42]",
+                "html:ul[43]",
+                "html:p[44]",
+                "html:p[45]"
+            ],
+            "chunk_text": "[Hypertension > Complications of uncontrolled hypertension]\nAmong other complications, hypertension can cause serious damage to the heart. Excessive pressure can harden arteries, decreasing the flow of blood and oxygen to the heart. This elevated pressure and reduced blood flow can cause:\n- chest pain, also called angina;\n- heart attack, which occurs when the blood supply to the heart is blocked and heart muscle cells die from lack of oxygen. The longer the blood flow is blocked, the greater the damage to the heart;\n- heart failure, which occurs when the heart cannot pump enough blood and oxygen to other vital body organs; and\n- irregular heart beat which can lead to a sudden death.\n\nHypertension can also burst or block arteries that supply blood and oxygen to the brain, causing a stroke.\n\nIn addition, hypertension can cause kidney damage, leading to kidney failure.",
+            "character_count": 878,
+            "word_count": 144,
+            "estimated_token_count": 204,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "0cbf389ca0fb40856338b9eb4011fde86bd798111df887c394fbf5591d2916cb",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0012_bb5372bf",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0008_c0823c1b",
+            "heading_path": [
+                "Hypertension",
+                "Prevalence of hypertension"
+            ],
+            "chunk_index": 12,
+            "original_block_ids": [
+                "who_hypertension_blk_0044",
+                "who_hypertension_blk_0045",
+                "who_hypertension_blk_0046"
+            ],
+            "original_source_locations": [
+                "html:h2[46]",
+                "html:p[47]",
+                "html:p[48]"
+            ],
+            "chunk_text": "[Hypertension > Prevalence of hypertension]\nThe prevalence of hypertension varies across regions and country income groups. The WHO Eastern Mediterranean Region has the highest prevalence of hypertension (38%) while the WHO Western Pacific Region has the lowest prevalence of hypertension (29%).\n\nThe number of adults with hypertension increased from 650 million in 1990 to 1.4 billion in 2024, with the increase seen largely in low- and middle-income countries. This increase is due mainly to a rise in the number of older adults in those countries.",
+            "character_count": 550,
+            "word_count": 85,
+            "estimated_token_count": 143,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "09f90ec13570366fd871ee85223938e686a255825c1c6bc69dda2428ee736d0c",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0013_08fd976a",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0009_111e1101",
+            "heading_path": [
+                "Hypertension",
+                "WHO response"
+            ],
+            "chunk_index": 13,
+            "original_block_ids": [
+                "who_hypertension_blk_0047",
+                "who_hypertension_blk_0048",
+                "who_hypertension_blk_0049"
+            ],
+            "original_source_locations": [
+                "html:h2[49]",
+                "html:p[50]",
+                "html:p[51]"
+            ],
+            "chunk_text": "[Hypertension > WHO response]\nThe World Health Organization (WHO) supports countries to reduce hypertension as a public health problem.\n\nIn 2021, WHO released a new guideline for on the pharmacological treatment of hypertension in adults. The publication provides evidence-based recommendations for the initiation of treatment of hypertension, and recommended intervals for follow-up. The document also includes target blood pressure to be achieved for control, and information on who, in the health-care system, can initiate treatment.",
+            "character_count": 536,
+            "word_count": 75,
+            "estimated_token_count": 143,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "aa273da68c8c8794e9c223d334704bcc7a9ad4d938528977c65aacb5cbdc8380",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0014_e8d0ed74",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0009_111e1101",
+            "heading_path": [
+                "Hypertension",
+                "WHO response"
+            ],
+            "chunk_index": 14,
+            "original_block_ids": [
+                "who_hypertension_blk_0050"
+            ],
+            "original_source_locations": [
+                "html:p[52]"
+            ],
+            "chunk_text": "[Hypertension > WHO response]\nTo support governments in strengthening the prevention and control of cardiovascular disease, WHO and the United States Centers for Disease Control and Prevention (U.S. CDC) launched the Global Hearts Initiative in September 2016, which includes the HEARTS technical package. The six modules of the HEARTS technical package (Healthy-lifestyle counselling, Evidence-based treatment protocols, Access to essential medicines and technology, Risk-based management, Team-based care, and Systems for monitoring) provide a strategic approach to improve cardiovascular health in countries across the world.",
+            "character_count": 628,
+            "word_count": 83,
+            "estimated_token_count": 175,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "41e949f6b9ec36307ec9963b228c571f598c43e2ba9e88caac6fdba20600d738",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        },
+        {
+            "chunk_id": "who_hypertension_chk_0015_70c4f266",
+            "source_id": "who_hypertension",
+            "organization_id": "who",
+            "document_title": "Hypertension",
+            "source_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "official_document_url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+            "document_version": "official-web-edition",
+            "publication_date": "2025-09-25",
+            "last_updated_date": "2025-09-25",
+            "language": "en",
+            "medical_domains": [
+                "hypertension",
+                "cardiovascular_disease"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "Global",
+            "section_id": "who_hypertension_sec_0009_111e1101",
+            "heading_path": [
+                "Hypertension",
+                "WHO response"
+            ],
+            "chunk_index": 15,
+            "original_block_ids": [
+                "who_hypertension_blk_0051"
+            ],
+            "original_source_locations": [
+                "html:p[53]"
+            ],
+            "chunk_text": "[Hypertension > WHO response]\nIn September 2017, WHO began a partnership with Resolve to Save Lives, an initiative of Vital Strategies, to support national governments to implement the Global Hearts Initiative. Other partners contributing to the Global Hearts Initiative are the CDC Foundation, the Global Health Advocacy Incubator, the Johns Hopkins Bloomberg School of Public Health, the Pan American Health Organization (PAHO) and the U.S. CDC. Since implementation of the programme in 2017, in more than 40 low- and middle-income countries, 13.5 million people have been put on protocol-based hypertension treatment through person-centred models of care. These programmes demonstrate the feasibility and effectiveness of standardized hypertension control programmes.",
+            "character_count": 770,
+            "word_count": 108,
+            "estimated_token_count": 204,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [],
+            "license_status": "CREATIVE_COMMONS_VERIFIED",
+            "license_reference": "CC BY-NC-SA 3.0 IGO",
+            "attribution_requirements": "Hypertension. Geneva: World Health Organization; 2025. Licence: CC BY-NC-SA 3.0 IGO.",
+            "usage_restrictions": [
+                "CC BY-NC-SA 3.0 IGO: non-commercial use only, ShareAlike required, WHO attribution required, WHO logo and third-party excerpts excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "375bcfd2341ce4641c946c990351103717fad76bbfe59f6b4e5305d3b71bfcff",
+            "extracted_document_sha256": "460c87c49b34bb0511769c3f1f06b476f38fc360a72cfacac8f0354ee71f9ecc",
+            "chunk_sha256": "a1a1949b46642b7910c68803f4ace8851161475f38ed1c492489ca33b129557b",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

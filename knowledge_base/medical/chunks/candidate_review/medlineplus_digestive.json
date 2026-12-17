@@ -1,0 +1,81 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_digestive",
+    "chunk_count": 1,
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "chunks": [
+        {
+            "chunk_id": "medlineplus_digestive_chk_0000_da76e197",
+            "source_id": "medlineplus_digestive",
+            "organization_id": "medlineplus",
+            "document_title": "Digestive Disorders",
+            "source_url": "https://medlineplus.gov/digestivediseases.html",
+            "official_document_url": "https://medlineplus.gov/digestivediseases.html",
+            "document_version": "official-web-edition",
+            "publication_date": "1999-09-09",
+            "last_updated_date": "2025-11-24",
+            "language": "en",
+            "medical_domains": [
+                "digestive_disorders"
+            ],
+            "target_audience": "general_public_education",
+            "geographic_scope": "United States",
+            "section_id": "medlineplus_digestive_sec_0000_4e405673",
+            "heading_path": [
+                "Digestive Diseases"
+            ],
+            "chunk_index": 0,
+            "original_block_ids": [
+                "medlineplus_digestive_blk_0000",
+                "medlineplus_digestive_blk_0001",
+                "medlineplus_digestive_blk_0002",
+                "medlineplus_digestive_blk_0003",
+                "medlineplus_digestive_blk_0004",
+                "medlineplus_digestive_blk_0005",
+                "medlineplus_digestive_blk_0006"
+            ],
+            "original_source_locations": [
+                "html:#mplus-content article .page-info h1",
+                "html:#mplus-content article .page-info .alsocalled",
+                "html:p[1]",
+                "html:p[2]",
+                "html:p[3]",
+                "html:ul[4]",
+                "html:p[5]"
+            ],
+            "chunk_text": "[Digestive Diseases]\nAlso called: Gastrointestinal diseases\n\nWhen you eat, your body breaks food down to a form it can use to build and nourish cells and provide energy. This process is called digestion.\n\nYour digestive system is a series of hollow organs joined in a long, twisting tube. It runs from your mouth to your anus and includes your esophagus, stomach, and small and large intestines. Your liver, gallbladder and pancreas are also involved. They produce juices to help digestion.\n\nThere are many types of digestive disorders. The symptoms vary widely depending on the problem. In general, you should see your doctor if you have:\n- Blood in your stool\n- Changes in bowel habits\n- Severe abdominal pain\n- Unintentional weight loss\n- Heartburn not relieved by antacids\n\nNIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+            "character_count": 847,
+            "word_count": 139,
+            "estimated_token_count": 212,
+            "token_count_method": "conservative_unicode_subword_heuristic (nutricare-offline-token-estimator/1.0.0)",
+            "overlap_metadata": {
+                "has_leading_overlap": false,
+                "overlap_source_chunk_id": null,
+                "overlap_estimated_tokens": 0,
+                "overlap_preview": null
+            },
+            "warning_context": [
+                "Also called: Gastrointestinal diseases"
+            ],
+            "license_status": "PUBLIC_DOMAIN_VERIFIED",
+            "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+            "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+            "usage_restrictions": [
+                "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+            ],
+            "refresh_requirements": null,
+            "raw_file_sha256": "db3fb69342f2a3b37d6785613d3ad98f5787df1f422c49e2d2ab0bece75ae6f7",
+            "extracted_document_sha256": "dbfc515ea578ed7e43e6acec0e82302537e20cda8e21ccad9cc3d4629a1194ab",
+            "chunk_sha256": "4c56ba744a571fc53aa7f7719ee5f8f442759ed7ae46fea2f6b4d0367f775fea",
+            "cleaning_version": "nutricare-cleaner/1.0.0",
+            "chunking_version": "nutricare-section-chunker/1.0.0",
+            "quality_status": "PASS",
+            "clinical_review_status": "PENDING",
+            "ingestion_allowed": false,
+            "patient_facing_allowed": false,
+            "clinical_use_allowed": false
+        }
+    ]
+}

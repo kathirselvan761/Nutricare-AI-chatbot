@@ -1,0 +1,42 @@
+{
+    "food_recommendation": {
+        "cutoff": "Before candidate food ordering.",
+        "required_sources": [
+            "Available user profile",
+            "Candidate dish catalogue",
+            "Interaction context"
+        ],
+        "profile_timestamp_verified": false,
+        "clinical_food_suitability_verified": false
+    },
+    "dietary_compliance": {
+        "cutoff": "After current week completion.",
+        "required_sources": [
+            "Verified weekly compliance score",
+            "Consecutive weekly history",
+            "Week start date"
+        ],
+        "original_score_formula_verified": false
+    },
+    "health_trend": {
+        "cutoff": "After current quarter completion.",
+        "required_sources": [
+            "Current quarterly health observations",
+            "Observed current health trend",
+            "Consecutive quarterly history"
+        ],
+        "upstream_generation_verified": false,
+        "full_leakage_clearance": false
+    },
+    "backend_rules": [
+        "Record observation and availability times.",
+        "Reject future observations.",
+        "Preserve null values where supported.",
+        "Verify API null-handling separately.",
+        "Use fitted categorical vocabulary.",
+        "Do not expose research scores as diagnoses.",
+        "Keep real patient predictions disabled."
+    ],
+    "production_availability_verified": false,
+    "clinical_use_allowed": false
+}

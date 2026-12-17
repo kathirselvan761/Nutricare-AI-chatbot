@@ -1,0 +1,2682 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "who_obesity_overweight",
+    "organization_id": "who",
+    "document_title": "Obesity and overweight",
+    "raw_file_sha256": "5cdbd39ca7530d180e0787198b34ee9aa14d67b8c0f4c0adf0901ac99258a6b4",
+    "extracted_document_sha256": "00a48c0993aa31aef56c345a8661da0032ff30946bfab71c409f0f2590902b4c",
+    "cleaning_version": "nutricare-cleaner/1.0.0",
+    "cleaned_timestamp": "2026-12-17T02:24:03.643075+00:00",
+    "cleaned_blocks": [
+        {
+            "block_id": "who_obesity_overweight_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Obesity and overweight"
+            ],
+            "source_location": "html:#content h1",
+            "original_text": "Obesity and overweight",
+            "cleaned_text": "Obesity and overweight",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 1,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0000",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 22,
+                    "chars_after": 22,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0001",
+            "block_type": "note",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Obesity and overweight"
+            ],
+            "source_location": "html:.sf-item-header-wrapper .timestamp",
+            "original_text": "7 October 2026",
+            "cleaned_text": "7 October 2026",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": "provenance_note",
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0001",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 14,
+                    "chars_after": 14,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0002",
+            "block_type": "paragraph",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Obesity and overweight"
+            ],
+            "source_location": "html:p[2]",
+            "original_text": "Key facts",
+            "cleaned_text": "Key facts",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0002",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 9,
+                    "chars_after": 9,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0003",
+            "block_type": "unordered_list",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Obesity and overweight"
+            ],
+            "source_location": "html:ul[3]",
+            "original_text": "In 2024, 1 in 7 people (1.1 billion) in the world were living with obesity.\nWorldwide adult obesity has more than doubled since 1990, and adolescent obesity has quadrupled.\nIn 2024, 45% of adults 18 years and over (2.6 billion) were overweight. Of these, 940 million were living with obesity (16% of all adults).\nIn 2024, 35 million children under the age of 5 were overweight.\nIn 2024, 400 million children and adolescents aged 5–19 years were overweight, including 170 million who were living with obesity.",
+            "cleaned_text": "In 2024, 1 in 7 people (1.1 billion) in the world were living with obesity.\nWorldwide adult obesity has more than doubled since 1990, and adolescent obesity has quadrupled.\nIn 2024, 45% of adults 18 years and over (2.6 billion) were overweight. Of these, 940 million were living with obesity (16% of all adults).\nIn 2024, 35 million children under the age of 5 were overweight.\nIn 2024, 400 million children and adolescents aged 5–19 years were overweight, including 170 million who were living with obesity.",
+            "cleaned_items": [
+                "In 2024, 1 in 7 people (1.1 billion) in the world were living with obesity.",
+                "Worldwide adult obesity has more than doubled since 1990, and adolescent obesity has quadrupled.",
+                "In 2024, 45% of adults 18 years and over (2.6 billion) were overweight. Of these, 940 million were living with obesity (16% of all adults).",
+                "In 2024, 35 million children under the age of 5 were overweight.",
+                "In 2024, 400 million children and adolescents aged 5–19 years were overweight, including 170 million who were living with obesity."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0003",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 508,
+                    "chars_after": 508,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0004",
+            "block_type": "heading",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Overview"
+            ],
+            "source_location": "html:h2[5]",
+            "original_text": "Overview",
+            "cleaned_text": "Overview",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0004",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 8,
+                    "chars_after": 8,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0005",
+            "block_type": "paragraph",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Overview"
+            ],
+            "source_location": "html:p[6]",
+            "original_text": "Obesity is a chronic disease affecting 1.1 billion people worldwide (1) .",
+            "cleaned_text": "Obesity is a chronic disease affecting 1.1 billion people worldwide (1) .",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0005",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 73,
+                    "chars_after": 73,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Overview"
+            ],
+            "source_location": "html:p[7]",
+            "original_text": "It is driven by complex interactions between environmental, social, biological and behavioural determinants. The global rise of obesity is contributing to the increasing burden of type 2 diabetes, cardiovascular disease, liver and kidney disease, and several cancers (3) .",
+            "cleaned_text": "It is driven by complex interactions between environmental, social, biological and behavioural determinants. The global rise of obesity is contributing to the increasing burden of type 2 diabetes, cardiovascular disease, liver and kidney disease, and several cancers (3) .",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0006",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 272,
+                    "chars_after": 272,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0007",
+            "block_type": "paragraph",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Overview"
+            ],
+            "source_location": "html:p[8]",
+            "original_text": "Obesity affects people in all regions of the world and has risen alongside improvements in food security, socioeconomic development and major changes in diets, physical activity patterns, and broader social and behavioural norms. Together, these shifts have created environments that promote unhealthy weight gain and make prevention and treatment more difficult. As a result, obesity has become a major global public health challenge.",
+            "cleaned_text": "Obesity affects people in all regions of the world and has risen alongside improvements in food security, socioeconomic development and major changes in diets, physical activity patterns, and broader social and behavioural norms. Together, these shifts have created environments that promote unhealthy weight gain and make prevention and treatment more difficult. As a result, obesity has become a major global public health challenge.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0007",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 435,
+                    "chars_after": 435,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0008",
+            "block_type": "paragraph",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Overview"
+            ],
+            "source_location": "html:p[9]",
+            "original_text": "A diagnosis of overweight or obesity is made by measuring a person’s weight and height and by calculating their body mass index (BMI): weight (kg)/height² (m²). Other measures, such as waist circumference, can also be used to identify overweight or obesity.",
+            "cleaned_text": "A diagnosis of overweight or obesity is made by measuring a person’s weight and height and by calculating their body mass index (BMI): weight (kg)/height² (m²). Other measures, such as waist circumference, can also be used to identify overweight or obesity.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0008",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 257,
+                    "chars_after": 257,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0009",
+            "block_type": "paragraph",
+            "block_order": 9,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Overview"
+            ],
+            "source_location": "html:p[10]",
+            "original_text": "The BMI categories for defining overweight and obesity vary by age and sex for adults, adolescents, children and infants.",
+            "cleaned_text": "The BMI categories for defining overweight and obesity vary by age and sex for adults, adolescents, children and infants.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0009",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 121,
+                    "chars_after": 121,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0010",
+            "block_type": "heading",
+            "block_order": 10,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity"
+            ],
+            "source_location": "html:h2[11]",
+            "original_text": "Definition of overweight and obesity",
+            "cleaned_text": "Definition of overweight and obesity",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0010",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 36,
+                    "chars_after": 36,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0011",
+            "block_type": "paragraph",
+            "block_order": 11,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity"
+            ],
+            "source_location": "html:p[12]",
+            "original_text": "WHO defines overweight and obesity as outlined below.",
+            "cleaned_text": "WHO defines overweight and obesity as outlined below.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0011",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 53,
+                    "chars_after": 53,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0012",
+            "block_type": "heading",
+            "block_order": 12,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Adults"
+            ],
+            "source_location": "html:h3[13]",
+            "original_text": "Adults",
+            "cleaned_text": "Adults",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0012",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 6,
+                    "chars_after": 6,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0013",
+            "block_type": "unordered_list",
+            "block_order": 13,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Adults"
+            ],
+            "source_location": "html:ul[14]",
+            "original_text": "overweight is a BMI greater than or equal to 25; and\nobesity is a BMI greater than or equal to 30.",
+            "cleaned_text": "overweight is a BMI greater than or equal to 25; and\nobesity is a BMI greater than or equal to 30.",
+            "cleaned_items": [
+                "overweight is a BMI greater than or equal to 25; and",
+                "obesity is a BMI greater than or equal to 30."
+            ],
+            "nesting_depths": [
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0013",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 98,
+                    "chars_after": 98,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0014",
+            "block_type": "heading",
+            "block_order": 14,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Children"
+            ],
+            "source_location": "html:h3[15]",
+            "original_text": "Children",
+            "cleaned_text": "Children",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0014",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 8,
+                    "chars_after": 8,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0015",
+            "block_type": "paragraph",
+            "block_order": 15,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Children"
+            ],
+            "source_location": "html:p[16]",
+            "original_text": "For children, age needs to be considered when defining overweight and obesity.",
+            "cleaned_text": "For children, age needs to be considered when defining overweight and obesity.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0015",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 78,
+                    "chars_after": 78,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0016",
+            "block_type": "heading",
+            "block_order": 16,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Children and adolescents aged 5–19 years"
+            ],
+            "source_location": "html:h3[18]",
+            "original_text": "Children and adolescents aged 5–19 years",
+            "cleaned_text": "Children and adolescents aged 5–19 years",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0016",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 40,
+                    "chars_after": 40,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0017",
+            "block_type": "unordered_list",
+            "block_order": 17,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Children and adolescents aged 5–19 years"
+            ],
+            "source_location": "html:ul[19]",
+            "original_text": "overweight is BMI-for-age greater than 1 standard deviation above the WHO Growth Reference median; and\nobesity is greater than 2 standard deviations above the WHO Growth Reference median.",
+            "cleaned_text": "overweight is BMI-for-age greater than 1 standard deviation above the WHO Growth Reference median; and\nobesity is greater than 2 standard deviations above the WHO Growth Reference median.",
+            "cleaned_items": [
+                "overweight is BMI-for-age greater than 1 standard deviation above the WHO Growth Reference median; and",
+                "obesity is greater than 2 standard deviations above the WHO Growth Reference median."
+            ],
+            "nesting_depths": [
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0017",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 187,
+                    "chars_after": 187,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0018",
+            "block_type": "paragraph",
+            "block_order": 18,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Children and adolescents aged 5–19 years"
+            ],
+            "source_location": "html:p[20]",
+            "original_text": "Charts and tables: WHO growth reference for children aged between 5–19 years",
+            "cleaned_text": "Charts and tables: WHO growth reference for children aged between 5–19 years",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0018",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 76,
+                    "chars_after": 76,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0019",
+            "block_type": "heading",
+            "block_order": 19,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Children under 5 years of age"
+            ],
+            "source_location": "html:h3[21]",
+            "original_text": "Children under 5 years of age",
+            "cleaned_text": "Children under 5 years of age",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0019",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 29,
+                    "chars_after": 29,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0020",
+            "block_type": "unordered_list",
+            "block_order": 20,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Children under 5 years of age"
+            ],
+            "source_location": "html:ul[22]",
+            "original_text": "overweight is weight-for-height greater than 2 standard deviations above WHO Child Growth Standards median; and\nobesity is weight-for-height greater than 3 standard deviations above the WHO Child Growth Standards median.",
+            "cleaned_text": "overweight is weight-for-height greater than 2 standard deviations above WHO Child Growth Standards median; and\nobesity is weight-for-height greater than 3 standard deviations above the WHO Child Growth Standards median.",
+            "cleaned_items": [
+                "overweight is weight-for-height greater than 2 standard deviations above WHO Child Growth Standards median; and",
+                "obesity is weight-for-height greater than 3 standard deviations above the WHO Child Growth Standards median."
+            ],
+            "nesting_depths": [
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0020",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 220,
+                    "chars_after": 220,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0021",
+            "block_type": "paragraph",
+            "block_order": 21,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Definition of overweight and obesity",
+                "Children under 5 years of age"
+            ],
+            "source_location": "html:p[23]",
+            "original_text": "Charts and tables: WHO child growth standards for children aged under 5 years",
+            "cleaned_text": "Charts and tables: WHO child growth standards for children aged under 5 years",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0021",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 77,
+                    "chars_after": 77,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0022",
+            "block_type": "heading",
+            "block_order": 22,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "source_location": "html:h2[24]",
+            "original_text": "Prevalence of overweight and obesity",
+            "cleaned_text": "Prevalence of overweight and obesity",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0022",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 36,
+                    "chars_after": 36,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0023",
+            "block_type": "paragraph",
+            "block_order": 23,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "source_location": "html:p[25]",
+            "original_text": "In 2024, 2.6 billion adults aged 18 years and older were overweight, including 940 million adults who were living with obesity (1) . This corresponds to 45% of adults aged 18 years and over (44% of men and 45% of women) who were overweight; this is an increase from 1990, when 25% of adults aged 18 years and over were overweight. Prevalence of overweight varied by region, from 32% in the WHO South-East Asia Region and the African Region to 68% in the Region of the Americas.",
+            "cleaned_text": "In 2024, 2.6 billion adults aged 18 years and older were overweight, including 940 million adults who were living with obesity (1) . This corresponds to 45% of adults aged 18 years and over (44% of men and 45% of women) who were overweight; this is an increase from 1990, when 25% of adults aged 18 years and over were overweight. Prevalence of overweight varied by region, from 32% in the WHO South-East Asia Region and the African Region to 68% in the Region of the Americas.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0023",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 477,
+                    "chars_after": 477,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0024",
+            "block_type": "paragraph",
+            "block_order": 24,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "source_location": "html:p[26]",
+            "original_text": "About 16% of adults aged 18 years and older worldwide were living with obesity in 2024. The worldwide prevalence of obesity more than doubled between 1990 and 2024.",
+            "cleaned_text": "About 16% of adults aged 18 years and older worldwide were living with obesity in 2024. The worldwide prevalence of obesity more than doubled between 1990 and 2024.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0024",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 164,
+                    "chars_after": 164,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0025",
+            "block_type": "paragraph",
+            "block_order": 25,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "source_location": "html:p[27]",
+            "original_text": "In 2024, an estimated 35 million children under the age of 5 years were overweight (2) . Once considered a high-income country problem, overweight is on the rise in low- and middle-income countries. In Africa, the number of overweight children under 5 years has increased by nearly 12% since 2000. Almost half of the children under 5 years who were overweight in 2024 lived in Asia.",
+            "cleaned_text": "In 2024, an estimated 35 million children under the age of 5 years were overweight (2) . Once considered a high-income country problem, overweight is on the rise in low- and middle-income countries. In Africa, the number of overweight children under 5 years has increased by nearly 12% since 2000. Almost half of the children under 5 years who were overweight in 2024 lived in Asia.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0025",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 382,
+                    "chars_after": 382,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0026",
+            "block_type": "paragraph",
+            "block_order": 26,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "source_location": "html:p[28]",
+            "original_text": "In 2024, 400 million children and adolescents aged 5–19 years were overweight. The prevalence of overweight (including obesity) among children and adolescents aged 5–19 has risen dramatically from just 8% in 1990 to 20% in 2024. The rise has occurred similarly among both boys and girls: in 2024, 19% of girls and 21% of boys were overweight.",
+            "cleaned_text": "In 2024, 400 million children and adolescents aged 5–19 years were overweight. The prevalence of overweight (including obesity) among children and adolescents aged 5–19 has risen dramatically from just 8% in 1990 to 20% in 2024. The rise has occurred similarly among both boys and girls: in 2024, 19% of girls and 21% of boys were overweight.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0026",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 342,
+                    "chars_after": 342,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0027",
+            "block_type": "paragraph",
+            "block_order": 27,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "source_location": "html:p[29]",
+            "original_text": "While just 2% of children and adolescents aged 5–19 were living with obesity in 1990 (31 million young people), by 2024, 8% of children and adolescents were living with obesity (170 million young people).",
+            "cleaned_text": "While just 2% of children and adolescents aged 5–19 were living with obesity in 1990 (31 million young people), by 2024, 8% of children and adolescents were living with obesity (170 million young people).",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0027",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 204,
+                    "chars_after": 204,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0028",
+            "block_type": "paragraph",
+            "block_order": 28,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevalence of overweight and obesity"
+            ],
+            "source_location": "html:p[30]",
+            "original_text": "Obesity prevalence is currently increasing faster in low- and middle-income countries and in many rural populations worldwide than in the urban populations and high-income countries it was once associated with.",
+            "cleaned_text": "Obesity prevalence is currently increasing faster in low- and middle-income countries and in many rural populations worldwide than in the urban populations and high-income countries it was once associated with.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0028",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 210,
+                    "chars_after": 210,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0029",
+            "block_type": "heading",
+            "block_order": 29,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Causes of overweight and obesity"
+            ],
+            "source_location": "html:h2[31]",
+            "original_text": "Causes of overweight and obesity",
+            "cleaned_text": "Causes of overweight and obesity",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0029",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 32,
+                    "chars_after": 32,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0030",
+            "block_type": "paragraph",
+            "block_order": 30,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Causes of overweight and obesity"
+            ],
+            "source_location": "html:p[32]",
+            "original_text": "Obesity is a chronic disease resulting from complex interactions between environmental and psychosocial influences and biological susceptibility.",
+            "cleaned_text": "Obesity is a chronic disease resulting from complex interactions between environmental and psychosocial influences and biological susceptibility.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0030",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 145,
+                    "chars_after": 145,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0031",
+            "block_type": "paragraph",
+            "block_order": 31,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Causes of overweight and obesity"
+            ],
+            "source_location": "html:p[33]",
+            "original_text": "The global health challenge of obesity is driven by increasingly obesogenic environments that limit access to healthy, affordable and sustainably produced foods; constrain opportunities for safe physical activity; and are shaped by market forces and inadequate legal and regulatory frameworks. These drivers are compounded by insufficient health system capacity to prevent, identify and manage obesity early. Addressing the challenge requires coordinated action across food systems, the built environment, regulatory and fiscal policies, and health systems to strengthen prevention, early diagnosis and multimodal chronic care including treatment, care and ongoing support.",
+            "cleaned_text": "The global health challenge of obesity is driven by increasingly obesogenic environments that limit access to healthy, affordable and sustainably produced foods; constrain opportunities for safe physical activity; and are shaped by market forces and inadequate legal and regulatory frameworks. These drivers are compounded by insufficient health system capacity to prevent, identify and manage obesity early. Addressing the challenge requires coordinated action across food systems, the built environment, regulatory and fiscal policies, and health systems to strengthen prevention, early diagnosis and multimodal chronic care including treatment, care and ongoing support.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0031",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 673,
+                    "chars_after": 673,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0032",
+            "block_type": "paragraph",
+            "block_order": 32,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Causes of overweight and obesity"
+            ],
+            "source_location": "html:p[34]",
+            "original_text": "Obesity is characterized by dysregulation of neurobiological and metabolic pathways involved in appetite, energy balance and adipose tissue function, with genetic variation influencing individual susceptibility.",
+            "cleaned_text": "Obesity is characterized by dysregulation of neurobiological and metabolic pathways involved in appetite, energy balance and adipose tissue function, with genetic variation influencing individual susceptibility.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0032",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 211,
+                    "chars_after": 211,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0033",
+            "block_type": "heading",
+            "block_order": 33,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Health and economic consequences"
+            ],
+            "source_location": "html:h2[35]",
+            "original_text": "Health and economic consequences",
+            "cleaned_text": "Health and economic consequences",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0033",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 32,
+                    "chars_after": 32,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0034",
+            "block_type": "paragraph",
+            "block_order": 34,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Health and economic consequences"
+            ],
+            "source_location": "html:p[36]",
+            "original_text": "The health risks caused by overweight and obesity are increasingly well documented and understood.",
+            "cleaned_text": "The health risks caused by overweight and obesity are increasingly well documented and understood.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0034",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 98,
+                    "chars_after": 98,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0035",
+            "block_type": "paragraph",
+            "block_order": 35,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Health and economic consequences"
+            ],
+            "source_location": "html:p[37]",
+            "original_text": "In 2023, higher-than-optimal BMI caused an estimated 3.7 million deaths by increasing the number of deaths from diseases such as cardiovascular diseases, diabetes and cancers (3) .",
+            "cleaned_text": "In 2023, higher-than-optimal BMI caused an estimated 3.7 million deaths by increasing the number of deaths from diseases such as cardiovascular diseases, diabetes and cancers (3) .",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0035",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 180,
+                    "chars_after": 180,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0036",
+            "block_type": "paragraph",
+            "block_order": 36,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Health and economic consequences"
+            ],
+            "source_location": "html:p[38]",
+            "original_text": "Overweight and obesity in childhood and adolescence adversely affect physical, mental and social well-being and should be identified and addressed as early as possible. They are associated with stigma, discrimination, bullying, poorer quality of life and impaired school performance. Without timely intervention, obesity often persists into adulthood, increasing the risk and accelerating the onset of noncommunicable diseases (NCDs), including type 2 diabetes and cardiovascular disease. Early prevention and effective treatment can reduce these long-term health risks and improve outcomes across the life course.",
+            "cleaned_text": "Overweight and obesity in childhood and adolescence adversely affect physical, mental and social well-being and should be identified and addressed as early as possible. They are associated with stigma, discrimination, bullying, poorer quality of life and impaired school performance. Without timely intervention, obesity often persists into adulthood, increasing the risk and accelerating the onset of noncommunicable diseases (NCDs), including type 2 diabetes and cardiovascular disease. Early prevention and effective treatment can reduce these long-term health risks and improve outcomes across the life course.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0036",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 614,
+                    "chars_after": 614,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0037",
+            "block_type": "heading",
+            "block_order": 37,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Facing a double burden of malnutrition"
+            ],
+            "source_location": "html:h2[40]",
+            "original_text": "Facing a double burden of malnutrition",
+            "cleaned_text": "Facing a double burden of malnutrition",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0037",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 38,
+                    "chars_after": 38,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0038",
+            "block_type": "paragraph",
+            "block_order": 38,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Facing a double burden of malnutrition"
+            ],
+            "source_location": "html:p[41]",
+            "original_text": "Many low- and middle-income countries face a so-called double burden of malnutrition.",
+            "cleaned_text": "Many low- and middle-income countries face a so-called double burden of malnutrition.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0038",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 85,
+                    "chars_after": 85,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0039",
+            "block_type": "paragraph",
+            "block_order": 39,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Facing a double burden of malnutrition"
+            ],
+            "source_location": "html:p[42]",
+            "original_text": "While these countries continue to deal with the problems of infectious diseases and undernutrition, they are also experiencing a rapid upsurge in noncommunicable disease risk factors such as obesity and overweight.",
+            "cleaned_text": "While these countries continue to deal with the problems of infectious diseases and undernutrition, they are also experiencing a rapid upsurge in noncommunicable disease risk factors such as obesity and overweight.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0039",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 214,
+                    "chars_after": 214,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0040",
+            "block_type": "paragraph",
+            "block_order": 40,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Facing a double burden of malnutrition"
+            ],
+            "source_location": "html:p[43]",
+            "original_text": "Children in low- and middle-income countries are more vulnerable to inadequate pre-natal, infant and young child nutrition. At the same time, the children are exposed to high-fat, high-sugar, high-salt, energy-dense and micronutrient-poor foods, which tend to be lower in cost but also lower in nutrient quality. These dietary patterns, in conjunction with lower levels of physical activity, result in sharp increases in childhood obesity while undernutrition issues remain unsolved.",
+            "cleaned_text": "Children in low- and middle-income countries are more vulnerable to inadequate pre-natal, infant and young child nutrition. At the same time, the children are exposed to high-fat, high-sugar, high-salt, energy-dense and micronutrient-poor foods, which tend to be lower in cost but also lower in nutrient quality. These dietary patterns, in conjunction with lower levels of physical activity, result in sharp increases in childhood obesity while undernutrition issues remain unsolved.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0040",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 483,
+                    "chars_after": 483,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0041",
+            "block_type": "heading",
+            "block_order": 41,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "source_location": "html:h2[44]",
+            "original_text": "Prevention and management",
+            "cleaned_text": "Prevention and management",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0041",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 25,
+                    "chars_after": 25,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0042",
+            "block_type": "paragraph",
+            "block_order": 42,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "source_location": "html:p[45]",
+            "original_text": "Overweight and obesity, as well as their related noncommunicable diseases, are largely preventable and manageable.",
+            "cleaned_text": "Overweight and obesity, as well as their related noncommunicable diseases, are largely preventable and manageable.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0042",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 114,
+                    "chars_after": 114,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0043",
+            "block_type": "paragraph",
+            "block_order": 43,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "source_location": "html:p[46]",
+            "original_text": "At the individual level, the risk of overweight and obesity can be reduced through preventive actions taken throughout the life course, from before conception through older age. These include:",
+            "cleaned_text": "At the individual level, the risk of overweight and obesity can be reduced through preventive actions taken throughout the life course, from before conception through older age. These include:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0043",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 192,
+                    "chars_after": 192,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0044",
+            "block_type": "unordered_list",
+            "block_order": 44,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "source_location": "html:ul[47]",
+            "original_text": "achieving a healthy weight before pregnancy and ensuring appropriate weight gain during pregnancy;\npractising exclusive breastfeeding for the first 6 months of life and continuing breastfeeding up to 2 years of age or beyond;\nsupporting healthy eating, physical activity, good sleep, and limiting sedentary behaviour and screen time throughout childhood and adolescence;\nlimiting the consumption of sugar-sweetened beverages and energy-dense, nutrient-poor foods;\neating a healthy diet rich in fruits, vegetables, legumes, whole grains, and nuts, while limiting foods high in fats, sugars, and salt;\nengaging in regular physical activity throughout life;\ngetting adequate sleep and supporting emotional well-being; and\navoiding tobacco use and the harmful use of alcohol.",
+            "cleaned_text": "achieving a healthy weight before pregnancy and ensuring appropriate weight gain during pregnancy;\npractising exclusive breastfeeding for the first 6 months of life and continuing breastfeeding up to 2 years of age or beyond;\nsupporting healthy eating, physical activity, good sleep, and limiting sedentary behaviour and screen time throughout childhood and adolescence;\nlimiting the consumption of sugar-sweetened beverages and energy-dense, nutrient-poor foods;\neating a healthy diet rich in fruits, vegetables, legumes, whole grains, and nuts, while limiting foods high in fats, sugars, and salt;\nengaging in regular physical activity throughout life;\ngetting adequate sleep and supporting emotional well-being; and\navoiding tobacco use and the harmful use of alcohol.",
+            "cleaned_items": [
+                "achieving a healthy weight before pregnancy and ensuring appropriate weight gain during pregnancy;",
+                "practising exclusive breastfeeding for the first 6 months of life and continuing breastfeeding up to 2 years of age or beyond;",
+                "supporting healthy eating, physical activity, good sleep, and limiting sedentary behaviour and screen time throughout childhood and adolescence;",
+                "limiting the consumption of sugar-sweetened beverages and energy-dense, nutrient-poor foods;",
+                "eating a healthy diet rich in fruits, vegetables, legumes, whole grains, and nuts, while limiting foods high in fats, sugars, and salt;",
+                "engaging in regular physical activity throughout life;",
+                "getting adequate sleep and supporting emotional well-being; and",
+                "avoiding tobacco use and the harmful use of alcohol."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0044",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 771,
+                    "chars_after": 771,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0045",
+            "block_type": "paragraph",
+            "block_order": 45,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "source_location": "html:p[48]",
+            "original_text": "Health practitioners need to:",
+            "cleaned_text": "Health practitioners need to:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0045",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 29,
+                    "chars_after": 29,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0046",
+            "block_type": "unordered_list",
+            "block_order": 46,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "source_location": "html:ul[49]",
+            "original_text": "routinely assess weight status and identify overweight and obesity early;\nprovide evidence-based counselling on healthy diet, physical activity, sleep and other healthy behaviours to all;\nassess obesity-related complications, comorbidities, hypertension, diabetes, disability, mental health and other NCD risk factors;\ndeliver or refer people with obesity to comprehensive, person-centred multimodal chronic care, including behavioural interventions, nutritional counselling, psychological support, pharmacological treatment, and metabolic and bariatric surgery, as appropriate;\ndevelop individualized, long-term care plans with regular follow-up to improve cardiometabolic health, support sustained weight management, reduce obesity-related complications, and improve quality of life; and\nmonitor treatment response, service coverage, quality of care and long-term health outcomes of treatment.",
+            "cleaned_text": "routinely assess weight status and identify overweight and obesity early;\nprovide evidence-based counselling on healthy diet, physical activity, sleep and other healthy behaviours to all;\nassess obesity-related complications, comorbidities, hypertension, diabetes, disability, mental health and other NCD risk factors;\ndeliver or refer people with obesity to comprehensive, person-centred multimodal chronic care, including behavioural interventions, nutritional counselling, psychological support, pharmacological treatment, and metabolic and bariatric surgery, as appropriate;\ndevelop individualized, long-term care plans with regular follow-up to improve cardiometabolic health, support sustained weight management, reduce obesity-related complications, and improve quality of life; and\nmonitor treatment response, service coverage, quality of care and long-term health outcomes of treatment.",
+            "cleaned_items": [
+                "routinely assess weight status and identify overweight and obesity early;",
+                "provide evidence-based counselling on healthy diet, physical activity, sleep and other healthy behaviours to all;",
+                "assess obesity-related complications, comorbidities, hypertension, diabetes, disability, mental health and other NCD risk factors;",
+                "deliver or refer people with obesity to comprehensive, person-centred multimodal chronic care, including behavioural interventions, nutritional counselling, psychological support, pharmacological treatment, and metabolic and bariatric surgery, as appropriate;",
+                "develop individualized, long-term care plans with regular follow-up to improve cardiometabolic health, support sustained weight management, reduce obesity-related complications, and improve quality of life; and",
+                "monitor treatment response, service coverage, quality of care and long-term health outcomes of treatment."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0046",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 895,
+                    "chars_after": 895,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0047",
+            "block_type": "paragraph",
+            "block_order": 47,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "source_location": "html:p[53]",
+            "original_text": "Key policy actions include:",
+            "cleaned_text": "Key policy actions include:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0047",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 27,
+                    "chars_after": 27,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0048",
+            "block_type": "unordered_list",
+            "block_order": 48,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "source_location": "html:ul[54]",
+            "original_text": "structural, fiscal and regulatory measures to create healthy food environments that make healthier food options available, affordable and desirable;\nactions across food systems, education, urban planning, transport and social protection to address the wider determinants of health and promote healthy eating and physical activity throughout the life course; and\nhealth system responses that strengthen primary health care to identify risk, prevent, diagnose, treat and manage obesity and NCD through integrated, person-centred multimodal chronic care programmes.",
+            "cleaned_text": "structural, fiscal and regulatory measures to create healthy food environments that make healthier food options available, affordable and desirable;\nactions across food systems, education, urban planning, transport and social protection to address the wider determinants of health and promote healthy eating and physical activity throughout the life course; and\nhealth system responses that strengthen primary health care to identify risk, prevent, diagnose, treat and manage obesity and NCD through integrated, person-centred multimodal chronic care programmes.",
+            "cleaned_items": [
+                "structural, fiscal and regulatory measures to create healthy food environments that make healthier food options available, affordable and desirable;",
+                "actions across food systems, education, urban planning, transport and social protection to address the wider determinants of health and promote healthy eating and physical activity throughout the life course; and",
+                "health system responses that strengthen primary health care to identify risk, prevent, diagnose, treat and manage obesity and NCD through integrated, person-centred multimodal chronic care programmes."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0048",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 562,
+                    "chars_after": 562,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0049",
+            "block_type": "paragraph",
+            "block_order": 49,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "source_location": "html:p[55]",
+            "original_text": "The food industry can play a significant role in promoting healthy diets by:",
+            "cleaned_text": "The food industry can play a significant role in promoting healthy diets by:",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0049",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 76,
+                    "chars_after": 76,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0050",
+            "block_type": "unordered_list",
+            "block_order": 50,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "Prevention and management"
+            ],
+            "source_location": "html:ul[56]",
+            "original_text": "reducing the fat, sugar and salt content of processed foods;\nensuring that healthy and nutritious choices are available and affordable to all consumers;\nrestricting marketing of foods high in sugars, salt and fats, especially those foods aimed at children and teenagers; and\nensuring the availability of healthy food choices and supporting regular physical activity practice in the workplace.",
+            "cleaned_text": "reducing the fat, sugar and salt content of processed foods;\nensuring that healthy and nutritious choices are available and affordable to all consumers;\nrestricting marketing of foods high in sugars, salt and fats, especially those foods aimed at children and teenagers; and\nensuring the availability of healthy food choices and supporting regular physical activity practice in the workplace.",
+            "cleaned_items": [
+                "reducing the fat, sugar and salt content of processed foods;",
+                "ensuring that healthy and nutritious choices are available and affordable to all consumers;",
+                "restricting marketing of foods high in sugars, salt and fats, especially those foods aimed at children and teenagers; and",
+                "ensuring the availability of healthy food choices and supporting regular physical activity practice in the workplace."
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0
+            ],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0050",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 392,
+                    "chars_after": 392,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0051",
+            "block_type": "heading",
+            "block_order": 51,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "WHO response"
+            ],
+            "source_location": "html:h2[57]",
+            "original_text": "WHO response",
+            "cleaned_text": "WHO response",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 2,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0051",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 12,
+                    "chars_after": 12,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0052",
+            "block_type": "paragraph",
+            "block_order": 52,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "WHO response"
+            ],
+            "source_location": "html:p[58]",
+            "original_text": "WHO has recognized the urgent need to tackle the global health obesity challenge. WHO Member States have called for accelerated global action to address the double burden of malnutrition, including through effective prevention and management of obesity.",
+            "cleaned_text": "WHO has recognized the urgent need to tackle the global health obesity challenge. WHO Member States have called for accelerated global action to address the double burden of malnutrition, including through effective prevention and management of obesity.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0052",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 253,
+                    "chars_after": 253,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0053",
+            "block_type": "paragraph",
+            "block_order": 53,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "WHO response"
+            ],
+            "source_location": "html:p[59]",
+            "original_text": "WHO has developed a series of best buys for NCD prevention and management that are feasible, evidence-based and cost effective. The economic return on investment of healthy diet-related best buys is estimated at 14 times for every unit of currency invested.",
+            "cleaned_text": "WHO has developed a series of best buys for NCD prevention and management that are feasible, evidence-based and cost effective. The economic return on investment of healthy diet-related best buys is estimated at 14 times for every unit of currency invested.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0053",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 257,
+                    "chars_after": 257,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0054",
+            "block_type": "paragraph",
+            "block_order": 54,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "WHO response"
+            ],
+            "source_location": "html:p[60]",
+            "original_text": "Almost 9 out of 10 countries have adopted policy goals towards obesity reduction. Higher-income countries more often have adopted specific healthy diet-related best buys policies, and on a mandatory basis, than lower-income countries.",
+            "cleaned_text": "Almost 9 out of 10 countries have adopted policy goals towards obesity reduction. Higher-income countries more often have adopted specific healthy diet-related best buys policies, and on a mandatory basis, than lower-income countries.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0054",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 234,
+                    "chars_after": 234,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0055",
+            "block_type": "paragraph",
+            "block_order": 55,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "WHO response"
+            ],
+            "source_location": "html:p[61]",
+            "original_text": "In 2022, Member States endorsed the WHO Acceleration Plan to Stop Obesity . It supports countries in transforming food and urban environments, creating knowledge, motivation and skills among the general population and people living with obesity, and strengthening health systems to expand equitable access to obesity prevention and treatment services. It has expanded to 34 frontrunner countries, representing 1.3 billion people and one third of the global population living with obesity.",
+            "cleaned_text": "In 2022, Member States endorsed the WHO Acceleration Plan to Stop Obesity . It supports countries in transforming food and urban environments, creating knowledge, motivation and skills among the general population and people living with obesity, and strengthening health systems to expand equitable access to obesity prevention and treatment services. It has expanded to 34 frontrunner countries, representing 1.3 billion people and one third of the global population living with obesity.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0055",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 488,
+                    "chars_after": 488,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0056",
+            "block_type": "paragraph",
+            "block_order": 56,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "WHO response"
+            ],
+            "source_location": "html:p[62]",
+            "original_text": "In December 2025, WHO published the guideline on the use of glucagon-like peptide-1 (GLP-1) therapies for the treatment of obesity in adults . It supports their safe, equitable and appropriate inclusion as one component of multimodal chronic obesity care, alongside behavioural, nutritional, psychological and other evidence-based interventions.",
+            "cleaned_text": "In December 2025, WHO published the guideline on the use of glucagon-like peptide-1 (GLP-1) therapies for the treatment of obesity in adults . It supports their safe, equitable and appropriate inclusion as one component of multimodal chronic obesity care, alongside behavioural, nutritional, psychological and other evidence-based interventions.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0056",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 345,
+                    "chars_after": 345,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0057",
+            "block_type": "paragraph",
+            "block_order": 57,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "WHO response"
+            ],
+            "source_location": "html:p[63]",
+            "original_text": "WHO is working alongside countries to prepare health systems to scale up comprehensive obesity chronic care programmes and support monitoring of service coverage, quality of care and health outcomes.",
+            "cleaned_text": "WHO is working alongside countries to prepare health systems to scale up comprehensive obesity chronic care programmes and support monitoring of service coverage, quality of care and health outcomes.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0057",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 199,
+                    "chars_after": 199,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0058",
+            "block_type": "heading",
+            "block_order": 58,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "WHO response",
+                "References"
+            ],
+            "source_location": "html:h3[65]",
+            "original_text": "References",
+            "cleaned_text": "References",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": 3,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0058",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 10,
+                    "chars_after": 10,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0059",
+            "block_type": "paragraph",
+            "block_order": 59,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "WHO response",
+                "References"
+            ],
+            "source_location": "html:p[66]",
+            "original_text": "1. NCD Risk Factor Collaboration (NCD-RisC). Obesity rise plateaus in developed nations and accelerates in developing nations. Nature 653, 510–518 (2026). https://doi.org/10.1038/s41586-026-10383-0",
+            "cleaned_text": "1. NCD Risk Factor Collaboration (NCD-RisC). Obesity rise plateaus in developed nations and accelerates in developing nations. Nature 653, 510–518 (2026). https://doi.org/10.1038/s41586-026-10383-0",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0059",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 197,
+                    "chars_after": 197,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0060",
+            "block_type": "paragraph",
+            "block_order": 60,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "WHO response",
+                "References"
+            ],
+            "source_location": "html:p[67]",
+            "original_text": "2. United Nations Children’s Fund (UNICEF), World Health Organization, International Bank for Reconstruction and Development/The World Bank. Levels and trends in child malnutrition: Key Findings of the 2025 Edition of the Joint Child Malnutrition Estimates. Geneva: World Health Organization; 2025",
+            "cleaned_text": "2. United Nations Children’s Fund (UNICEF), World Health Organization, International Bank for Reconstruction and Development/The World Bank. Levels and trends in child malnutrition: Key Findings of the 2025 Edition of the Joint Child Malnutrition Estimates. Geneva: World Health Organization; 2025",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0060",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 297,
+                    "chars_after": 297,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0061",
+            "block_type": "paragraph",
+            "block_order": 61,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "WHO response",
+                "References"
+            ],
+            "source_location": "html:p[68]",
+            "original_text": "3. GBD 2023 Disease and Injury and Risk Factor Collaborators. “Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023”. Lancet. 2025; 406:10513 1873.",
+            "cleaned_text": "3. GBD 2023 Disease and Injury and Risk Factor Collaborators. “Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023”. Lancet. 2025; 406:10513 1873.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0061",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 352,
+                    "chars_after": 352,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        },
+        {
+            "block_id": "who_obesity_overweight_blk_0062",
+            "block_type": "paragraph",
+            "block_order": 62,
+            "heading_hierarchy": [
+                "Obesity and overweight",
+                "WHO response",
+                "References"
+            ],
+            "source_location": "html:p[69]",
+            "original_text": "4. Okunogbe et al., “ Economic Impacts of Overweight and Obesity .” 2nd Edition with Estimates for 161 Countries. World Obesity Federation, 2022.",
+            "cleaned_text": "4. Okunogbe et al., “ Economic Impacts of Overweight and Obesity .” 2nd Edition with Estimates for 161 Countries. World Obesity Federation, 2022.",
+            "cleaned_items": [],
+            "nesting_depths": [],
+            "cleaned_headers": [],
+            "cleaned_rows": [],
+            "caption": null,
+            "complex_structure_flag": false,
+            "severity_hint": null,
+            "citation_index": null,
+            "heading_level": null,
+            "operations": [
+                {
+                    "operation_name": "conservative_nfc_whitespace_normalize",
+                    "block_id": "who_obesity_overweight_blk_0062",
+                    "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+                    "chars_before": 145,
+                    "chars_after": 145,
+                    "changed": false
+                }
+            ],
+            "changed": false
+        }
+    ],
+    "operations": [
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0000",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 22,
+            "chars_after": 22,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0001",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 14,
+            "chars_after": 14,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0002",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 9,
+            "chars_after": 9,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0003",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 508,
+            "chars_after": 508,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0004",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 8,
+            "chars_after": 8,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0005",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 73,
+            "chars_after": 73,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0006",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 272,
+            "chars_after": 272,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0007",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 435,
+            "chars_after": 435,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0008",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 257,
+            "chars_after": 257,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0009",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 121,
+            "chars_after": 121,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0010",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 36,
+            "chars_after": 36,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0011",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 53,
+            "chars_after": 53,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0012",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 6,
+            "chars_after": 6,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0013",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 98,
+            "chars_after": 98,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0014",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 8,
+            "chars_after": 8,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0015",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 78,
+            "chars_after": 78,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0016",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 40,
+            "chars_after": 40,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0017",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 187,
+            "chars_after": 187,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0018",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 76,
+            "chars_after": 76,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0019",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 29,
+            "chars_after": 29,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0020",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 220,
+            "chars_after": 220,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0021",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 77,
+            "chars_after": 77,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0022",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 36,
+            "chars_after": 36,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0023",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 477,
+            "chars_after": 477,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0024",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 164,
+            "chars_after": 164,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0025",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 382,
+            "chars_after": 382,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0026",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 342,
+            "chars_after": 342,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0027",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 204,
+            "chars_after": 204,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0028",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 210,
+            "chars_after": 210,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0029",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 32,
+            "chars_after": 32,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0030",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 145,
+            "chars_after": 145,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0031",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 673,
+            "chars_after": 673,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0032",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 211,
+            "chars_after": 211,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0033",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 32,
+            "chars_after": 32,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0034",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 98,
+            "chars_after": 98,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0035",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 180,
+            "chars_after": 180,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0036",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 614,
+            "chars_after": 614,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0037",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 38,
+            "chars_after": 38,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0038",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 85,
+            "chars_after": 85,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0039",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 214,
+            "chars_after": 214,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0040",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 483,
+            "chars_after": 483,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0041",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 25,
+            "chars_after": 25,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0042",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 114,
+            "chars_after": 114,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0043",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 192,
+            "chars_after": 192,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0044",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 771,
+            "chars_after": 771,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0045",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 29,
+            "chars_after": 29,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0046",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 895,
+            "chars_after": 895,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0047",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 27,
+            "chars_after": 27,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0048",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 562,
+            "chars_after": 562,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0049",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 76,
+            "chars_after": 76,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0050",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 392,
+            "chars_after": 392,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0051",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 12,
+            "chars_after": 12,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0052",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 253,
+            "chars_after": 253,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0053",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 257,
+            "chars_after": 257,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0054",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 234,
+            "chars_after": 234,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0055",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 488,
+            "chars_after": 488,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0056",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 345,
+            "chars_after": 345,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0057",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 199,
+            "chars_after": 199,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0058",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 10,
+            "chars_after": 10,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0059",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 197,
+            "chars_after": 197,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0060",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 297,
+            "chars_after": 297,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0061",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 352,
+            "chars_after": 352,
+            "changed": false
+        },
+        {
+            "operation_name": "conservative_nfc_whitespace_normalize",
+            "block_id": "who_obesity_overweight_blk_0062",
+            "description": "Applied Unicode NFC, normalized line breaks/NBSP, removed invisible control markers, and preserved medical numerals, units, negations, lists, tables, and Tamil text.",
+            "chars_before": 145,
+            "chars_after": 145,
+            "changed": false
+        }
+    ],
+    "preservation_result": {
+        "source_id": "who_obesity_overweight",
+        "passed": true,
+        "checks": [
+            [
+                "block_alignment",
+                true
+            ],
+            [
+                "numbers_ranges_decimals",
+                true
+            ],
+            [
+                "inequality_symbols",
+                true
+            ],
+            [
+                "measurement_units",
+                true
+            ],
+            [
+                "medical_negations",
+                true
+            ],
+            [
+                "tamil_unicode",
+                true
+            ],
+            [
+                "warnings_preserved",
+                true
+            ],
+            [
+                "lists_preserved",
+                true
+            ],
+            [
+                "tables_preserved",
+                true
+            ],
+            [
+                "references_and_footnotes",
+                true
+            ]
+        ],
+        "flags": [],
+        "missing_numbers_or_units": [],
+        "missing_negations": [],
+        "missing_warnings": [],
+        "tamil_script_preserved": true,
+        "block_count_matched": true
+    },
+    "requires_review": false,
+    "cleaning_warnings": [],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

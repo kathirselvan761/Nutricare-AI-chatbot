@@ -1,0 +1,167 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_digestive",
+    "organization_id": "medlineplus",
+    "document_title": "Digestive Diseases",
+    "source_url": "https://medlineplus.gov/digestivediseases.html",
+    "official_document_url": "https://medlineplus.gov/digestivediseases.html",
+    "publication_date": "1999-09-09",
+    "last_updated_date": "2025-11-24",
+    "document_version": "official-web-edition",
+    "language": "en",
+    "medical_domains": [
+        "digestive_disorders"
+    ],
+    "target_audience": "general_public_education",
+    "geographic_scope": "United States",
+    "license_status": "PUBLIC_DOMAIN_VERIFIED",
+    "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+    "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+    "usage_restrictions": [
+        "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+    ],
+    "refresh_requirements": null,
+    "raw_file_path": "raw/medlineplus_digestive.html",
+    "raw_file_sha256": "db3fb69342f2a3b37d6785613d3ad98f5787df1f422c49e2d2ab0bece75ae6f7",
+    "extraction_timestamp": "2026-12-17T02:00:44.051885+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "document_format": "html",
+    "content_blocks": [
+        {
+            "block_id": "medlineplus_digestive_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Digestive Diseases"
+            ],
+            "source_location": "html:#mplus-content article .page-info h1",
+            "original_text": "Digestive Diseases",
+            "structural_metadata": {
+                "tag": "h1"
+            },
+            "heading_level": 1
+        },
+        {
+            "block_id": "medlineplus_digestive_blk_0001",
+            "block_type": "note",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Digestive Diseases"
+            ],
+            "source_location": "html:#mplus-content article .page-info .alsocalled",
+            "original_text": "Also called: Gastrointestinal diseases",
+            "structural_metadata": {
+                "selector": "#mplus-content article .page-info .alsocalled",
+                "note_index": 0
+            },
+            "severity_hint": "provenance_note"
+        },
+        {
+            "block_id": "medlineplus_digestive_blk_0002",
+            "block_type": "paragraph",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Digestive Diseases"
+            ],
+            "source_location": "html:p[1]",
+            "original_text": "When you eat, your body breaks food down to a form it can use to build and nourish cells and provide energy. This process is called digestion.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_digestive_blk_0003",
+            "block_type": "paragraph",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Digestive Diseases"
+            ],
+            "source_location": "html:p[2]",
+            "original_text": "Your digestive system is a series of hollow organs joined in a long, twisting tube. It runs from your mouth to your anus and includes your esophagus, stomach, and small and large intestines. Your liver, gallbladder and pancreas are also involved. They produce juices to help digestion.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_digestive_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Digestive Diseases"
+            ],
+            "source_location": "html:p[3]",
+            "original_text": "There are many types of digestive disorders. The symptoms vary widely depending on the problem. In general, you should see your doctor if you have:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_digestive_blk_0005",
+            "block_type": "unordered_list",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Digestive Diseases"
+            ],
+            "source_location": "html:ul[4]",
+            "original_text": "Blood in your stool\nChanges in bowel habits\nSevere abdominal pain\nUnintentional weight loss\nHeartburn not relieved by antacids",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 5
+            },
+            "items": [
+                "Blood in your stool",
+                "Changes in bowel habits",
+                "Severe abdominal pain",
+                "Unintentional weight loss",
+                "Heartburn not relieved by antacids"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_digestive_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Digestive Diseases"
+            ],
+            "source_location": "html:p[5]",
+            "original_text": "NIH: National Institute of Diabetes and Digestive and Kidney Diseases",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        }
+    ],
+    "statistics": {
+        "raw_file_size_bytes": 141648,
+        "extracted_char_count": 825,
+        "extracted_word_count": 134,
+        "heading_count": 1,
+        "paragraph_count": 4,
+        "list_count": 1,
+        "table_count": 0,
+        "warning_count": 1,
+        "reference_count": 0,
+        "footnote_count": 0,
+        "content_block_count": 7,
+        "page_count": null,
+        "extraction_duration_seconds": 0.328,
+        "extraction_warning_count": 0
+    },
+    "extraction_quality_status": "PASS",
+    "extraction_warnings": [],
+    "limitations": [
+        "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded.",
+        "Pending qualified human clinical review; not approved for RAG ingestion or patient use."
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

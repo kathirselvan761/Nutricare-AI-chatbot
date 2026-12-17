@@ -1,0 +1,201 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "medlineplus_anemia",
+    "organization_id": "medlineplus",
+    "document_title": "Anemia",
+    "source_url": "https://medlineplus.gov/anemia.html",
+    "official_document_url": "https://medlineplus.gov/anemia.html",
+    "publication_date": "1999-09-02",
+    "last_updated_date": "2025-06-03",
+    "document_version": "official-web-edition",
+    "language": "en",
+    "medical_domains": [
+        "anemia"
+    ],
+    "target_audience": "general_public_education",
+    "geographic_scope": "United States",
+    "license_status": "PUBLIC_DOMAIN_VERIFIED",
+    "license_reference": "NLM MedlinePlus Public Domain Health Topic Summary",
+    "attribution_requirements": "Courtesy of MedlinePlus from the National Library of Medicine.",
+    "usage_restrictions": [
+        "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded."
+    ],
+    "refresh_requirements": null,
+    "raw_file_path": "raw/medlineplus_anemia.html",
+    "raw_file_sha256": "01b55d257755cbd208b453248fcdaf384a2ab107c8f65a2882a87282ead511d9",
+    "extraction_timestamp": "2026-12-17T02:00:43.697306+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "document_format": "html",
+    "content_blocks": [
+        {
+            "block_id": "medlineplus_anemia_blk_0000",
+            "block_type": "title",
+            "block_order": 0,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:#mplus-content article .page-info h1",
+            "original_text": "Anemia",
+            "structural_metadata": {
+                "tag": "h1"
+            },
+            "heading_level": 1
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0001",
+            "block_type": "note",
+            "block_order": 1,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:#mplus-content article .page-info .alsocalled",
+            "original_text": "Also called: Iron poor blood",
+            "structural_metadata": {
+                "selector": "#mplus-content article .page-info .alsocalled",
+                "note_index": 0
+            },
+            "severity_hint": "provenance_note"
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0002",
+            "block_type": "paragraph",
+            "block_order": 2,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:p[1]",
+            "original_text": "If you have anemia, your blood does not carry enough oxygen to the rest of your body. The most common cause of anemia is not having enough iron . Your body needs iron to make hemoglobin. Hemoglobin is an iron-rich protein that gives the red color to blood. It carries oxygen from the lungs to the rest of the body.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0003",
+            "block_type": "paragraph",
+            "block_order": 3,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:p[2]",
+            "original_text": "Anemia has three main causes: blood loss, lack of red blood cell production, and high rates of red blood cell destruction.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0004",
+            "block_type": "paragraph",
+            "block_order": 4,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:p[3]",
+            "original_text": "Conditions that may lead to anemia include:",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0005",
+            "block_type": "unordered_list",
+            "block_order": 5,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:ul[4]",
+            "original_text": "Heavy periods\nPregnancy\nUlcers\nColon polyps or colon cancer\nInherited disorders\nA diet that does not have enough iron, folic acid or vitamin B12\nBlood disorders such as sickle cell anemia and thalassemia , or cancer\nAplastic anemia , a condition that can be inherited or acquired\nG6PD deficiency , a metabolic disorder",
+            "structural_metadata": {
+                "tag": "ul",
+                "item_count": 9
+            },
+            "items": [
+                "Heavy periods",
+                "Pregnancy",
+                "Ulcers",
+                "Colon polyps or colon cancer",
+                "Inherited disorders",
+                "A diet that does not have enough iron, folic acid or vitamin B12",
+                "Blood disorders such as sickle cell anemia and thalassemia , or cancer",
+                "Aplastic anemia , a condition that can be inherited or acquired",
+                "G6PD deficiency , a metabolic disorder"
+            ],
+            "nesting_depths": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0006",
+            "block_type": "paragraph",
+            "block_order": 6,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:p[5]",
+            "original_text": "Anemia can make you feel tired, cold, dizzy, and irritable. You may be short of breath or have a headache.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0007",
+            "block_type": "paragraph",
+            "block_order": 7,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:p[6]",
+            "original_text": "Your doctor will diagnose anemia with a physical exam and blood tests. Treatment depends on the kind of anemia you have.",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        },
+        {
+            "block_id": "medlineplus_anemia_blk_0008",
+            "block_type": "paragraph",
+            "block_order": 8,
+            "heading_hierarchy": [
+                "Anemia"
+            ],
+            "source_location": "html:p[7]",
+            "original_text": "NIH: National Heart, Lung, and Blood Institute",
+            "structural_metadata": {
+                "tag": "p"
+            }
+        }
+    ],
+    "statistics": {
+        "raw_file_size_bytes": 184913,
+        "extracted_char_count": 1103,
+        "extracted_word_count": 195,
+        "heading_count": 1,
+        "paragraph_count": 6,
+        "list_count": 1,
+        "table_count": 0,
+        "warning_count": 1,
+        "reference_count": 0,
+        "footnote_count": 0,
+        "content_block_count": 9,
+        "page_count": null,
+        "extraction_duration_seconds": 0.391,
+        "extraction_warning_count": 0
+    },
+    "extraction_quality_status": "PASS",
+    "extraction_warnings": [],
+    "limitations": [
+        "MedlinePlus health topic summary is U.S. public domain with NLM attribution; A.D.A.M. encyclopedia links and third-party external assets excluded.",
+        "Pending qualified human clinical review; not approved for RAG ingestion or patient use."
+    ],
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false,
+    "clinical_use_allowed": false
+}

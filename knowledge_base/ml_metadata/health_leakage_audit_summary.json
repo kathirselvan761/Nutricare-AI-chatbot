@@ -1,0 +1,25 @@
+{
+    "project": "NutriCare AI",
+    "step": 50,
+    "status": "PASS_DATASET_TEMPORAL_CHECKS_UPSTREAM_REVIEW_REQUIRED",
+    "total_checks": 103,
+    "checks_passed": 103,
+    "checks_failed": 0,
+    "resolved_rows": 20052,
+    "feature_rows": 15052,
+    "training_rows": 10543,
+    "validation_rows": 2262,
+    "test_key_rows": 2247,
+    "user_overlaps": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+    },
+    "leakage_result": "NO_DIRECT_OR_TESTED_TEMPORAL_LEAKAGE_DETECTED",
+    "full_leakage_clearance": false,
+    "upstream_review_required": true,
+    "severe_class_imbalance_warning": true,
+    "protected_files_unchanged": true,
+    "model_retraining": false,
+    "clinical_use_allowed": false
+}

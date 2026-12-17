@@ -1,0 +1,96 @@
+{
+    "schema_version": "1.0.0",
+    "source_id": "cdc_high_blood_pressure",
+    "organization_id": "cdc",
+    "raw_file_path": "raw/cdc_high_blood_pressure.html",
+    "raw_file_sha256": "afb28d8fa692e95dfb97af3bfa610f10af9585c23060648282a4dda21796cf6b",
+    "candidate_review_output_path": "processed/candidate_review/cdc_high_blood_pressure.json",
+    "extracted_content_blocks_sha256": "28b3169e1506b323b5a44c1658d1b0c7c130c81556256c7c8373152a4aa3831e",
+    "extraction_timestamp": "2026-12-17T02:00:41.739407+00:00",
+    "extraction_method": "html_beautifulsoup",
+    "parser_version": "nutricare-extractor/1.0.0",
+    "quality_result": {
+        "source_id": "cdc_high_blood_pressure",
+        "quality_status": "PASS",
+        "checks": [
+            [
+                "extraction_permission_verified",
+                true
+            ],
+            [
+                "clinical_safety_preserved",
+                true
+            ],
+            [
+                "attribution_preserved",
+                true
+            ],
+            [
+                "usage_restrictions_preserved",
+                true
+            ],
+            [
+                "format_and_mime_valid",
+                true
+            ],
+            [
+                "language_supported",
+                true
+            ],
+            [
+                "sha256_integrity_matches",
+                true
+            ],
+            [
+                "title_present",
+                true
+            ],
+            [
+                "body_content_nonempty",
+                true
+            ],
+            [
+                "content_block_structure_valid",
+                true
+            ],
+            [
+                "resource_limits_respected",
+                true
+            ],
+            [
+                "no_excessive_boilerplate",
+                true
+            ],
+            [
+                "source_warnings_preserved",
+                true
+            ]
+        ],
+        "warnings": [],
+        "failure_reasons": [],
+        "statistics": {
+            "raw_file_size_bytes": 67539,
+            "extracted_char_count": 5525,
+            "extracted_word_count": 905,
+            "heading_count": 14,
+            "paragraph_count": 20,
+            "list_count": 6,
+            "table_count": 1,
+            "warning_count": 2,
+            "reference_count": 0,
+            "footnote_count": 0,
+            "content_block_count": 43,
+            "page_count": null,
+            "extraction_duration_seconds": 0.484,
+            "extraction_warning_count": 0
+        },
+        "is_technically_valid": true,
+        "requires_technical_review": false,
+        "clinical_approval_granted": false,
+        "ingestion_allowed": false,
+        "patient_facing_allowed": false
+    },
+    "clinical_review_status": "PENDING",
+    "ingestion_allowed": false,
+    "patient_facing_allowed": false
+}

@@ -1,0 +1,309 @@
+{
+    "project": "NutriCare AI Chatbot",
+    "step": "12.3",
+    "timestamp_utc": "2026-12-16T20:19:18.502424+00:00",
+    "python_version": "3.12.0",
+    "python_executable": "C:\\Users\\welcome\\AndroidStudioProjects\\NutriCare_AI_Chatbot\\.venv312\\Scripts\\python.exe",
+    "virtual_environment": "C:\\Users\\welcome\\AndroidStudioProjects\\NutriCare_AI_Chatbot\\.venv312",
+    "overall_status": "PASS",
+    "total_checks": 44,
+    "passed_checks": 44,
+    "failed_checks": 0,
+    "package_versions": {
+        "pymupdf": "2.2",
+        "beautifulsoup4": "4.15.0",
+        "langdetect": "1.0.9",
+        "tqdm": "4.70.2",
+        "torch": "2.16.0+cpu",
+        "sentence-transformers": "6.3.0",
+        "faiss-cpu": "1.16.1",
+        "rank-bm25": "0.2.2",
+        "numpy": "2.5.5",
+        "scikit-learn": "1.10.0",
+        "fastapi": "0.168.1",
+        "pydantic": "2.14.4",
+        "pytest": "9.2.0",
+        "httpx": "0.29.0",
+        "uvicorn": "0.58.0",
+        "google-genai": "3.10.0"
+    },
+    "proposed_embedding_model": {
+        "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "expected_dimensions": 384,
+        "model_downloaded": false,
+        "model_initialized": false
+    },
+    "safety": {
+        "external_api_requests": 0,
+        "embedding_model_downloads": 0,
+        "real_patient_data_used": false,
+        "clinical_use_allowed": false,
+        "secret_disclosure": false
+    },
+    "checks": [
+        {
+            "name": "Python version 3.12",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Python 3.12.0"
+        },
+        {
+            "name": "Virtual environment .venv312",
+            "status": "PASS",
+            "passed": true,
+            "detail": "C:\\Users\\welcome\\AndroidStudioProjects\\NutriCare_AI_Chatbot\\.venv312"
+        },
+        {
+            "name": "RAG import: pymupdf",
+            "status": "PASS",
+            "passed": true,
+            "detail": "pymupdf==2.2"
+        },
+        {
+            "name": "RAG import: beautifulsoup4",
+            "status": "PASS",
+            "passed": true,
+            "detail": "beautifulsoup4==4.15.0"
+        },
+        {
+            "name": "RAG import: langdetect",
+            "status": "PASS",
+            "passed": true,
+            "detail": "langdetect==1.0.9"
+        },
+        {
+            "name": "RAG import: tqdm",
+            "status": "PASS",
+            "passed": true,
+            "detail": "tqdm==4.70.2"
+        },
+        {
+            "name": "RAG import: torch",
+            "status": "PASS",
+            "passed": true,
+            "detail": "torch==2.16.0+cpu"
+        },
+        {
+            "name": "RAG import: sentence-transformers",
+            "status": "PASS",
+            "passed": true,
+            "detail": "sentence-transformers==6.3.0"
+        },
+        {
+            "name": "RAG import: faiss-cpu",
+            "status": "PASS",
+            "passed": true,
+            "detail": "faiss-cpu==1.16.1"
+        },
+        {
+            "name": "RAG import: rank-bm25",
+            "status": "PASS",
+            "passed": true,
+            "detail": "rank-bm25==0.2.2"
+        },
+        {
+            "name": "RAG import: numpy",
+            "status": "PASS",
+            "passed": true,
+            "detail": "numpy==2.5.5"
+        },
+        {
+            "name": "RAG import: scikit-learn",
+            "status": "PASS",
+            "passed": true,
+            "detail": "scikit-learn==1.10.0"
+        },
+        {
+            "name": "Core import: fastapi",
+            "status": "PASS",
+            "passed": true,
+            "detail": "fastapi==0.168.1"
+        },
+        {
+            "name": "Core import: pydantic",
+            "status": "PASS",
+            "passed": true,
+            "detail": "pydantic==2.14.4"
+        },
+        {
+            "name": "Core import: pytest",
+            "status": "PASS",
+            "passed": true,
+            "detail": "pytest==9.2.0"
+        },
+        {
+            "name": "Core import: httpx",
+            "status": "PASS",
+            "passed": true,
+            "detail": "httpx==0.29.0"
+        },
+        {
+            "name": "Core import: uvicorn",
+            "status": "PASS",
+            "passed": true,
+            "detail": "uvicorn==0.58.0"
+        },
+        {
+            "name": "Core import: google-genai",
+            "status": "PASS",
+            "passed": true,
+            "detail": "google-genai==3.10.0"
+        },
+        {
+            "name": "Smoke test: PyTorch CPU tensor ops",
+            "status": "PASS",
+            "passed": true,
+            "detail": "torch==2.16.0+cpu, device=cpu"
+        },
+        {
+            "name": "Smoke test: FAISS local vector index",
+            "status": "PASS",
+            "passed": true,
+            "detail": "IndexFlatIP(dim=384), top_idx=1"
+        },
+        {
+            "name": "Smoke test: BM25 keyword retrieval",
+            "status": "PASS",
+            "passed": true,
+            "detail": "BM25Okapi top_doc=0, score=1.3903"
+        },
+        {
+            "name": "Smoke test: PyMuPDF synthetic PDF",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Synthetic PDF created and extracted cleanly"
+        },
+        {
+            "name": "Smoke test: BeautifulSoup synthetic HTML",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Synthetic HTML parsed cleanly"
+        },
+        {
+            "name": "Smoke test: NumPy and Scikit-learn similarity",
+            "status": "PASS",
+            "passed": true,
+            "detail": "NumPy norm + sklearn cosine_similarity verified"
+        },
+        {
+            "name": "Smoke test: langdetect and tqdm",
+            "status": "PASS",
+            "passed": true,
+            "detail": "langdetect=en, tqdm_items=3"
+        },
+        {
+            "name": "Sentence Transformers offline readiness (no model download)",
+            "status": "PASS",
+            "passed": true,
+            "detail": "Available offline; deferred model=sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (dim=384, downloaded=False)"
+        },
+        {
+            "name": "Directory exists: knowledge_base/ml_metadata",
+            "status": "PASS",
+            "passed": true,
+            "detail": "knowledge_base/ml_metadata"
+        },
+        {
+            "name": "Directory exists: knowledge_base/medical/raw",
+            "status": "PASS",
+            "passed": true,
+            "detail": "knowledge_base/medical/raw"
+        },
+        {
+            "name": "Directory exists: knowledge_base/medical/processed",
+            "status": "PASS",
+            "passed": true,
+            "detail": "knowledge_base/medical/processed"
+        },
+        {
+            "name": "Directory exists: knowledge_base/medical/chunks",
+            "status": "PASS",
+            "passed": true,
+            "detail": "knowledge_base/medical/chunks"
+        },
+        {
+            "name": "Directory exists: knowledge_base/medical/metadata",
+            "status": "PASS",
+            "passed": true,
+            "detail": "knowledge_base/medical/metadata"
+        },
+        {
+            "name": "Directory exists: knowledge_base/medical/indexes",
+            "status": "PASS",
+            "passed": true,
+            "detail": "knowledge_base/medical/indexes"
+        },
+        {
+            "name": "Directory exists: knowledge_base/medical/sources",
+            "status": "PASS",
+            "passed": true,
+            "detail": "knowledge_base/medical/sources"
+        },
+        {
+            "name": "Directory exists: chatbot/rag",
+            "status": "PASS",
+            "passed": true,
+            "detail": "chatbot/rag"
+        },
+        {
+            "name": "Directory exists: tests/rag",
+            "status": "PASS",
+            "passed": true,
+            "detail": "tests/rag"
+        },
+        {
+            "name": "Directory exists: reports/research_audit",
+            "status": "PASS",
+            "passed": true,
+            "detail": "reports/research_audit"
+        },
+        {
+            "name": "Directory exists: reports/rag_audit",
+            "status": "PASS",
+            "passed": true,
+            "detail": "reports/rag_audit"
+        },
+        {
+            "name": "File exists: chatbot/rag/__init__.py",
+            "status": "PASS",
+            "passed": true,
+            "detail": "chatbot/rag/__init__.py"
+        },
+        {
+            "name": "File exists: tests/rag/__init__.py",
+            "status": "PASS",
+            "passed": true,
+            "detail": "tests/rag/__init__.py"
+        },
+        {
+            "name": "File exists: sample_data/sample_patient.json",
+            "status": "PASS",
+            "passed": true,
+            "detail": "sample_data/sample_patient.json"
+        },
+        {
+            "name": "File exists: sample_data/sample_ml_features.json",
+            "status": "PASS",
+            "passed": true,
+            "detail": "sample_data/sample_ml_features.json"
+        },
+        {
+            "name": "File exists: verify_ml_explanation.py",
+            "status": "PASS",
+            "passed": true,
+            "detail": "verify_ml_explanation.py"
+        },
+        {
+            "name": "File exists: verify_ml_research_integration.py",
+            "status": "PASS",
+            "passed": true,
+            "detail": "verify_ml_research_integration.py"
+        },
+        {
+            "name": "Existing ML metadata preservation",
+            "status": "PASS",
+            "passed": true,
+            "detail": "13 JSON files preserved"
+        }
+    ]
+}
